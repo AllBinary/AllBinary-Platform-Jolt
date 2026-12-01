@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMJolt</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMJolt</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryJoltM</module>
+        <module>../TempBaseJavaLibraryJoltM</module>
+        
+        <module>../../allbinary_src/LogJoltM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcJoltM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryJoltM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryJoltM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryJoltM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryJoltM</module>
+
+        <module>../ExceptionHTMLJavaLibraryJoltM</module>
+        <module>../J2MEExceptionLibraryJoltM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryJoltM</module>
+        <module>../J2MEUtilJavaLibraryJoltM</module>
+        <module>../J2MEColorJavaLibraryJoltM</module>
+        <module>../EventJ2MELibraryJoltM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryJoltM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryJoltM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryJoltM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryJoltM</module>-->
+        <module>../logging/LoggingNoneJoltM</module>
+        <module>../logging/LoggingJ2MEAllJoltM</module>
+        <module>../logging/LoggingJ2MEExceptionJoltM</module>
+        <!--<module>../logging/LoggingAndroidAllJoltM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionJoltM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryJoltM</module>
+        
+        <module>../lib/BaseMathLibraryJoltM</module>
+        <module>../lib/BasicMathLibraryJoltM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryJoltM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryJoltM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryJoltM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryJoltM</module>
+        <module>../time/TimeJavaLibraryJoltM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryJoltM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryJoltM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryJoltM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryJoltM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryJoltM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOJoltM</module>
+
+        <module>../lib/TrigBaseLibraryJoltM</module>
+
+    </modules>
+
+</project>
+
