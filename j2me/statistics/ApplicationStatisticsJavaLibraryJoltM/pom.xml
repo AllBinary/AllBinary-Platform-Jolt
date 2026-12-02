@@ -66,6 +66,42 @@
             <!-- AllBinary Platform Version End -->
 
         </dependency>
+        <!-- Jolt (as GNU Awk): AndroidUtil of TempBaseJavaLibraryJolt is used by a dependency (an optional dependency of a dependency is not transitive, and the Jolt check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempBaseJavaLibraryJolt</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Jolt (as GNU Awk): LogFormatUtil of LogJ2MEJavaLibraryJolt is used by a dependency (an optional dependency of a dependency is not transitive, and the Jolt check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2MEJavaLibraryJolt</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Jolt (as GNU Awk): MathUtil of BaseMathLibraryJolt is used by a dependency (an optional dependency of a dependency is not transitive, and the Jolt check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>BaseMathLibraryJolt</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Jolt (as GNU Awk): ThreadObjectUtil of ThreadJ2MELibraryJolt is used by a dependency (an optional dependency of a dependency is not transitive, and the Jolt check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ThreadJ2MELibraryJolt</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
     
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->

@@ -276,6 +276,33 @@
         </dependency>
         -->
 
+        <!-- Jolt (as GNU Awk): TsUtil of J2MEOnlyJavaLibraryJolt (getRecord, getByteArray) is used by KeyValuePersistance of GameConfigurationJ2MEJavaLibraryJolt, which has it as an optional dependency (not transitive); the TsUtil of TempBaseJavaLibraryJolt lacks those methods, so the strict check reports jm_getRecord_2__hOI and jm_getByteArray_1__hS unresolved without it -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEOnlyJavaLibraryJolt</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Jolt (as GNU Awk): KeyValuePersistance of GameConfigurationJ2MEJavaLibraryJolt is used by a dependency (an optional dependency of a dependency is not transitive, and the Jolt check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJ2MEJavaLibraryJolt</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Jolt (as GNU Awk): PlatformRecordIdUtil of TempJavaLibraryJolt is used by a dependency (an optional dependency of a dependency is not transitive, and the Jolt check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempJavaLibraryJolt</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->

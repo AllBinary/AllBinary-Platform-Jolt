@@ -143,6 +143,105 @@
         </dependency>
         -->
 
+        <!-- Jolt (as GNU Awk): ABCustomGaugeItem of NullCustomUIPreJavaLibraryJolt is used by a dependency (an optional dependency of a dependency is not transitive, and the Jolt check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NullCustomUIPreJavaLibraryJolt</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Jolt (as GNU Awk): AndroidUtil of J2MEForJ2MEJavaLibraryJolt is used by a dependency (an optional dependency of a dependency is not transitive, and the Jolt check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEForJ2MEJavaLibraryJolt</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Jolt (as GNU Awk): Features of GameConfigurationJavaLibraryJolt is used by a dependency (an optional dependency of a dependency is not transitive, and the Jolt check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJavaLibraryJolt</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Jolt (as GNU Awk): HardwareFactory of NoHardwareJavaLibraryJolt is used by a dependency (an optional dependency of a dependency is not transitive, and the Jolt check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoHardwareJavaLibraryJolt</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Jolt (as GNU Awk): LogFormatUtil of LogJ2MEJavaLibraryJolt is used by a dependency (an optional dependency of a dependency is not transitive, and the Jolt check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2MEJavaLibraryJolt</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Jolt (as GNU Awk): Memory of ApplicationStatisticsJ2MELibraryJolt is used by a dependency (an optional dependency of a dependency is not transitive, and the Jolt check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ApplicationStatisticsJ2MELibraryJolt</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Jolt (as GNU Awk): NullThread of ThreadJ2MELibraryJolt is used by a dependency (an optional dependency of a dependency is not transitive, and the Jolt check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ThreadJ2MELibraryJolt</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Jolt (as GNU Awk): OperatingSystemFactory of NoSystemJavaLibraryJolt is used by a dependency (an optional dependency of a dependency is not transitive, and the Jolt check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSystemJavaLibraryJolt</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Jolt (as GNU Awk): KeyValuePersistance of GameConfigurationJ2MEJavaLibraryJolt is used by a dependency (an optional dependency of a dependency is not transitive, and the Jolt check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJ2MEJavaLibraryJolt</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Jolt (as GNU Awk): MultiPlayerGameFeatureFactory of TempJavaLibraryJolt is used by a dependency (an optional dependency of a dependency is not transitive, and the Jolt check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TempJavaLibraryJolt</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- Jolt (as GNU Awk): TouchJ2ME of TouchJ2MENoneJavaLibraryJolt is used by a dependency (an optional dependency of a dependency is not transitive, and the Jolt check of a module requires every file of its dependencies) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TouchJ2MENoneJavaLibraryJolt</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->
