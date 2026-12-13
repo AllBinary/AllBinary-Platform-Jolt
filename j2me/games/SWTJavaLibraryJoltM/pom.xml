@@ -47,27 +47,23 @@
         </dependency>
         
         <!-- 4.3 is on maven apache server -->
-        <!-- 2026-11-30: the converted SWT (AllBinary-Platform-Integrationjolt graphics/swt, 4.4.2.0) like C#; the NoSWT stub is kept below in a comment
+        <!-- Jolt Tier 3 (2026-12-02): the NoSWT stub like GNU Awk and MiniScript: Jolt has no JNI (allbinary_jni.clj), so the
+             converted SWT of Clojure (AllBinary-Platform-Integrationjolt graphics/swt, 4.4.2.0, real natives through JVM JNI) is
+             not used by the public root; it is kept below in a comment -->
         <dependency>
             <groupId>org.allbinary</groupId>
             <artifactId>NoSWTJavaLibraryJolt</artifactId>
             <version>1.0.0-SNAPSHOT</version>
             <optional>true</optional>
         </dependency>
-        -->
+        <!--
         <dependency>
             <groupId>org.eclipse.swt</groupId>
             <artifactId>org.eclipse.swt.win32.win32.x86_64Jolt</artifactId>
             <version>4.4.2.0</version>
             <optional>true</optional>
         </dependency>
-        
-        <dependency>
-            <groupId>org.eclipse.swt</groupId>
-            <artifactId>org.eclipse.swt.win32.win32.x86_64Jolt</artifactId>
-            <version>4.3</version>
-            <optional>true</optional>
-        </dependency>
+        -->
         <!-- Jolt (as GNU Awk): AndroidUtil of TempBaseJavaLibraryJolt is used by a dependency (an optional dependency of a dependency is not transitive, and the Jolt check of a module requires every file of its dependencies) -->
         <dependency>
             <groupId>org.allbinary</groupId>
