@@ -26,3 +26,9 @@ Travis Berthelot travisberthelot@allbinary.com
 ## Instructions
 
 Use the instructions from https://github.com/AllBinary/AllBinary-Platform
+
+<!-- polyglot-cards -->
+## Language Honors
+
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/DmitriSotnikov_Jolt.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/DmitriSotnikov_Jolt.png" width="400" alt="Dmitri Sotnikov — Jolt"></a>
+<!-- /polyglot-cards -->
