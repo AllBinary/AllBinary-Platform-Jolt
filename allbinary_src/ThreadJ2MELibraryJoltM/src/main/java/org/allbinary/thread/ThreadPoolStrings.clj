@@ -52,4 +52,3 @@
         (ThreadPoolStrings/jstatic_instance)))
 
 
-

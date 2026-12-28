@@ -45,4 +45,3 @@
   (let [o (JR/alloc 'SimpleWeaponLayer)] (jinit_8 o p_name p_remoteInfo p_multiPlayerType p_movement p_animationInterface p_destroyedAnimationInterface p_rectangle p_viewPosition) o))
 
 
-

@@ -50,4 +50,3 @@
 (JR/signature 'MotionInputMappingEventListener :jm_onInputMappingEvent_1 "Lorg/allbinary/game/input/mapping/event/InputMappingEvent;" 'jm_onInputMappingEvent_1)
 
 
-

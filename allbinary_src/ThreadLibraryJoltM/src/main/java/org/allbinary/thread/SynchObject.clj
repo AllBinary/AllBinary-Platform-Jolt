@@ -37,4 +37,3 @@
   (let [o (JR/alloc 'SynchObject)] (jinit_0 o) o))
 
 
-

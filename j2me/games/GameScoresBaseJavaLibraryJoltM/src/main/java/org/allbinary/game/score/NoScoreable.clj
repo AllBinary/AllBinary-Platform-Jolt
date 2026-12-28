@@ -60,4 +60,3 @@
 (JR/signature 'NoScoreable :jm_removePoints_1 "I" 'jm_removePoints_1)
 
 
-

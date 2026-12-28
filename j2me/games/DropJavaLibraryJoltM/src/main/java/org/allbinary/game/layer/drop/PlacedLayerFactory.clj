@@ -62,4 +62,3 @@
 (JR/signature 'PlacedLayerFactory :jm_add_1 "Lorg/allbinary/layer/AllBinaryLayerFactoryInterface;" 'jm_add_1)
 
 
-

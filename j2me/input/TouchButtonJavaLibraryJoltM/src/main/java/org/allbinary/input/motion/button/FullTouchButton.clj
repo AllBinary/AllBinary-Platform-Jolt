@@ -60,4 +60,3 @@
             (JR/invoke (JR/fget this :logUtil) :jm_put_4 (JR/fget (JR/fget this :commonStrings) :EXCEPTION) this "updateRectangle" @l_e)) :else (throw jt)))))))
 
 
-

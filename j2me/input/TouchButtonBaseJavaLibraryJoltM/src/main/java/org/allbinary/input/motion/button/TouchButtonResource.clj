@@ -35,4 +35,3 @@
   (let [o (JR/alloc 'TouchButtonResource)] (jinit_2 o p_resource p_hint) o))
 
 
-

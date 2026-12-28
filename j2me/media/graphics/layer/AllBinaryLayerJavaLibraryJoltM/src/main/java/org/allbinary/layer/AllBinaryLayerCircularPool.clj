@@ -50,4 +50,3 @@
 (JR/signature 'AllBinaryLayerCircularPool :jm_initAllBinaryLayerCircularPool_2 "Lorg/allbinary/layer/AllBinaryLayerFactoryInterface;I" 'jm_initAllBinaryLayerCircularPool_2)
 
 
-

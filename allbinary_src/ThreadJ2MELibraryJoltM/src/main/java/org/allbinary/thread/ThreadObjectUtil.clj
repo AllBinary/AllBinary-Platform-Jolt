@@ -61,4 +61,3 @@
 (JR/signature 'ThreadObjectUtil :jm_processThread_1 "Ljava/lang/Runnable;" 'jm_processThread_1)
 
 
-

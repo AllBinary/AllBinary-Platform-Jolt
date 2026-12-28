@@ -63,4 +63,3 @@
         (JR/invoke (JR/fget this :rectangle) :jm_getWidth_0)))
 
 
-

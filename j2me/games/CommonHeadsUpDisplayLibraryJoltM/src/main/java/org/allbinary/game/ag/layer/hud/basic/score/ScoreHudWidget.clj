@@ -48,9 +48,8 @@
 (defn jm_updateMeasurement_1 [this p_graphics]
   (let [ l_graphics p_graphics l_font (volatile! nil)]
         (vreset! l_font (JR/invoke l_graphics :jm_getFont_0))
-        (JR/fset this :updateMaxWidth (unchecked-int (unchecked-multiply (JR/invoke @l_font :jm_getSize_0) 5)))
+        (JR/fset this :updateMaxWidth (* (JR/invoke @l_font :jm_getSize_0) 5))
         (JR/invoke-super 'NumberStringHud this :jm_updateMeasurement_1 l_graphics)))
 (JR/signature 'ScoreHudWidget :jm_updateMeasurement_1 "Ljavax/microedition/lcdui/Graphics;" 'jm_updateMeasurement_1)
-
 
 

@@ -103,4 +103,3 @@
 (JR/signature 'PlatformKeyFactory :jm_isRight_1 "Lorg/allbinary/game/input/Input;" 'jm_isRight_1)
 
 
-

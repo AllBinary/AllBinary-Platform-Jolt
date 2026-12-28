@@ -49,4 +49,3 @@
   (let [o (JR/alloc 'NoAllBinarySensor)] (jinit_0 o) o))
 
 
-

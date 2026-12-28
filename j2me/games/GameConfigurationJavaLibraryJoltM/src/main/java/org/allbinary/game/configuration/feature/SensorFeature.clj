@@ -39,4 +39,3 @@
   (let [o (JR/alloc 'SensorFeature)] (jinit_1 o p_name) o))
 
 
-

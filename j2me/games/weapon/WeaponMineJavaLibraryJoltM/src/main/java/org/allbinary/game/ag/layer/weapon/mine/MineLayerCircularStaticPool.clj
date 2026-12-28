@@ -52,4 +52,3 @@
         (MineLayerCircularStaticPool/jstatic_WEAPON_LAYER_CIRCULAR_STATIC_POOL)))
 
 
-

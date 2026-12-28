@@ -69,8 +69,7 @@
         (vreset! l_sourceLayerInterface (JR/invoke l_hashtable :jm_get_1 (JR/invoke (JR/fget this :smallIntegerSingletonFactory) :jm_getAt_1 0)))
         (vreset! l_angle (JR/invoke l_hashtable :jm_get_1 (JR/invoke (JR/fget this :smallIntegerSingletonFactory) :jm_getAt_1 1)))
         (vreset! l_scoreableInterface @l_sourceLayerInterface)
-        (JR/invoke (JR/fget this :weaponLayerCircularStaticPool) :jm_getInstanceWeaponLayer_8 @l_sourceLayerInterface l_x l_y l_z (JR/invoke @l_angle :jm_intValue_0) 0 (JR/fget this :weaponProperties) @l_scoreableInterface)))
+        (JR/invoke (JR/fget this :weaponLayerCircularStaticPool) :jm_getInstanceWeaponLayer_8 @l_sourceLayerInterface l_x l_y l_z (JR/i32 (JR/invoke @l_angle :jm_intValue_0)) 0 (JR/fget this :weaponProperties) @l_scoreableInterface)))
 (JR/signature 'MineCountedPickedUpLayerInterfaceFactory :jm_getNextInstance_4 "Lorg/allbinary/util/ABHashtable;III" 'jm_getNextInstance_4)
-
 
 

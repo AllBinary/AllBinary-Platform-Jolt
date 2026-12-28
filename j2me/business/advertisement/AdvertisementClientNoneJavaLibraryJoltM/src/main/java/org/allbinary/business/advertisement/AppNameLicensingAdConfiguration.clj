@@ -27,4 +27,3 @@
   (let [o (JR/alloc 'AppNameLicensingAdConfiguration)] (jinit_0 o) o))
 
 
-

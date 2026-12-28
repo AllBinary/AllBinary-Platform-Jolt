@@ -51,4 +51,3 @@
         (JR/invoke this :jm_getName_0)))
 
 
-

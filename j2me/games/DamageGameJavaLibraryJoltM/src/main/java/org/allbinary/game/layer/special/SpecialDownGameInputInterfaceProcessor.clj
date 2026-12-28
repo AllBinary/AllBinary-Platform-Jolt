@@ -45,4 +45,3 @@
 (JR/signature 'SpecialDownGameInputInterfaceProcessor :jm_processEvent_2 "Lorg/allbinary/layer/AllBinaryLayerManager;Lorg/allbinary/game/input/event/GameKeyEvent;" 'jm_processEvent_2)
 
 
-

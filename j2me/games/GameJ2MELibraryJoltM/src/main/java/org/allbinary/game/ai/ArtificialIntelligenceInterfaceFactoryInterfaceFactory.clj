@@ -68,4 +68,3 @@
 (JR/signature 'ArtificialIntelligenceInterfaceFactoryInterfaceFactory :jm_add_1 "Lorg/allbinary/game/ai/ArtificialIntelligenceInterfaceFactoryInterface;" 'jm_add_1)
 
 
-

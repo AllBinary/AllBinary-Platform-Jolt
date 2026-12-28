@@ -41,4 +41,3 @@
   (let [o (JR/alloc 'CaptionResources)] (jinit_0 o) o))
 
 
-

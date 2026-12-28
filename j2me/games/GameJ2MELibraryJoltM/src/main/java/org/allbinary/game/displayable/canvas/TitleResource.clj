@@ -41,4 +41,3 @@
   (let [o (JR/alloc 'TitleResource)] (jinit_0 o) o))
 
 
-

@@ -55,4 +55,3 @@
             (JR/invoke (JR/invoke (JR/fget this :gameCanvas) :jm_getStartIntermissionInterface_0) :jm_setEnabled_1 false)))))
 
 
-

@@ -191,4 +191,3 @@
         (JR/fget this :factorValue)))
 
 
-

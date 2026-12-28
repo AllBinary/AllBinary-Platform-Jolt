@@ -135,4 +135,3 @@
         (JR/invoke-super 'LayerManager this :jm_cleanup_0)))
 
 
-

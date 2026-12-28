@@ -129,4 +129,3 @@
 (JR/signature 'BasicColorFactory :jm_createInstanceARGB_5 "IIIILjava/lang/String;" 'jm_createInstanceARGB_5)
 
 
-

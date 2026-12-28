@@ -42,4 +42,3 @@
         (NoShakeAnimationListener/jnew_0)))
 
 
-

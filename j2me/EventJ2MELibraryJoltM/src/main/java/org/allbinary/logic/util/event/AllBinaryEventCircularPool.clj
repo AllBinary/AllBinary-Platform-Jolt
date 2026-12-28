@@ -51,4 +51,3 @@
 (JR/signature 'AllBinaryEventCircularPool :jm_initAllBinaryEventCircularPool_1 "Lorg/allbinary/logic/util/event/AllBinaryEventObjectFactoryInterface;" 'jm_initAllBinaryEventCircularPool_1)
 
 
-

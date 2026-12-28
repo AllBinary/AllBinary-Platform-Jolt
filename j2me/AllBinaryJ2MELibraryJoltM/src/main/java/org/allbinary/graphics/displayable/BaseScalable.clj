@@ -61,4 +61,3 @@
 (JR/signature 'BaseScalable :jm_scale_1 "F" 'jm_scale_1)
 
 
-

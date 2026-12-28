@@ -69,4 +69,3 @@
         (JR/invoke (JR/fget this :stringList) :jm_size_0)))
 
 
-

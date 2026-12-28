@@ -86,4 +86,3 @@
 (JR/signature 'CurrentlyPressedTouchButtonSingleton :jm_add_1 "Lorg/allbinary/input/motion/button/TouchButtonInput;" 'jm_add_1)
 
 
-

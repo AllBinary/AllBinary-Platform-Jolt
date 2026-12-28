@@ -102,4 +102,3 @@
 (JR/signature 'LayerPlacer :jm_getPoint_1 "Lorg/allbinary/game/layer/LayerPlacementInterface;" 'jm_getPoint_1)
 
 
-

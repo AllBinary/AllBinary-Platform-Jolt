@@ -71,4 +71,3 @@
 (JR/signature 'DisposalUtil :jm_disposeResource_1 "Lorg/eclipse/swt/graphics/Resource;" 'jm_disposeResource_1)
 
 
-

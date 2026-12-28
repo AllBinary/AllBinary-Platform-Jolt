@@ -49,4 +49,3 @@
   (let [o (JR/alloc 'NullRunnable)] (jinit_0 o) o))
 
 
-

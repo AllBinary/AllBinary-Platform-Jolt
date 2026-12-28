@@ -61,4 +61,3 @@
         (Log/jnew_4 l_specialMessage l_anyType l_functionName (JR/fget @l_nullUtil :NULL_OBJECT))))
 
 
-

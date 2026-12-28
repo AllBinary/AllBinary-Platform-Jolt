@@ -65,4 +65,3 @@
 (JR/signature 'WebCommandProcessor :jm_process_3 "Ljavax/microedition/lcdui/CommandListener;Ljavax/microedition/lcdui/Command;Ljavax/microedition/lcdui/Canvas;" 'jm_process_3)
 
 
-

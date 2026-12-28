@@ -69,4 +69,3 @@
   (let [o (JR/alloc 'BasicHudFactory)] (jinit_0 o) o))
 
 
-

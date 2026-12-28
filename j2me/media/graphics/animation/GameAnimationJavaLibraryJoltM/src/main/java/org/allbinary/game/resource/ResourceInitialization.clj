@@ -37,4 +37,3 @@
   (let [o (JR/alloc 'ResourceInitialization)] (jinit_0 o) o))
 
 
-

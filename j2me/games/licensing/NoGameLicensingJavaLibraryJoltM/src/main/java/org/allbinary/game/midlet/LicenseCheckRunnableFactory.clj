@@ -43,4 +43,3 @@
 (JR/signature 'LicenseCheckRunnableFactory :jm_getInstance_1 "Lorg/allbinary/game/midlet/SpecialDemoGameMidlet;" 'jm_getInstance_1)
 
 
-

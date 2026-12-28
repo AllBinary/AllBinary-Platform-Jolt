@@ -50,4 +50,3 @@
             (JR/invoke l_canvas :jm_addCommand_1 (JR/fget @l_gameCommandsFactory :EXIT_COMMAND)))))))
 
 
-

@@ -75,4 +75,3 @@
 (JR/signature 'DefaultGameInitializationListener :jm_onGameInitialized_1 "Lorg/allbinary/game/configuration/event/GameInitializedEvent;" 'jm_onGameInitialized_1)
 
 
-

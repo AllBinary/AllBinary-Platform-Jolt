@@ -41,4 +41,3 @@
   (let [o (JR/alloc 'NullThread)] (jinit_0 o) o))
 
 
-

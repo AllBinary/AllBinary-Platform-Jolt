@@ -75,4 +75,3 @@
 (JR/signature 'TextItemUserIdentifierVisitor :jm_isLetter_1 "C" 'jm_isLetter_1)
 
 
-

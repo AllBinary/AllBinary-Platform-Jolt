@@ -51,4 +51,3 @@
         (GyroSensorFactory/jstatic_allBinaryGyroSensor)))
 
 
-

@@ -41,4 +41,3 @@
   (let [o (JR/alloc 'HealthVectorData)] (jinit_0 o) o))
 
 
-

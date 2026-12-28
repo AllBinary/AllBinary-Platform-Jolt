@@ -72,4 +72,3 @@
 (JR/signature 'NumberOnOwnGroupSequenceAIFactory :jm_getInstance_4 "Lorg/allbinary/util/ABHashtable;[Lorg/allbinary/ai/ArtificialIntelligenceInterface;Lorg/allbinary/layer/AllBinaryLayer;Lorg/allbinary/game/input/GameInput;" 'jm_getInstance_4)
 
 
-

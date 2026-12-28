@@ -41,4 +41,3 @@
   (let [o (JR/alloc 'OpenGLBitmapConfig)] (jinit_1 o p_bitmapConfig) o))
 
 
-

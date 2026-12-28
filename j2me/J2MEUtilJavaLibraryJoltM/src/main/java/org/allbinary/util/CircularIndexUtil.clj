@@ -113,4 +113,3 @@
         (JR/to-string-of (JR/invoke (JR/invoke (JR/invoke (JR/invoke (JR/invoke (JR/invoke (StringMaker/jnew_0) :jm_append_1 (JR/fget (JR/scall 'CommonLabels :jm_getInstance_0) :INDEX_LABEL)) :jm_appendint_1 (JR/fget this :index)) :jm_append_1 "lastIndex: ") :jm_appendint_1 (JR/fget this :lastIndex)) :jm_append_1 "size: ") :jm_appendint_1 (JR/fget this :size)))))
 
 
-

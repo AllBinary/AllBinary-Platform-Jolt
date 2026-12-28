@@ -40,4 +40,3 @@
   (let [o (JR/alloc 'MultipassState)] (jinit_0 o) o))
 
 
-

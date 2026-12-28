@@ -49,4 +49,3 @@
         (PropertyInitUtil/jstatic_instance)))
 
 
-

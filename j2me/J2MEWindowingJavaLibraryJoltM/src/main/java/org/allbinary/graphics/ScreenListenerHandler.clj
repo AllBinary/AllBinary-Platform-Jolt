@@ -65,4 +65,3 @@
         (JR/invoke (JR/fget this :screenListenerInterface) :jm_onFullScreenDisplay_0)))
 
 
-

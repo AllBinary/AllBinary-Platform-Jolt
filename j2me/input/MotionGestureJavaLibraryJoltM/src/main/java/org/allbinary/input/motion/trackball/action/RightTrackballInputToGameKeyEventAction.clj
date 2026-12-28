@@ -51,4 +51,3 @@
   (let [o (JR/alloc 'RightTrackballInputToGameKeyEventAction)] (jinit_0 o) o))
 
 
-

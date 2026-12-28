@@ -56,4 +56,3 @@
 (JR/signature 'MidletExitProcessorFactory :jm_getExitInstance_1 "Ljavax/microedition/midlet/MIDlet;" 'jm_getExitInstance_1)
 
 
-

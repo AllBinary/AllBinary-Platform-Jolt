@@ -49,4 +49,3 @@
   (let [o (JR/alloc 'NoSound)] (jinit_0 o) o))
 
 
-

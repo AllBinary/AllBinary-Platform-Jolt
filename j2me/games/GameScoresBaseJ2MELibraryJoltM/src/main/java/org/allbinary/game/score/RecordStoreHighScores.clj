@@ -140,7 +140,7 @@
                     (vreset! l_name (JR/invoke @l_inputStream :jm_readUTF_0))
                     (vreset! l_nextScore (JR/invoke @l_inputStream :jm_readLong_0))
                     (vreset! l_nextCurrentHighScore (HighScore/jnew_4 @l_id @l_name (JR/sget 'GameInfo "NONE") @l_nextScore))
-                    (if (== (JR/invoke (JR/fget this :recordComparatorInterface) :jm_compare_2 (JR/invoke @l_nextCurrentHighScore :jm_getAsBytes_0) (JR/invoke @l_bestHighScore :jm_getAsBytes_0)) (JR/sget 'RecordComparator "FOLLOWS"))
+                    (if (JR/eq (JR/invoke (JR/fget this :recordComparatorInterface) :jm_compare_2 (JR/invoke @l_nextCurrentHighScore :jm_getAsBytes_0) (JR/invoke @l_bestHighScore :jm_getAsBytes_0)) (JR/sget 'RecordComparator "FOLLOWS"))
                         (do
                         (vreset! l_bestHighScore @l_nextCurrentHighScore))))))
             (if (not (== (JR/invoke @l_bestHighScore :jm_getId_0) (unchecked-int (unchecked-negate (JR/c2i 1)))))
@@ -190,7 +190,7 @@
                         (do (vreset! l_index 0)
                             (JR/jfor true false (< @l_index @l_size) (do (JR/vinc l_index 1 :int false))
                             (vreset! l_highScore (JR/aget* (JR/fget @l_list :objectArray) @l_index))
-                            (if (== (JR/invoke (JR/fget this :recordComparatorInterface) :jm_compare_2 (JR/invoke @l_newHighScore :jm_getAsBytes_0) (JR/invoke @l_highScore :jm_getAsBytes_0)) (JR/sget 'RecordComparator "PRECEDES"))
+                            (if (JR/eq (JR/invoke (JR/fget this :recordComparatorInterface) :jm_compare_2 (JR/invoke @l_newHighScore :jm_getAsBytes_0) (JR/invoke @l_highScore :jm_getAsBytes_0)) (JR/sget 'RecordComparator "PRECEDES"))
                                 (do
                                 (vreset! l_lastIndex @l_index)
                                 (JR/jbreak)))))
@@ -243,7 +243,7 @@
                     (do (vreset! l_index 0)
                         (JR/jfor false false (< @l_index @l_size) (do (JR/vinc l_index 1 :int false))
                         (vreset! l_highScore (JR/aget* (JR/fget @l_list :objectArray) @l_index))
-                        (if (== (JR/invoke (JR/fget this :recordComparatorInterface) :jm_compare_2 (JR/invoke l_newHighScore :jm_getAsBytes_0) (JR/invoke @l_highScore :jm_getAsBytes_0)) (JR/sget 'RecordComparator "FOLLOWS"))
+                        (if (JR/eq (JR/invoke (JR/fget this :recordComparatorInterface) :jm_compare_2 (JR/invoke l_newHighScore :jm_getAsBytes_0) (JR/invoke @l_highScore :jm_getAsBytes_0)) (JR/sget 'RecordComparator "FOLLOWS"))
                             (do
                             (JR/invoke (JR/fget this :logUtil) :jm_putF_3 "Obtained a High Score" this "isBestScore")
                             (JR/jreturn true)))))))
@@ -268,6 +268,5 @@
             (JR/invoke @l_stringBuffer :jm_append_1 (JR/invoke @l_highScore :jm_getScoreString_0))
             (JR/invoke @l_stringBuffer :jm_append_1 (JR/fget (JR/scall 'CommonSeps :jm_getInstance_0) :COMMA_SEP))))
         (JR/to-string-of @l_stringBuffer)))
-
 
 

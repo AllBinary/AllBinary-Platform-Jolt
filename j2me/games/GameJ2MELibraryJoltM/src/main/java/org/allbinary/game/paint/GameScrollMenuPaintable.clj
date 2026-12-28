@@ -72,4 +72,3 @@
 (JR/signature 'GameScrollMenuPaintable :jm_setColor_1 "Lorg/allbinary/graphics/color/BasicColor;" 'jm_setColor_1)
 
 
-

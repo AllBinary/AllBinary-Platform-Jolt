@@ -92,4 +92,3 @@
 (JR/signature 'Line :jm_setP2_1 "Lorg/allbinary/graphics/GPoint;" 'jm_setP2_1)
 
 
-

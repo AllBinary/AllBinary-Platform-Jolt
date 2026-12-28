@@ -54,4 +54,3 @@
         (JR/scall 'NullPaintable :jm_getInstance_0)))
 
 
-

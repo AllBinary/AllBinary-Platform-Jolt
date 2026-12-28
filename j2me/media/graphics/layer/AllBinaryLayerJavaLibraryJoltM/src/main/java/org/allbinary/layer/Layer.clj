@@ -151,4 +151,3 @@
 (JR/signature 'Layer :jm_toStringAppend_1 "Lorg/allbinary/logic/string/StringMaker;" 'jm_toStringAppend_1)
 
 
-

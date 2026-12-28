@@ -54,4 +54,3 @@
         (TouchScreenTypesFactory/jstatic_instance)))
 
 
-

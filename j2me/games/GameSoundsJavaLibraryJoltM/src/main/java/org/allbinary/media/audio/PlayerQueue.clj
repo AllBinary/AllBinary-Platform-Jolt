@@ -96,4 +96,3 @@
         (JR/to-string-of (JR/invoke (JR/invoke (StringMaker/jnew_0) :jm_append_1 (PlayerQueue/jstatic_TOTAL)) :jm_appendint_1 (JR/invoke (JR/fget this :list) :jm_size_0)))))
 
 
-

@@ -64,4 +64,3 @@
   (let [o (JR/alloc 'NormalJ2MEDefaultGameInputMapping)] (jinit_0 o) o))
 
 
-

@@ -61,4 +61,3 @@
         (NoCompleteMotionGestureInputEventListener/jstatic_instance)))
 
 
-

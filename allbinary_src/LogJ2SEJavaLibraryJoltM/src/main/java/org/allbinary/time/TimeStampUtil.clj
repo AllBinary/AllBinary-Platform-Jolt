@@ -59,4 +59,3 @@
         (JR/invoke (JR/fget this :simpleDataFormat) :jm_format_1 @l_date)))
 
 
-

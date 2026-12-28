@@ -67,4 +67,3 @@
 (JR/signature 'IndependentVectorExplosionRotationAnimationFactory :jm_getInstanceAnimation_1 "Lorg/allbinary/animation/Animation;" 'jm_getInstanceAnimation_1)
 
 
-

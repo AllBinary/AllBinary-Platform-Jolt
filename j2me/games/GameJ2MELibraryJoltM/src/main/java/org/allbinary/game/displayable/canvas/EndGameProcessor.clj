@@ -67,4 +67,3 @@
                     (JR/invoke (JR/fget this :gameCanvas) :jm_setHighScoresPaintable_1 (JR/scall 'NullPaintable :jm_getInstance_0)))))))))))
 
 
-

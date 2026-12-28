@@ -37,4 +37,3 @@
   (let [o (JR/alloc 'ABStack)] (jinit_0 o) o))
 
 
-

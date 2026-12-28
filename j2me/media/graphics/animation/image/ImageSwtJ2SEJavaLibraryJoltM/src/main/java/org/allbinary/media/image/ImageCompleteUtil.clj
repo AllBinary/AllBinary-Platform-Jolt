@@ -52,4 +52,3 @@
 (JR/signature 'ImageCompleteUtil :jm_waitForImage_2 "Ljavax/microedition/lcdui/Image;Ljava/lang/String;" 'jm_waitForImage_2)
 
 
-

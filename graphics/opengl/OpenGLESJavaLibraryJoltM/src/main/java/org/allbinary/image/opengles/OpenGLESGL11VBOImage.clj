@@ -89,12 +89,12 @@
         (JR/aset* (JR/fget this :regionRectangleFloatArray) 6 (JR/f32 l_x))
         (JR/aset* (JR/fget this :regionRectangleFloatArray) 9 (JR/aget* (JR/fget this :regionRectangleFloatArray) 3))
         (JR/aset* (JR/fget this :regionRectangleFloatArray) 10 (JR/aget* (JR/fget this :regionRectangleFloatArray) 7))
-        (JR/aset* (JR/fget this :regionTextureRectangleFloatArray) 0 (/ (double l_x_src) (JR/f32 (JR/invoke this :jm_getWidth_0))))
-        (JR/aset* (JR/fget this :regionTextureRectangleFloatArray) 1 (/ (double (JR/add l_y_src l_height)) (JR/f32 (JR/invoke this :jm_getHeight_0))))
-        (JR/aset* (JR/fget this :regionTextureRectangleFloatArray) 2 (/ (double (JR/add l_x_src l_width)) (JR/f32 (JR/invoke this :jm_getWidth_0))))
+        (JR/aset* (JR/fget this :regionTextureRectangleFloatArray) 0 (/ (double l_x_src) (JR/invoke this :jm_getWidth_0)))
+        (JR/aset* (JR/fget this :regionTextureRectangleFloatArray) 1 (/ (double (JR/add l_y_src l_height)) (JR/invoke this :jm_getHeight_0)))
+        (JR/aset* (JR/fget this :regionTextureRectangleFloatArray) 2 (/ (double (JR/add l_x_src l_width)) (JR/invoke this :jm_getWidth_0)))
         (JR/aset* (JR/fget this :regionTextureRectangleFloatArray) 3 (JR/aget* (JR/fget this :regionTextureRectangleFloatArray) 1))
         (JR/aset* (JR/fget this :regionTextureRectangleFloatArray) 4 (JR/aget* (JR/fget this :regionTextureRectangleFloatArray) 0))
-        (JR/aset* (JR/fget this :regionTextureRectangleFloatArray) 5 (/ (double l_y_src) (JR/f32 (JR/invoke this :jm_getHeight_0))))
+        (JR/aset* (JR/fget this :regionTextureRectangleFloatArray) 5 (/ (double l_y_src) (JR/invoke this :jm_getHeight_0)))
         (JR/aset* (JR/fget this :regionTextureRectangleFloatArray) 6 (JR/aget* (JR/fget this :regionTextureRectangleFloatArray) 2))
         (JR/aset* (JR/fget this :regionTextureRectangleFloatArray) 7 (JR/aget* (JR/fget this :regionTextureRectangleFloatArray) 5))
         (JR/invoke (JR/fget this :glUtil) :jm_position_2 (JR/fget this :regionRectangleVertexFloatBuffer) 0)
@@ -116,8 +116,8 @@
   (let [ l_gl p_gl l_x p_x l_y p_y l_z p_z]
         (JR/aset* (JR/fget this :regionRectangleFloatArray) 0 (JR/f32 l_x))
         (JR/aset* (JR/fget this :regionRectangleFloatArray) 7 (JR/f32 (unchecked-int (unchecked-subtract (JR/invoke (JR/scall 'DisplayInfoSingleton :jm_getInstance_0) :jm_getLastHeight_0) l_y))))
-        (JR/aset* (JR/fget this :regionRectangleFloatArray) 1 (- (JR/aget* (JR/fget this :regionRectangleFloatArray) 7) (JR/f32 (JR/invoke this :jm_getHeight_0))))
-        (JR/aset* (JR/fget this :regionRectangleFloatArray) 3 (JR/f32 (unchecked-int (unchecked-add l_x (JR/invoke this :jm_getWidth_0)))))
+        (JR/aset* (JR/fget this :regionRectangleFloatArray) 1 (- (JR/aget* (JR/fget this :regionRectangleFloatArray) 7) (JR/invoke this :jm_getHeight_0)))
+        (JR/aset* (JR/fget this :regionRectangleFloatArray) 3 (JR/f32 (JR/add l_x (JR/invoke this :jm_getWidth_0))))
         (JR/aset* (JR/fget this :regionRectangleFloatArray) 4 (JR/aget* (JR/fget this :regionRectangleFloatArray) 1))
         (JR/aset* (JR/fget this :regionRectangleFloatArray) 6 (JR/f32 l_x))
         (JR/aset* (JR/fget this :regionRectangleFloatArray) 9 (JR/aget* (JR/fget this :regionRectangleFloatArray) 3))
@@ -135,6 +135,5 @@
         (JR/invoke l_gl :jm_glDisableClientState_1 (JR/sget 'GL10 "GL_TEXTURE_COORD_ARRAY"))
         (JR/invoke l_gl :jm_glDisable_1 (JR/sget 'GL10 "GL_TEXTURE_2D"))))
 (JR/signature 'OpenGLESGL11VBOImage :jm_draw_4 "Ljavax/microedition/khronos/opengles/GL10;III" 'jm_draw_4)
-
 
 

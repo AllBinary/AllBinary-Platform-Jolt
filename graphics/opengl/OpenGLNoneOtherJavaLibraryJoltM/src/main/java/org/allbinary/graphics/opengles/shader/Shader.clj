@@ -44,4 +44,3 @@
   (let [o (JR/alloc 'Shader)] (jinit_0 o) o))
 
 
-

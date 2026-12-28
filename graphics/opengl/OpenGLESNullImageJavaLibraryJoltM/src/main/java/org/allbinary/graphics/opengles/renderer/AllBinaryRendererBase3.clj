@@ -55,4 +55,3 @@
 (JR/signature 'AllBinaryRendererBase3 :jm_add_1 "Ljavax/microedition/lcdui/Image;" 'jm_add_1)
 
 
-

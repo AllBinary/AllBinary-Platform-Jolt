@@ -47,4 +47,3 @@
 (JR/signature 'TempHorizontalItemIndexDx :jm_getDx_4 "ILorg/allbinary/graphics/form/item/ABCustomItem;II" 'jm_getDx_4)
 
 
-

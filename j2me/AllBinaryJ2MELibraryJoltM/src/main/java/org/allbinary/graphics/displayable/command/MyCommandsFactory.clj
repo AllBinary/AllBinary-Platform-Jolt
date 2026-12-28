@@ -59,4 +59,3 @@
   (let [o (JR/alloc 'MyCommandsFactory)] (jinit_0 o) o))
 
 
-

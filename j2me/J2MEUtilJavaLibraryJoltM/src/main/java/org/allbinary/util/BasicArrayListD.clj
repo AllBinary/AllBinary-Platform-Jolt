@@ -39,4 +39,3 @@
   (let [o (JR/alloc 'BasicArrayListD)] (jinit_0 o) o))
 
 
-

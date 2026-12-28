@@ -79,4 +79,3 @@
         (JR/invoke (JR/fget this :logFormatUtil) :jm_get_4 @l_className (JR/fget this :functionName) (JR/fget this :specialMessage) (JR/fget this :exception))))
 
 
-

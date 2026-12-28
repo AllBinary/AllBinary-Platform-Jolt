@@ -46,4 +46,3 @@
         (ClientInformation/jnew_4 (JR/fget @l_stringUtil :NULL_STRING) (JR/fget @l_stringUtil :NULL_STRING) (JR/fget @l_stringUtil :NULL_STRING) (JR/fget @l_stringUtil :NULL_STRING))))
 
 
-

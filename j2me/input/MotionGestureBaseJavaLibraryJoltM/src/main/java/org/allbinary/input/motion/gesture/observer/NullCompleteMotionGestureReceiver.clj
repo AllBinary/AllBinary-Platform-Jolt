@@ -49,4 +49,3 @@
 (JR/signature 'NullCompleteMotionGestureReceiver :jm_onMotionGestureCompleted_1 "Lorg/allbinary/util/BasicArrayList;" 'jm_onMotionGestureCompleted_1)
 
 
-

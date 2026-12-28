@@ -121,4 +121,3 @@
 (JR/signature 'CollidableWeaponBehavior :jm_setCollided_1 "Z" 'jm_setCollided_1)
 
 
-

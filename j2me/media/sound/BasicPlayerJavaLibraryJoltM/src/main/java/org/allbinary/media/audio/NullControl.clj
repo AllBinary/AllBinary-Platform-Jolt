@@ -37,4 +37,3 @@
   (let [o (JR/alloc 'NullControl)] (jinit_0 o) o))
 
 
-

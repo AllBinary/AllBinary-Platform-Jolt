@@ -49,4 +49,3 @@
   (let [o (JR/alloc 'ThirdPartyStoreFactory)] (jinit_0 o) o))
 
 
-

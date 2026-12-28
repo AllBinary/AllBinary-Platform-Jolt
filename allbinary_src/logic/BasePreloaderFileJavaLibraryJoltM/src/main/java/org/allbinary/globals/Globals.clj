@@ -82,4 +82,3 @@
 (JR/signature 'Globals :jm_init_2 "Ljava/lang/ClassLoader;Ljava/lang/String;" 'jm_init_2)
 
 
-

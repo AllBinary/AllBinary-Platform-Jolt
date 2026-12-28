@@ -70,4 +70,3 @@
 (JR/signature 'ScrollMapEvent :jm_setDxDy_2 "II" 'jm_setDxDy_2)
 
 
-

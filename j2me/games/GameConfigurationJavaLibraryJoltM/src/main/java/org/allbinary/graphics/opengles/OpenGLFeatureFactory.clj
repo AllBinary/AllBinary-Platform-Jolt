@@ -93,4 +93,3 @@
   (let [o (JR/alloc 'OpenGLFeatureFactory)] (jinit_0 o) o))
 
 
-

@@ -39,4 +39,3 @@
   (let [o (JR/alloc 'GameFeature)] (jinit_1 o p_name) o))
 
 
-

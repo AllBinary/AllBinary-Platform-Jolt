@@ -54,4 +54,3 @@
         (IntermissionFactory/jstatic_instance)))
 
 
-

@@ -66,4 +66,3 @@
 (JR/signature 'AxisMathVectorUtil :jm_calculateZ_2 "JI" 'jm_calculateZ_2)
 
 
-

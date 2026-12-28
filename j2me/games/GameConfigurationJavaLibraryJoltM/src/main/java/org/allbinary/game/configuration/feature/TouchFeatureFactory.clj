@@ -57,4 +57,3 @@
   (let [o (JR/alloc 'TouchFeatureFactory)] (jinit_0 o) o))
 
 
-

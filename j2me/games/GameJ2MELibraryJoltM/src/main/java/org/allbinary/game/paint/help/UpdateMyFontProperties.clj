@@ -50,4 +50,3 @@
   (let [o (JR/alloc 'UpdateMyFontProperties)] (jinit_0 o) o))
 
 
-

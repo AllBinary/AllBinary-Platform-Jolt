@@ -43,4 +43,3 @@
 (JR/signature 'NumberLayersSequenceAIFactory :jm_getInstance_4 "I[Lorg/allbinary/ai/ArtificialIntelligenceInterface;Lorg/allbinary/layer/AllBinaryLayer;Lorg/allbinary/game/input/GameInput;" 'jm_getInstance_4)
 
 
-

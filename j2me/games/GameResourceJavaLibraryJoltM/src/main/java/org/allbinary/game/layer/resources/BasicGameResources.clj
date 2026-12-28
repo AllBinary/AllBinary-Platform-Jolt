@@ -89,4 +89,3 @@
         (JR/invoke (JR/scall 'GameGraphicsResourceUtil :jm_getInstance_0) :jm_getName_0)))
 
 
-

@@ -80,4 +80,3 @@
 (JR/signature 'SmallBasicColorCacheFactory :jm_getAndOrCreate_1 "I" 'jm_getAndOrCreate_1)
 
 
-

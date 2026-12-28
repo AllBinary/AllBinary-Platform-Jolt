@@ -43,7 +43,7 @@
     
 (defn jm_isDirectionKey_1 [this p_key]
   (let [ l_key p_key]
-        (if (or (or (or (== l_key (JR/sget 'Canvas "UP")) (== l_key (JR/sget 'Canvas "DOWN"))) (== l_key (JR/sget 'Canvas "LEFT"))) (== l_key (JR/sget 'Canvas "RIGHT")))
+        (if (or (or (or (JR/eq l_key (JR/sget 'Canvas "UP")) (JR/eq l_key (JR/sget 'Canvas "DOWN"))) (JR/eq l_key (JR/sget 'Canvas "LEFT"))) (JR/eq l_key (JR/sget 'Canvas "RIGHT")))
             (do
             true)
             (do
@@ -54,6 +54,5 @@
 (defn jm_getInstance_0 []
   (let [this nil]
         (GameKeyUtil/jstatic_instance)))
-
 
 

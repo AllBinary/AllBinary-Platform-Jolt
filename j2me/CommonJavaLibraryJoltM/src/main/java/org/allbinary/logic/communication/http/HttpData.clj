@@ -57,4 +57,3 @@
   (let [o (JR/alloc 'HttpData)] (jinit_0 o) o))
 
 
-

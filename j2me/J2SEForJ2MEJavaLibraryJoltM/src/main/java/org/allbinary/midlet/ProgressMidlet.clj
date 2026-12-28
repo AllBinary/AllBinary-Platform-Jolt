@@ -66,4 +66,3 @@
 (JR/signature 'ProgressMidlet :jm_exitProgress_1 "Z" 'jm_exitProgress_1)
 
 
-

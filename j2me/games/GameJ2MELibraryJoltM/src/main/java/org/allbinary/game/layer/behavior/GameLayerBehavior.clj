@@ -37,4 +37,3 @@
   (let [o (JR/alloc 'GameLayerBehavior)] (jinit_0 o) o))
 
 
-

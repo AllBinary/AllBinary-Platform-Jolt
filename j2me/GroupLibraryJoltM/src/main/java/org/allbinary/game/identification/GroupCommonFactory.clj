@@ -59,4 +59,3 @@
         (GroupCommonFactory/jstatic_instance)))
 
 
-

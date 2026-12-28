@@ -44,4 +44,3 @@
   (let [o (JR/alloc 'MineVectorData)] (jinit_0 o) o))
 
 
-

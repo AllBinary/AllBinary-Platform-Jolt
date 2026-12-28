@@ -39,4 +39,3 @@
   (let [o (JR/alloc 'SimpleCompositeShaderUpdater)] (jinit_4 o p_uniformBlockArray p_uniformArray p_attributeArray p_attributeHandleArray) o))
 
 
-

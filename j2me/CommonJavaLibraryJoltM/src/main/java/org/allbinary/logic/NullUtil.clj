@@ -67,4 +67,3 @@
         (NullUtil/jstatic_instance)))
 
 
-

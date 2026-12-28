@@ -50,7 +50,7 @@
     
 (defn jm_updateMeasurement_1 [this p_graphics]
   (let [ l_graphics p_graphics l_labelWidth (volatile! nil)]
-        (vreset! l_labelWidth (unchecked-int (unchecked-subtract (JR/invoke (JR/invoke l_graphics :jm_getFont_0) :jm_stringWidth_1 (JR/fget this :LABEL)) (JR/slength (JR/fget this :LABEL)))))
+        (vreset! l_labelWidth (- (JR/invoke (JR/invoke l_graphics :jm_getFont_0) :jm_stringWidth_1 (JR/fget this :LABEL)) (JR/slength (JR/fget this :LABEL))))
         (JR/fset this :valueX (unchecked-int (unchecked-add @l_labelWidth (JR/fget this :labelX))))
         (JR/fset this :myFontProcessor (JR/scall 'MyFontProcessor :jm_getInstance_0))))
 (JR/signature 'KeyValueDrawString :jm_updateMeasurement_1 "Ljavax/microedition/lcdui/Graphics;" 'jm_updateMeasurement_1)
@@ -68,6 +68,5 @@
   (let [ l_value p_value]
         (JR/fset this :value l_value)))
 (JR/signature 'KeyValueDrawString :jm_update_1 "Ljava/lang/String;" 'jm_update_1)
-
 
 

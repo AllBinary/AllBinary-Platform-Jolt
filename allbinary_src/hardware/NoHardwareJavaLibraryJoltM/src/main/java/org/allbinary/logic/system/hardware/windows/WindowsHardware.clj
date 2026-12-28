@@ -129,4 +129,3 @@
 (JR/signature 'WindowsHardware :jm_difference_1 "Lorg/allbinary/logic/system/hardware/HardwareInterface;" 'jm_difference_1)
 
 
-

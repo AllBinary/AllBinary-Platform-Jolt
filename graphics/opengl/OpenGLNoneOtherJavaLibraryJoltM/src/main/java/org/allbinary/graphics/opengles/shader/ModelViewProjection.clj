@@ -51,4 +51,3 @@
         (JR/fget (JR/scall 'NullUtil :jm_getInstance_0) :NULL_FLOAT_ARRAY)))
 
 
-

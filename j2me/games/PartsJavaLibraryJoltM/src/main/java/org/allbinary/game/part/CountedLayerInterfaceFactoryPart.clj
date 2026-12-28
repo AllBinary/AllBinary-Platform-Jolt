@@ -61,7 +61,7 @@
 (defn jm_updateMeasurement_1 [this p_graphics]
   (let [ l_graphics p_graphics l_font (volatile! nil)]
         (vreset! l_font (JR/invoke l_graphics :jm_getFont_0))
-        (CountedLayerInterfaceFactoryPart/jm_setXOffset_1 this (unchecked-int (unchecked-add (JR/invoke @l_font :jm_charsWidth_3 (JR/fget this :totalString) 0 (JR/invoke (JR/fget this :primitiveLongUtil) :jm_getCurrentTotalDigits_0)) (JR/ishr (JR/invoke @l_font :jm_getSize_0) 1))))
+        (CountedLayerInterfaceFactoryPart/jm_setXOffset_1 this (JR/add (JR/invoke @l_font :jm_charsWidth_3 (JR/fget this :totalString) 0 (JR/invoke (JR/fget this :primitiveLongUtil) :jm_getCurrentTotalDigits_0)) (JR/ishr (JR/invoke @l_font :jm_getSize_0) 1)))
         (JR/fset this :myFontProcessor (JR/scall 'MyFontProcessor :jm_getInstance_0))))
 (JR/signature 'CountedLayerInterfaceFactoryPart :jm_updateMeasurement_1 "Ljavax/microedition/lcdui/Graphics;" 'jm_updateMeasurement_1)
 
@@ -145,6 +145,5 @@
   (let [ l_countedPickedUpLayerInterfaceFactory p_countedPickedUpLayerInterfaceFactory]
         (JR/fset this :countedPickedUpLayerInterfaceFactory l_countedPickedUpLayerInterfaceFactory)))
 (JR/signature 'CountedLayerInterfaceFactoryPart :jm_setCountedPickedUpLayerInterfaceFactory_1 "Lorg/allbinary/game/layer/pickup/CountedPickedUpLayerInterfaceFactory;" 'jm_setCountedPickedUpLayerInterfaceFactory_1)
-
 
 

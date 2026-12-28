@@ -41,4 +41,3 @@
   (let [o (JR/alloc 'NoShakeAnimationListener)] (jinit_0 o) o))
 
 
-

@@ -39,7 +39,7 @@
     
 (defn jm_getInstance_0 [this]
   (let [ l_likelyhoodIntegerArray (volatile! nil) l_smallIntegerSingletonFactory (volatile! nil) l_repeatLikelyhoodIntegerArray (volatile! nil) l_inputProbability (volatile! nil)]
-        (vreset! l_likelyhoodIntegerArray (JR/anew "Object" 2 (unchecked-int (unchecked-add (JR/sget 'Canvas "KEY_NUM9") 1)) 2))
+        (vreset! l_likelyhoodIntegerArray (JR/anew "Object" 2 (JR/add (JR/sget 'Canvas "KEY_NUM9") 1) 2))
         (vreset! l_smallIntegerSingletonFactory (JR/scall 'SmallIntegerSingletonFactory :jm_getInstance_0))
         (JR/aset* (JR/aget* @l_likelyhoodIntegerArray (JR/sget 'Canvas "UP")) 0 (JR/invoke @l_smallIntegerSingletonFactory :jm_getAt_1 0))
         (JR/aset* (JR/aget* @l_likelyhoodIntegerArray (JR/sget 'Canvas "UP")) 1 (JR/invoke @l_smallIntegerSingletonFactory :jm_getAt_1 10))
@@ -55,7 +55,7 @@
         (JR/aset* (JR/aget* @l_likelyhoodIntegerArray (JR/sget 'Canvas "KEY_NUM9")) 1 (JR/invoke @l_smallIntegerSingletonFactory :jm_getAt_1 30))
         (JR/aset* (JR/aget* @l_likelyhoodIntegerArray (JR/sget 'Canvas "KEY_NUM1")) 0 (JR/invoke @l_smallIntegerSingletonFactory :jm_getAt_1 30))
         (JR/aset* (JR/aget* @l_likelyhoodIntegerArray (JR/sget 'Canvas "KEY_NUM1")) 1 (JR/invoke @l_smallIntegerSingletonFactory :jm_getAt_1 40))
-        (vreset! l_repeatLikelyhoodIntegerArray (JR/anew "Object" 1 (unchecked-int (unchecked-add (JR/sget 'Canvas "KEY_NUM9") 1))))
+        (vreset! l_repeatLikelyhoodIntegerArray (JR/anew "Object" 1 (JR/add (JR/sget 'Canvas "KEY_NUM9") 1)))
         (JR/aset* @l_repeatLikelyhoodIntegerArray (JR/sget 'Canvas "UP") (JR/invoke @l_smallIntegerSingletonFactory :jm_getAt_1 0))
         (JR/aset* @l_repeatLikelyhoodIntegerArray (JR/sget 'Canvas "DOWN") (JR/invoke @l_smallIntegerSingletonFactory :jm_getAt_1 0))
         (JR/aset* @l_repeatLikelyhoodIntegerArray (JR/sget 'Canvas "LEFT") (JR/invoke @l_smallIntegerSingletonFactory :jm_getAt_1 0))
@@ -65,6 +65,5 @@
         (JR/aset* @l_repeatLikelyhoodIntegerArray (JR/sget 'Canvas "KEY_NUM1") (JR/invoke @l_smallIntegerSingletonFactory :jm_getAt_1 10))
         (vreset! l_inputProbability (InputProbability/jnew_4 @l_likelyhoodIntegerArray @l_repeatLikelyhoodIntegerArray 42 (JR/sget 'NoTimeDelayHelper "SINGLETON")))
         (JR/invoke @l_inputProbability :jm_toHashtable_0)))
-
 
 

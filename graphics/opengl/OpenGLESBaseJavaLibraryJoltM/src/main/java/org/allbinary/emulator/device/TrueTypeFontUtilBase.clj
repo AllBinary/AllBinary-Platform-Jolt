@@ -126,4 +126,3 @@
         (unchecked-int (unchecked-multiply (unchecked-int (unchecked-subtract (JR/fget this :scale) 1)) (JR/fget this :cellSize)))))
 
 
-

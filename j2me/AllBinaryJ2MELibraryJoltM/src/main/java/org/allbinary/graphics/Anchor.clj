@@ -41,4 +41,3 @@
   (let [o (JR/alloc 'Anchor)] (jinit_0 o) o))
 
 
-

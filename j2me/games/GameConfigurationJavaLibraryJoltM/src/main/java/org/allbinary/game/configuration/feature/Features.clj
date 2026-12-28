@@ -150,4 +150,3 @@
 (JR/signature 'Features :jm_toggle_1 "Lorg/allbinary/game/configuration/feature/Feature;" 'jm_toggle_1)
 
 
-

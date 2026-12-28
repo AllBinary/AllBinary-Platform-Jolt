@@ -70,4 +70,3 @@
 (JR/signature 'CaptionAnimation :jm_paintThreedXYZ_4 "Ljavax/microedition/lcdui/Graphics;III" 'jm_paintThreedXYZ_4)
 
 
-

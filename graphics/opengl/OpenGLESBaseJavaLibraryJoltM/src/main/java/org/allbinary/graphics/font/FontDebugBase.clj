@@ -55,4 +55,3 @@
 (JR/signature 'FontDebugBase :jm_debugDimension_4 "Ljavax/microedition/lcdui/Font;FILorg/allbinary/logic/string/StringMaker;" 'jm_debugDimension_4)
 
 
-

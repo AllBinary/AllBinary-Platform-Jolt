@@ -42,4 +42,3 @@
         (ScreenInfo/jstatic_instance)))
 
 
-

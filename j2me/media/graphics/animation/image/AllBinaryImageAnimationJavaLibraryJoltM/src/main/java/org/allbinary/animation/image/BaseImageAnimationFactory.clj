@@ -105,10 +105,9 @@
         (vreset! l_stringBuffer (StringMaker/jnew_0))
         (JR/invoke @l_stringBuffer :jm_append_1 (JR/invoke-super java.lang.Object this :jm_toString_0))
         (JR/invoke @l_stringBuffer :jm_append_1 (JR/fget @l_commonLabels :HEIGHT_LABEL))
-        (JR/invoke @l_stringBuffer :jm_appendint_1 (JR/invoke (JR/fget this :image) :jm_getHeight_0))
+        (JR/invoke @l_stringBuffer :jm_appendint_1 (JR/i32 (JR/invoke (JR/fget this :image) :jm_getHeight_0)))
         (JR/invoke @l_stringBuffer :jm_append_1 (JR/fget @l_commonSeps :SPACE))
         (JR/invoke @l_stringBuffer :jm_append_1 (JR/to-string-of (JR/fget this :animationFactoryInitializationVisitor)))
         (JR/to-string-of @l_stringBuffer)))
-
 
 

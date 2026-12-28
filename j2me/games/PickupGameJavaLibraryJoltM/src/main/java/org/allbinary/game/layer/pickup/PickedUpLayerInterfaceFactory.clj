@@ -60,4 +60,3 @@
         (JR/fget this :pickedUpLayerType)))
 
 
-

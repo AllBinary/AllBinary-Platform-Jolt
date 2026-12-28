@@ -39,4 +39,3 @@
   (let [o (JR/alloc 'CollidableInterfaceLayerManager)] (jinit_0 o) o))
 
 
-

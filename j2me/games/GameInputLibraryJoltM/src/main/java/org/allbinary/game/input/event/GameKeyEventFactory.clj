@@ -87,4 +87,3 @@
 (JR/signature 'GameKeyEventFactory :jm_getInstanceForInput_2 "Lorg/allbinary/game/input/GameKeyEventSourceInterface;Lorg/allbinary/game/input/Input;" 'jm_getInstanceForInput_2)
 
 
-

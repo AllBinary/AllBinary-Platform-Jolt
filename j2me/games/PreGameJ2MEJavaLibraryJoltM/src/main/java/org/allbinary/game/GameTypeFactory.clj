@@ -56,4 +56,3 @@
         (GameTypeFactory/jstatic_instance)))
 
 
-

@@ -41,4 +41,3 @@
   (let [o (JR/alloc 'SpecialGameInputProcessor)] (jinit_1 o p_collidableDestroyableDamageableLayer) o))
 
 
-

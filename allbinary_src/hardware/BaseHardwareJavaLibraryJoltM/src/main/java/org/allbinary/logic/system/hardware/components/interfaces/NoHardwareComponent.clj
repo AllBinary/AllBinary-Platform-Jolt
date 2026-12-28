@@ -60,4 +60,3 @@
         (JR/fget (JR/scall 'StringUtil :jm_getInstance_0) :NULL_STRING)))
 
 
-

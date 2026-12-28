@@ -46,4 +46,3 @@
         (LayerManagerNoDebug/jstatic_instance)))
 
 
-

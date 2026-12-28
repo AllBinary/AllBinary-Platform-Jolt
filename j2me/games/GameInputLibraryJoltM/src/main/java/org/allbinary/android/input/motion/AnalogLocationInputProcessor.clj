@@ -43,4 +43,3 @@
 (JR/signature 'AnalogLocationInputProcessor :jm_process_2 "Lorg/allbinary/layer/AllBinaryLayerManager;Lorg/allbinary/game/input/analog/AnalogLocationInput;" 'jm_process_2)
 
 
-

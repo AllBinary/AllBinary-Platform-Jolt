@@ -51,4 +51,3 @@
         (LastFetchHighScoresFactory/jstatic_instance)))
 
 
-

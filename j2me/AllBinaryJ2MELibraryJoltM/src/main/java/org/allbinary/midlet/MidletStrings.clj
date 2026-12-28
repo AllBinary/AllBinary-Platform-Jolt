@@ -48,4 +48,3 @@
         (MidletStrings/jstatic_instance)))
 
 
-

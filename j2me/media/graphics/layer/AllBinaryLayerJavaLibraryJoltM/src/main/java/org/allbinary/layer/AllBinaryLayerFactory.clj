@@ -46,4 +46,3 @@
         (AllBinaryLayer/jnew_3 (JR/fget (JR/scall 'StringUtil :jm_getInstance_0) :EMPTY_STRING) (JR/fget this :rectangle) (JR/scall 'ViewPosition :jm_getInstanceD_0))))
 
 
-

@@ -101,4 +101,3 @@
         (JR/invoke @l_ownerLayerInterface :jm_setPosition_3 (JR/invoke @l_ownerLayerInterface :jm_getXP_0) @l_y (JR/invoke @l_ownerLayerInterface :jm_getZP_0))))
 
 
-

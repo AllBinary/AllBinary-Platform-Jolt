@@ -39,4 +39,3 @@
   (let [o (JR/alloc 'OptimizedTickableLayerManager)] (jinit_0 o) o))
 
 
-

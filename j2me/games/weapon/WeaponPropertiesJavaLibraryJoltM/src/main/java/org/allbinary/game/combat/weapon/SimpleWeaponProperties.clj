@@ -81,4 +81,3 @@
 (JR/signature 'SimpleWeaponProperties :jm_setRange_1 "I" 'jm_setRange_1)
 
 
-

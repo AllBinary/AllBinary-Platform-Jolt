@@ -72,4 +72,3 @@
         (ComponentFactory/jstatic_instance)))
 
 
-

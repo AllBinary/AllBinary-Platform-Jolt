@@ -45,4 +45,3 @@
   (let [o (JR/alloc 'NullImage)] (jinit_0 o) o))
 
 
-

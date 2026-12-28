@@ -84,4 +84,3 @@
         (JR/fget this :lastHalfHeight)))
 
 
-

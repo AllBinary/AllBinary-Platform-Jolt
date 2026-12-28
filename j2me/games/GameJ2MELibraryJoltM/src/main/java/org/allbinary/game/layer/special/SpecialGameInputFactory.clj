@@ -41,4 +41,3 @@
   (let [o (JR/alloc 'SpecialGameInputFactory)] (jinit_0 o) o))
 
 
-

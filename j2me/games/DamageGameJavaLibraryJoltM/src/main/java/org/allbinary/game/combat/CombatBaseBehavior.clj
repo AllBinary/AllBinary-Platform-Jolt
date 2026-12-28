@@ -69,4 +69,3 @@
 (JR/signature 'CombatBaseBehavior :jm_setReadyForExplosion_1 "Z" 'jm_setReadyForExplosion_1)
 
 
-

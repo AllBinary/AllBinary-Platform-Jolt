@@ -45,4 +45,3 @@
 (JR/signature 'SpecialAnalogLeftGameInputProcessor :jm_processAnalog_3 "Lorg/allbinary/layer/AllBinaryLayerManager;Lorg/allbinary/game/input/event/GameKeyEvent;I" 'jm_processAnalog_3)
 
 
-

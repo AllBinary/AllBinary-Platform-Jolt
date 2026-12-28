@@ -66,4 +66,3 @@
         (PickedUpLayerTypeFactory/jstatic_instance)))
 
 
-

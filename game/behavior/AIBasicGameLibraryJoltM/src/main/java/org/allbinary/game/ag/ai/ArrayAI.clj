@@ -55,4 +55,3 @@
         (JR/fget this :artificialIntelligenceInterfaceArray)))
 
 
-

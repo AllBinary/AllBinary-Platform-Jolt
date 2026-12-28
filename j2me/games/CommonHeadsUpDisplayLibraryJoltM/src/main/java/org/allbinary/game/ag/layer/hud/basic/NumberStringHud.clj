@@ -59,7 +59,7 @@
 (defn jm_updateMeasurement_1 [this p_graphics]
   (let [ l_graphics p_graphics l_font (volatile! nil)]
         (vreset! l_font (JR/invoke l_graphics :jm_getFont_0))
-        (JR/fset this :offset (unchecked-int (unchecked-add (JR/invoke @l_font :jm_stringWidth_1 (JR/fget this :prependString)) (JR/scall 'MyFontProcessor :jm_defaultCharWidth_1 @l_font))))
+        (JR/fset this :offset (JR/add (JR/invoke @l_font :jm_stringWidth_1 (JR/fget this :prependString)) (JR/scall 'MyFontProcessor :jm_defaultCharWidth_1 @l_font)))
         (JR/invoke-super 'BasicHud this :jm_updateMeasurement_1 l_graphics)))
 (JR/signature 'NumberStringHud :jm_updateMeasurement_1 "Ljavax/microedition/lcdui/Graphics;" 'jm_updateMeasurement_1)
 
@@ -115,6 +115,5 @@
   (let [ l_graphics p_graphics]
         nil))
 (JR/signature 'NumberStringHud :jm_paintThreed_1 "Ljavax/microedition/lcdui/Graphics;" 'jm_paintThreed_1)
-
 
 

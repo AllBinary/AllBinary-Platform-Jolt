@@ -56,4 +56,3 @@
   (let [o (JR/alloc 'LogConfigTypeFactory)] (jinit_0 o) o))
 
 
-

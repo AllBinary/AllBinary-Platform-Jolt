@@ -69,4 +69,3 @@
 (JR/signature 'ThreadUtil :jm_join_1 "Ljava/lang/Thread;" 'jm_join_1)
 
 
-

@@ -53,4 +53,3 @@
   (let [o (JR/alloc 'HudResources)] (jinit_0 o) o))
 
 
-

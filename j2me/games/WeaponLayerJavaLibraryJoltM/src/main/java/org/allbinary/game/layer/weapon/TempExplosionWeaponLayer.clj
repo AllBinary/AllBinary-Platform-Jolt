@@ -42,4 +42,3 @@
 (JR/signature 'TempExplosionWeaponLayer :jm_processTick_1 "Lorg/allbinary/layer/AllBinaryLayerManager;" 'jm_processTick_1)
 
 
-

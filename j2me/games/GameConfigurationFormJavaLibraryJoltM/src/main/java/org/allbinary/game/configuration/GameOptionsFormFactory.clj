@@ -63,4 +63,3 @@
 (JR/signature 'GameOptionsFormFactory :jm_init_4 "Ljavax/microedition/lcdui/CommandListener;Ljava/lang/String;Lorg/allbinary/graphics/color/BasicColor;Lorg/allbinary/graphics/color/BasicColor;" 'jm_init_4)
 
 
-

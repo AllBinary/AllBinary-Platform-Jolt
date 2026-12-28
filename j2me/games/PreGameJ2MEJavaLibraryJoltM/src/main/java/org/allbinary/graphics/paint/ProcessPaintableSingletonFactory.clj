@@ -49,4 +49,3 @@
         (ProcessPaintableSingletonFactory/jstatic_SINGLETON)))
 
 
-

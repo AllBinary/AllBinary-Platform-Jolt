@@ -67,4 +67,3 @@
 (JR/signature 'J2MEGameInputMapping :jm_isSystemInput_1 "Lorg/allbinary/game/input/Input;" 'jm_isSystemInput_1)
 
 
-

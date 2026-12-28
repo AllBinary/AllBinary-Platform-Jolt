@@ -46,4 +46,3 @@
         (ModifierOpenGLESImageProcessor/jstatic_instanceC)))
 
 
-

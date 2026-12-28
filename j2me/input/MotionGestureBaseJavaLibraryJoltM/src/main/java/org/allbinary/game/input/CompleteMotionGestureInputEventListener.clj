@@ -37,4 +37,3 @@
 (JR/signature 'CompleteMotionGestureInputEventListener :jm_onCompleteMotionGestureInputEvent_1 "Lorg/allbinary/game/input/CompleteMotionGestureInputEvent;" 'jm_onCompleteMotionGestureInputEvent_1)
 
 
-

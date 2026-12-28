@@ -56,4 +56,3 @@
         (LayerPlacementTypeFactory/jstatic_instance)))
 
 
-

@@ -46,4 +46,3 @@
         (NullWaitGameRunnable/jstatic_instance)))
 
 
-

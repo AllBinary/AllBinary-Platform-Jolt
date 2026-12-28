@@ -54,4 +54,3 @@
         (Visitor/jstatic_instance)))
 
 
-

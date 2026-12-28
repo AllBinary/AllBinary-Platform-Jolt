@@ -61,4 +61,3 @@
   (let [o (JR/alloc 'GameInfoData)] (jinit_0 o) o))
 
 
-

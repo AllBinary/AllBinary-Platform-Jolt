@@ -54,4 +54,3 @@
 (JR/signature 'OpenGLBitmapFactory :jm_createBitmap_1 "Ljavax/microedition/lcdui/Image;" 'jm_createBitmap_1)
 
 
-

@@ -48,4 +48,3 @@
         (SWTProcessorUtil/jstatic_instance)))
 
 
-

@@ -88,4 +88,3 @@
         (BasicUserRoleFactory/jstatic_instance)))
 
 
-

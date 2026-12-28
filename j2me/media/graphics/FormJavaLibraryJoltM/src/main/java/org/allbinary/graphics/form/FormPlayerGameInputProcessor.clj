@@ -46,4 +46,3 @@
         (JR/invoke (JR/invoke (JR/fget this :playerGameInputCompositeInterface) :jm_getPlayerGameInput_0) :jm_update_0)))
 
 
-

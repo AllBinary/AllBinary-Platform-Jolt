@@ -598,4 +598,3 @@
 (JR/signature 'NullGL10 :jm_glPolygonMode_2 "II" 'jm_glPolygonMode_2)
 
 
-

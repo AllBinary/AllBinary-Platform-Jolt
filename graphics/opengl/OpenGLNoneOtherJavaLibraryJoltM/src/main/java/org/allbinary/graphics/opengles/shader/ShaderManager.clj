@@ -68,4 +68,3 @@
 (JR/signature 'ShaderManager :jm_loadShader_4 "Ljavax/microedition/khronos/opengles/GL10;Ljava/lang/String;Lorg/allbinary/util/BasicArrayList;I" 'jm_loadShader_4)
 
 
-

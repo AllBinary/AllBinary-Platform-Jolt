@@ -62,8 +62,8 @@
 (defn jm_updateMeasurement_1 [this p_graphics]
   (let [ l_graphics p_graphics l_font (volatile! nil)]
         (vreset! l_font (JR/invoke l_graphics :jm_getFont_0))
-        (JR/fset this :updateMaxWidth (unchecked-int (unchecked-multiply (JR/invoke @l_font :jm_getSize_0) 4)))
-        (JR/fset this :offset (unchecked-int (unchecked-add (JR/invoke @l_font :jm_charsWidth_3 (JR/fget this :levelString) 0 (JR/alen (JR/fget this :levelString))) (JR/invoke @l_font :jm_getSize_0))))
+        (JR/fset this :updateMaxWidth (* (JR/invoke @l_font :jm_getSize_0) 4))
+        (JR/fset this :offset (JR/add (JR/invoke @l_font :jm_charsWidth_3 (JR/fget this :levelString) 0 (JR/alen (JR/fget this :levelString))) (JR/invoke @l_font :jm_getSize_0)))
         (JR/invoke-super 'BasicHud this :jm_updateMeasurement_1 l_graphics)))
 (JR/signature 'LevelHudWidget :jm_updateMeasurement_1 "Ljavax/microedition/lcdui/Graphics;" 'jm_updateMeasurement_1)
 
@@ -115,6 +115,5 @@
   (let [ l_graphics p_graphics]
         nil))
 (JR/signature 'LevelHudWidget :jm_paintThreed_1 "Ljavax/microedition/lcdui/Graphics;" 'jm_paintThreed_1)
-
 
 

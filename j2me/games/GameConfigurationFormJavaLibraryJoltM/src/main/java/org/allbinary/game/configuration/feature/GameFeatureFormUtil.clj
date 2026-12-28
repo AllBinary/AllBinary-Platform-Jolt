@@ -104,4 +104,3 @@
 (JR/signature 'GameFeatureFormUtil :jm_setDefault_1 "Lorg/allbinary/graphics/displayable/screen/CommandForm;" 'jm_setDefault_1)
 
 
-

@@ -145,4 +145,3 @@
         (JR/invoke @l_disposalUtil :jm_disposeImage_1 (JR/fget this :currentImage))))
 
 
-

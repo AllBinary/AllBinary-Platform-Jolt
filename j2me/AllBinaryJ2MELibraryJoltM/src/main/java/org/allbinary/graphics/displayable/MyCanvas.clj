@@ -243,4 +243,3 @@
 (JR/signature 'MyCanvas :jm_nextSong_3 "Lorg/allbinary/media/audio/Sound;II" 'jm_nextSong_3)
 
 
-

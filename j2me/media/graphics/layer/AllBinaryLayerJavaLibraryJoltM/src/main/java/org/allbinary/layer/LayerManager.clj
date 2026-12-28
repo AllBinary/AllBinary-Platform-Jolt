@@ -137,4 +137,3 @@
 (JR/signature 'LayerManager :jm_paint_3 "Ljavax/microedition/lcdui/Graphics;II" 'jm_paint_3)
 
 
-

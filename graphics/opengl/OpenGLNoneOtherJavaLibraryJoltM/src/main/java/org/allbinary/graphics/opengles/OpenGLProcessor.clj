@@ -35,4 +35,3 @@
 (JR/signature 'OpenGLProcessor :jm_process_1 "Ljavax/microedition/khronos/opengles/GL10;" 'jm_process_1)
 
 
-

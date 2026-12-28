@@ -54,4 +54,3 @@
         (EventStrings/jstatic_instance)))
 
 
-

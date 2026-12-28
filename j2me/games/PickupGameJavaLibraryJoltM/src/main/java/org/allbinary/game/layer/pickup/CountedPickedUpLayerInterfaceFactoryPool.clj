@@ -60,4 +60,3 @@
         (CountedPickedUpLayerInterfaceFactoryPool/jstatic_set_SINGLETON (CountedPickedUpLayerInterfaceFactoryPool/jnew_0))))
 
 
-

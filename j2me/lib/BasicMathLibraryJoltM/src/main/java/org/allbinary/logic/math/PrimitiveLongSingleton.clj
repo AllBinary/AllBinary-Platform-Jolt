@@ -68,4 +68,3 @@
 (JR/signature 'PrimitiveLongSingleton :jm_getNumberFromChar_1 "C" 'jm_getNumberFromChar_1)
 
 
-

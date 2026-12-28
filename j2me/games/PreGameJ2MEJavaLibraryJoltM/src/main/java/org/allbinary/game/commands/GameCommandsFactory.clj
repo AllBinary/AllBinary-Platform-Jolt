@@ -106,4 +106,3 @@
   (let [o (JR/alloc 'GameCommandsFactory)] (jinit_0 o) o))
 
 
-

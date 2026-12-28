@@ -46,4 +46,3 @@
         (LicenseStupidTimerFactory/jstatic_instance)))
 
 
-

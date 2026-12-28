@@ -41,4 +41,3 @@
   (let [o (JR/alloc 'NamedAngle)] (jinit_2 o p_angle p_name) o))
 
 
-

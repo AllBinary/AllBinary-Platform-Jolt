@@ -130,4 +130,3 @@
 (JR/signature 'LogFormatUtil :jm_getO_1 "Ljava/lang/Object;" 'jm_getO_1)
 
 
-

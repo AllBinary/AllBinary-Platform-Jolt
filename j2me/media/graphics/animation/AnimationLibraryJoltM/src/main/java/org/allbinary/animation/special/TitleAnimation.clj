@@ -168,4 +168,3 @@
 (JR/signature 'TitleAnimation :jm_paintXY_3 "Ljavax/microedition/lcdui/Graphics;II" 'jm_paintXY_3)
 
 
-

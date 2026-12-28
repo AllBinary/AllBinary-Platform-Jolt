@@ -136,4 +136,3 @@
 (JR/signature 'VectorBaseRotationAnimation :jm_setBasicColorP_1 "Lorg/allbinary/graphics/color/BasicColor;" 'jm_setBasicColorP_1)
 
 
-

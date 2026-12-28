@@ -67,4 +67,3 @@
   (let [o (JR/alloc 'GraphicsFeatureFactory)] (jinit_0 o) o))
 
 
-

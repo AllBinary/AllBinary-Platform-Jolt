@@ -32,7 +32,7 @@
     
 (defn jinit_3 [this p_sprite p_image p_animationBehavior]
   (let [ l_sprite p_sprite l_image p_image l_animationBehavior p_animationBehavior]
-        (HackRotationSpriteIndexedAnimation/jinit_4 this l_sprite l_image (JR/scall 'AngleInfo :jm_getInstance_1 (JR/i16 (JR/idiv (JR/fget (JR/scall 'AngleFactory :jm_getInstance_0) :TOTAL_ANGLE) (JR/invoke l_sprite :jm_getRawFrameCount_0)))) l_animationBehavior) (jinitfields this)
+        (HackRotationSpriteIndexedAnimation/jinit_4 this l_sprite l_image (JR/scall 'AngleInfo :jm_getInstance_1 (JR/i16 (JR/div (JR/fget (JR/scall 'AngleFactory :jm_getInstance_0) :TOTAL_ANGLE) (JR/invoke l_sprite :jm_getRawFrameCount_0)))) l_animationBehavior) (jinitfields this)
         (JR/invoke (JR/fget this :angleInfo) :jm_adjustAngle_1 (JR/invoke (JR/fget this :sprite) :jm_getFrame_0)))
   this)
 
@@ -82,6 +82,5 @@
   (let [ l_angle p_angle]
         (JR/invoke this :jm_setFrame_1 (JR/invoke (JR/fget this :frameUtil) :jm_getFrameForAngle_2 l_angle (JR/invoke (JR/invoke (JR/fget this :angleInfo) :jm_getAngleIncrementInfo_0) :jm_getAngleIncrement_0)))))
 (JR/signature 'AllBinarySpriteRotationAnimation :jm_adjustFrame_1 "S" 'jm_adjustFrame_1)
-
 
 

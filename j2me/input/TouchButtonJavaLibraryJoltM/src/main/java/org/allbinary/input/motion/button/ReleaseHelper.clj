@@ -55,4 +55,3 @@
 (JR/signature 'ReleaseHelper :jm_release_2 "Lorg/allbinary/input/motion/button/TouchButtonInput;I" 'jm_release_2)
 
 
-

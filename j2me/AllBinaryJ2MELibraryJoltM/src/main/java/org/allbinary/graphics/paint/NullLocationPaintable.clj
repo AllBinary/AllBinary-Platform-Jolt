@@ -46,4 +46,3 @@
         (NullLocationPaintable/jstatic_instanceC)))
 
 
-

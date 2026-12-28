@@ -48,4 +48,3 @@
         (IndexedAnimationBehavior/jnew_2 (JR/fget this :loopTotal) (JR/fget this :frameDelayTime))))
 
 
-

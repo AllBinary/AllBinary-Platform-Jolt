@@ -164,4 +164,3 @@
 (JR/signature 'OpenGLESGL10Image :jm_draw_4 "Ljavax/microedition/khronos/opengles/GL10;III" 'jm_draw_4)
 
 
-

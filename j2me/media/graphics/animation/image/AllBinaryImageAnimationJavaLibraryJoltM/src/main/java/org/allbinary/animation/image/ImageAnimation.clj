@@ -106,4 +106,3 @@
         (JR/invoke (JR/scall 'DisposalUtil :jm_getInstance_0) :jm_disposeImage_1 (JR/fget this :image))))
 
 
-

@@ -43,4 +43,3 @@
 (JR/signature 'HighScoresCanvasChangeLevelInputProcessorFactory :jm_getInstance_1 "Lorg/allbinary/game/score/displayable/HighScoresCanvas;" 'jm_getInstance_1)
 
 
-

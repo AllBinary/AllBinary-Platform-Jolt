@@ -51,4 +51,3 @@
   (let [o (JR/alloc 'RollRightOrientationInputToGameKeyEventAction)] (jinit_0 o) o))
 
 
-

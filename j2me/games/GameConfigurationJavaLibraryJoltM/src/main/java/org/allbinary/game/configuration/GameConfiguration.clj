@@ -67,7 +67,7 @@
             (do
             (vreset! l_oldValue (JR/fget this :value))
             (JR/fset this :value l_value)
-            (JR/invoke (JR/scall 'GameFeatureEventHandler :jm_getInstance_0) :jm_fireEvent_1 (GameFeatureEvent/jnew_2 this (JR/to-string-of (JR/invoke (JR/invoke (JR/invoke (JR/invoke (JR/invoke (StringMaker/jnew_0) :jm_append_1 (JR/fget this :name)) :jm_append_1 " value: from: ") :jm_appendint_1 (JR/invoke @l_oldValue :jm_intValue_0)) :jm_append_1 " to ") :jm_appendint_1 (JR/invoke (JR/fget this :value) :jm_intValue_0)))))))))
+            (JR/invoke (JR/scall 'GameFeatureEventHandler :jm_getInstance_0) :jm_fireEvent_1 (GameFeatureEvent/jnew_2 this (JR/to-string-of (JR/invoke (JR/invoke (JR/invoke (JR/invoke (JR/invoke (StringMaker/jnew_0) :jm_append_1 (JR/fget this :name)) :jm_append_1 " value: from: ") :jm_appendint_1 (JR/i32 (JR/invoke @l_oldValue :jm_intValue_0))) :jm_append_1 " to ") :jm_appendint_1 (JR/i32 (JR/invoke (JR/fget this :value) :jm_intValue_0))))))))))
 (JR/signature 'GameConfiguration :jm_setValue_1 "Ljava/lang/Integer;" 'jm_setValue_1)
 
     
@@ -131,13 +131,13 @@
         (JR/invoke @l_stringBuffer :jm_append_1 "Name: ")
         (JR/invoke @l_stringBuffer :jm_append_1 (JR/fget this :name))
         (JR/invoke @l_stringBuffer :jm_append_1 " Min: ")
-        (JR/invoke @l_stringBuffer :jm_appendint_1 (JR/invoke (JR/invoke this :jm_getMinValue_0) :jm_intValue_0))
+        (JR/invoke @l_stringBuffer :jm_appendint_1 (JR/i32 (JR/invoke (JR/invoke this :jm_getMinValue_0) :jm_intValue_0)))
         (JR/invoke @l_stringBuffer :jm_append_1 " Max: ")
-        (JR/invoke @l_stringBuffer :jm_appendint_1 (JR/invoke (JR/invoke this :jm_getMaxValue_0) :jm_intValue_0))
+        (JR/invoke @l_stringBuffer :jm_appendint_1 (JR/i32 (JR/invoke (JR/invoke this :jm_getMaxValue_0) :jm_intValue_0)))
         (JR/invoke @l_stringBuffer :jm_append_1 " Value: ")
-        (JR/invoke @l_stringBuffer :jm_appendint_1 (JR/invoke (JR/invoke this :jm_getValue_0) :jm_intValue_0))
+        (JR/invoke @l_stringBuffer :jm_appendint_1 (JR/i32 (JR/invoke (JR/invoke this :jm_getValue_0) :jm_intValue_0)))
         (JR/invoke @l_stringBuffer :jm_append_1 " Default: ")
-        (JR/invoke @l_stringBuffer :jm_appendint_1 (JR/invoke (JR/invoke this :jm_getDefaultValue_0) :jm_intValue_0))
+        (JR/invoke @l_stringBuffer :jm_appendint_1 (JR/i32 (JR/invoke (JR/invoke this :jm_getDefaultValue_0) :jm_intValue_0)))
         (JR/invoke @l_stringBuffer :jm_append_1 " Modifiable: ")
         (JR/invoke @l_stringBuffer :jm_appendboolean_1 (JR/invoke (JR/invoke this :jm_isModifiable_0) :jm_booleanValue_0))
         (JR/to-string-of @l_stringBuffer)))
@@ -152,6 +152,5 @@
 (defn jm_isModifiable_0 [this]
   (let []
         (JR/fget this :modifiable)))
-
 
 

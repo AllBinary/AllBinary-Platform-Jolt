@@ -74,12 +74,12 @@
     
 (defn jm_setExpirationCalendar_7 [this p_calendar p_yearsString p_monthsString p_daysString p_hoursString p_minutesString p_secondsString]
   (let [ l_calendar p_calendar l_yearsString p_yearsString l_monthsString p_monthsString l_daysString p_daysString l_hoursString p_hoursString l_minutesString p_minutesString l_secondsString p_secondsString l_year (volatile! nil) l_month (volatile! nil) l_day (volatile! nil) l_hour (volatile! nil) l_minute (volatile! nil) l_second (volatile! nil)]
-        (vreset! l_year (unchecked-int (unchecked-add (JR/invoke l_calendar :jm_get_1 java.util.Calendar/YEAR) (JR/invoke (long l_yearsString) :jm_intValue_0))))
-        (vreset! l_month (unchecked-int (unchecked-add (JR/invoke l_calendar :jm_get_1 java.util.Calendar/MONTH) (JR/invoke (long l_monthsString) :jm_intValue_0))))
-        (vreset! l_day (unchecked-int (unchecked-add (JR/invoke l_calendar :jm_get_1 java.util.Calendar/DAY_OF_MONTH) (JR/invoke (long l_daysString) :jm_intValue_0))))
-        (vreset! l_hour (unchecked-int (unchecked-add (JR/invoke l_calendar :jm_get_1 java.util.Calendar/HOUR) (JR/invoke (long l_hoursString) :jm_intValue_0))))
-        (vreset! l_minute (unchecked-int (unchecked-add (JR/invoke l_calendar :jm_get_1 java.util.Calendar/MINUTE) (JR/invoke (long l_minutesString) :jm_intValue_0))))
-        (vreset! l_second (unchecked-int (unchecked-add (JR/invoke l_calendar :jm_get_1 java.util.Calendar/SECOND) (JR/invoke (long l_secondsString) :jm_intValue_0))))
+        (vreset! l_year (JR/add (JR/invoke l_calendar :jm_get_1 java.util.Calendar/YEAR) (JR/invoke (long l_yearsString) :jm_intValue_0)))
+        (vreset! l_month (JR/add (JR/invoke l_calendar :jm_get_1 java.util.Calendar/MONTH) (JR/invoke (long l_monthsString) :jm_intValue_0)))
+        (vreset! l_day (JR/add (JR/invoke l_calendar :jm_get_1 java.util.Calendar/DAY_OF_MONTH) (JR/invoke (long l_daysString) :jm_intValue_0)))
+        (vreset! l_hour (JR/add (JR/invoke l_calendar :jm_get_1 java.util.Calendar/HOUR) (JR/invoke (long l_hoursString) :jm_intValue_0)))
+        (vreset! l_minute (JR/add (JR/invoke l_calendar :jm_get_1 java.util.Calendar/MINUTE) (JR/invoke (long l_minutesString) :jm_intValue_0)))
+        (vreset! l_second (JR/add (JR/invoke l_calendar :jm_get_1 java.util.Calendar/SECOND) (JR/invoke (long l_secondsString) :jm_intValue_0)))
         (JR/invoke l_calendar :jm_set_6 @l_year @l_month @l_day @l_hour @l_minute @l_second)))
 (JR/signature 'TimeUtil :jm_setExpirationCalendar_7 "Ljava/util/Calendar;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;" 'jm_setExpirationCalendar_7)
 
@@ -91,6 +91,5 @@
         (vreset! l_timeDelta (JR/invoke (TimeUtil/jstatic_calendar) :jm_getTimeInMillis_0))
         (unchecked-subtract @l_timeDelta @l_time)))
 (JR/signature 'TimeUtil :jm_getTotalTime_6 "Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;" 'jm_getTotalTime_6)
-
 
 

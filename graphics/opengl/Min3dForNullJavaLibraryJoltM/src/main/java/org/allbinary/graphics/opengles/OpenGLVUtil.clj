@@ -46,4 +46,3 @@
         (OpenGLVUtil/jstatic_instance)))
 
 
-

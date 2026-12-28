@@ -141,4 +141,3 @@
         (JR/fget this :pointBasicArrayList)))
 
 
-

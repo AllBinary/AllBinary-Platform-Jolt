@@ -71,4 +71,3 @@
 (JR/signature 'AdjustCustomTextAnimation :jm_paintXY_3 "Ljavax/microedition/lcdui/Graphics;II" 'jm_paintXY_3)
 
 
-

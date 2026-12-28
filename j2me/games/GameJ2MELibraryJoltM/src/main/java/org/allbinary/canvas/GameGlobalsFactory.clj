@@ -52,4 +52,3 @@
         (GameGlobalsFactory/jstatic_instance)))
 
 
-

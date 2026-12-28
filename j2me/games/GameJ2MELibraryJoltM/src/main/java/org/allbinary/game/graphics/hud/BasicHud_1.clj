@@ -281,4 +281,3 @@
 (JR/signature 'BasicHud_1 :jm_paintString_2 "Ljavax/microedition/lcdui/Graphics;Ljava/lang/String;" 'jm_paintString_2)
 
 
-

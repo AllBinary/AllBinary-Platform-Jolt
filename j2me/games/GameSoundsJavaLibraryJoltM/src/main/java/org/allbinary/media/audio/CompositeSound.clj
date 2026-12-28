@@ -44,4 +44,3 @@
         (JR/invoke this :jm_setPlayerP_1 (PlayerComposite/jnew_2 (JR/scall 'AllBinaryMediaManager :jm_createPlayer_1 (JR/invoke this :jm_getResource_0)) 570))))
 
 
-

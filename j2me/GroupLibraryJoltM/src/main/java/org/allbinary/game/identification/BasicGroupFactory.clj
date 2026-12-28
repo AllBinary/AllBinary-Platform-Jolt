@@ -69,4 +69,3 @@
         (BasicGroupFactory/jstatic_instance)))
 
 
-

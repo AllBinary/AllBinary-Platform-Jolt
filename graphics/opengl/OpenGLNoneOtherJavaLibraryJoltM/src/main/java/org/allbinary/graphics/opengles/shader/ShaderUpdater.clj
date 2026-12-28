@@ -56,4 +56,3 @@
 (JR/signature 'ShaderUpdater :jm_onSurfaceCreated_2 "Ljavax/microedition/khronos/opengles/GL10;Ljavax/microedition/khronos/egl/EGLConfig;" 'jm_onSurfaceCreated_2)
 
 
-

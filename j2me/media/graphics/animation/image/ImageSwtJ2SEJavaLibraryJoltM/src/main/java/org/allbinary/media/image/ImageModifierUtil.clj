@@ -74,7 +74,7 @@
         (vreset! l_width (JR/invoke l_image :jm_getWidth_0))
         (vreset! l_height (JR/invoke l_image :jm_getHeight_0))
         (vreset! l_imageData (JR/invoke @l_newBufferedImage :jm_getImageData_0))
-        (if (== (JR/fget @l_imageData :depth) 24)
+        (if (JR/eq (JR/fget @l_imageData :depth) 24)
             (do
             (vreset! l_rx 0)
             (vreset! l_gx 0)
@@ -84,7 +84,7 @@
                 (JR/jfor false false (< @l_index @l_width) (do (JR/vinc l_index 1 :int false))
                 (do (vreset! l_index2 0)
                     (JR/jfor false false (< @l_index2 @l_height) (do (JR/vinc l_index2 1 :int false))
-                    (vreset! l_index3 (unchecked-int (unchecked-add (unchecked-int (unchecked-multiply @l_index2 (JR/fget @l_imageData :bytesPerLine))) (unchecked-int (unchecked-multiply @l_index 4)))))
+                    (vreset! l_index3 (JR/add (* @l_index2 (JR/fget @l_imageData :bytesPerLine)) (unchecked-int (unchecked-multiply @l_index 4))))
                     (vreset! l_rx (JR/ishl (bit-and (JR/aget* (JR/fget @l_imageData :data) @l_index3) (unchecked-int 0xFF)) 16))
                     (vreset! l_gx (JR/ishl (bit-and (JR/aget* (JR/fget @l_imageData :data) (unchecked-int (unchecked-add @l_index3 1))) (unchecked-int 0xFF)) 8))
                     (vreset! l_bx (bit-and (JR/aget* (JR/fget @l_imageData :data) (unchecked-int (unchecked-add @l_index3 2))) (unchecked-int 0xFF)))
@@ -124,7 +124,7 @@
         (vreset! l_gx 0)
         (vreset! l_bx 0)
         (vreset! l_imageData (JR/invoke @l_newBufferedImage :jm_getImageData_0))
-        (if (== (JR/fget @l_imageData :depth) 24)
+        (if (JR/eq (JR/fget @l_imageData :depth) 24)
             (do
             (vreset! l_size (JR/alen (JR/fget @l_imageData :data)))
             (do (vreset! l_index 0)
@@ -199,6 +199,5 @@
 (defn jm_reset_0 [this]
   (let []
         nil))
-
 
 

@@ -71,4 +71,3 @@
 (JR/signature 'CollidableDestroyableDamageableBehavior :jm_collideInterface_2 "Lorg/allbinary/game/layer/CollidableCompositeLayer;Lorg/allbinary/game/collision/CollidableInterfaceCompositeInterface;" 'jm_collideInterface_2)
 
 
-

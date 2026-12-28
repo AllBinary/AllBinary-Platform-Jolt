@@ -46,4 +46,3 @@
         (SoundThreadPool/jstatic_instance)))
 
 
-

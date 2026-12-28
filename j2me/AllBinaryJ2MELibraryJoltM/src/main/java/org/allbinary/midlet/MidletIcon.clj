@@ -41,4 +41,3 @@
   (let [o (JR/alloc 'MidletIcon)] (jinit_0 o) o))
 
 
-

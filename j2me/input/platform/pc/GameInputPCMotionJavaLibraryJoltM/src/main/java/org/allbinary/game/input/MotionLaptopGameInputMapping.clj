@@ -42,4 +42,3 @@
         (JR/invoke (MotionLaptopDefaultGameInputMapping/jnew_0) :jm_getInputMapping_0)))
 
 
-

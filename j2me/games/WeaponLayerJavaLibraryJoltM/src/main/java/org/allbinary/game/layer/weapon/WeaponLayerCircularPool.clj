@@ -49,4 +49,3 @@
 (JR/signature 'WeaponLayerCircularPool :jm_getInstanceWeaponLayer_8 "Lorg/allbinary/layer/AllBinaryLayer;IIIIILorg/allbinary/game/combat/weapon/WeaponProperties;Lorg/allbinary/game/score/ScoreableInterface;" 'jm_getInstanceWeaponLayer_8)
 
 
-

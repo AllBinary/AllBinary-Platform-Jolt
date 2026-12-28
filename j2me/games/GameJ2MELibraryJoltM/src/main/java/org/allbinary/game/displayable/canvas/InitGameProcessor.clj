@@ -48,4 +48,3 @@
             (JR/invoke (JR/fget this :gameCanvas) :jm_setProcessGameProcessorInit_0)))))
 
 
-

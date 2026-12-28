@@ -66,4 +66,3 @@
 (JR/signature 'CamelCaseUtil :jm_getAsCamelCase_2 "Ljava/lang/String;Lorg/allbinary/logic/string/StringMaker;" 'jm_getAsCamelCase_2)
 
 
-

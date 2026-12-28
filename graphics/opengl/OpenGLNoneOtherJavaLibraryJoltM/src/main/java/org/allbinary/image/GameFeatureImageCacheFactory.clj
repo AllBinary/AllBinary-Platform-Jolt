@@ -52,4 +52,3 @@
         (JR/invoke (JR/scall 'ImageCacheFactory :jm_getInstance_0) :jm_releaseAll_0)))
 
 
-

@@ -40,4 +40,3 @@
   (let [o (JR/alloc 'DemoGameMidletState)] (jinit_0 o) o))
 
 
-

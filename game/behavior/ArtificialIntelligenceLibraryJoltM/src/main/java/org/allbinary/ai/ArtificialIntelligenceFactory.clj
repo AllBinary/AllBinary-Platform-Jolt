@@ -43,4 +43,3 @@
 (JR/signature 'ArtificialIntelligenceFactory :jm_getInstance_1 "Ljava/lang/Object;" 'jm_getInstance_1)
 
 
-

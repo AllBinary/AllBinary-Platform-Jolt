@@ -32,6 +32,21 @@
   (JR/fdefault this :totalRefreshes 0)
   (JR/fdefault this :totalFrames 0)
   (JR/fdefault this :gameTickTimeDelayHelper nil)
+  (JR/fdefault this :PAINT_REPORT_MS 0)
+  (JR/fdefault this :PAINT_GAP_MS 0)
+  (JR/fdefault this :PAINT_PAINTS nil)
+  (JR/fdefault this :PAINT_FRAMES nil)
+  (JR/fdefault this :PAINT_MS nil)
+  (JR/fdefault this :PAINT_MAX_GAP nil)
+  (JR/fdefault this :PAINT_OVER nil)
+  (JR/fdefault this :PAINT_TOTAL nil)
+  (JR/fdefault this :paintReportStartTime 0)
+  (JR/fdefault this :lastPaintTime 0)
+  (JR/fdefault this :paintReportPaints 0)
+  (JR/fdefault this :paintReportFrames 0)
+  (JR/fdefault this :paintReportMaxGap 0)
+  (JR/fdefault this :paintReportOverGaps 0)
+  (JR/fdefault this :paintTotal 0)
   (JR/fdefault this :DEFAULT_SCALE_FACTOR 0)
   (JR/fdefault this :NOT nil)
   (JR/fdefault this :EMPTY_STRING nil)
@@ -44,6 +59,14 @@
     (JR/fset this :timeDelayHelper (TimeDelayHelper/jnew_1 java.lang.Integer/MAX_VALUE))
     (JR/fset this :updateDelayHelper (TimeDelayHelper/jnew_1 2000))
     (JR/fset this :gameTickTimeDelayHelper (JR/scall 'GameTickTimeDelayHelperFactory :jm_getInstance_0))
+    (JR/fset this :PAINT_REPORT_MS 5000)
+    (JR/fset this :PAINT_GAP_MS 100)
+    (JR/fset this :PAINT_PAINTS "paint_stats paints ")
+    (JR/fset this :PAINT_FRAMES " frames ")
+    (JR/fset this :PAINT_MS " ms ")
+    (JR/fset this :PAINT_MAX_GAP " max_gap_ms ")
+    (JR/fset this :PAINT_OVER " gaps_over_100ms ")
+    (JR/fset this :PAINT_TOTAL " total_paints ")
     (JR/fset this :DEFAULT_SCALE_FACTOR (JR/fget (JR/scall 'ScaleFactorFactory :jm_getInstance_0) :DEFAULT_SCALE_FACTOR))
     (JR/fset this :NOT "Not enough Time to Calculate")
     (JR/fset this :EMPTY_STRING (JR/fget (JR/scall 'StringUtil :jm_getInstance_0) :EMPTY_STRING))
@@ -90,8 +113,46 @@
 
     
 (defn jm_nextRefresh_0 [this]
-  (let []
-        (JR/finc this :totalRefreshes 1 :long false)))
+  (let [ l_currentTime (volatile! nil) l_gap (volatile! nil) l_elapsed (volatile! nil) l_stringMaker (volatile! nil)]
+        (JR/finc this :totalRefreshes 1 :long false)
+        (vreset! l_currentTime (java.lang.System/currentTimeMillis))
+        (if (== (JR/fget this :paintReportStartTime) 0)
+            (do
+            (JR/fset this :paintReportStartTime @l_currentTime)
+            (JR/fset this :lastPaintTime @l_currentTime)
+            (JR/fset this :paintReportFrames (JR/fget this :totalFrames))))
+        (vreset! l_gap (unchecked-subtract @l_currentTime (JR/fget this :lastPaintTime)))
+        (if (> @l_gap (JR/fget this :paintReportMaxGap))
+            (do
+            (JR/fset this :paintReportMaxGap @l_gap)))
+        (if (> @l_gap (JR/fget this :PAINT_GAP_MS))
+            (do
+            (JR/finc this :paintReportOverGaps 1 :long false)))
+        (JR/fset this :lastPaintTime @l_currentTime)
+        (JR/finc this :paintReportPaints 1 :long false)
+        (JR/finc this :paintTotal 1 :long false)
+        (vreset! l_elapsed (unchecked-subtract @l_currentTime (JR/fget this :paintReportStartTime)))
+        (if (>= @l_elapsed (JR/fget this :PAINT_REPORT_MS))
+            (do
+            (vreset! l_stringMaker (StringMaker/jnew_0))
+            (JR/invoke @l_stringMaker :jm_append_1 (JR/fget this :PAINT_PAINTS))
+            (JR/invoke @l_stringMaker :jm_appendlong_1 (JR/fget this :paintReportPaints))
+            (JR/invoke @l_stringMaker :jm_append_1 (JR/fget this :PAINT_FRAMES))
+            (JR/invoke @l_stringMaker :jm_appendlong_1 (unchecked-subtract (JR/fget this :totalFrames) (JR/fget this :paintReportFrames)))
+            (JR/invoke @l_stringMaker :jm_append_1 (JR/fget this :PAINT_MS))
+            (JR/invoke @l_stringMaker :jm_appendlong_1 @l_elapsed)
+            (JR/invoke @l_stringMaker :jm_append_1 (JR/fget this :PAINT_MAX_GAP))
+            (JR/invoke @l_stringMaker :jm_appendlong_1 (JR/fget this :paintReportMaxGap))
+            (JR/invoke @l_stringMaker :jm_append_1 (JR/fget this :PAINT_OVER))
+            (JR/invoke @l_stringMaker :jm_appendlong_1 (JR/fget this :paintReportOverGaps))
+            (JR/invoke @l_stringMaker :jm_append_1 (JR/fget this :PAINT_TOTAL))
+            (JR/invoke @l_stringMaker :jm_appendlong_1 (JR/fget this :paintTotal))
+            (JR/println* (JR/to-string-of @l_stringMaker))
+            (JR/fset this :paintReportStartTime @l_currentTime)
+            (JR/fset this :paintReportPaints 0)
+            (JR/fset this :paintReportFrames (JR/fget this :totalFrames))
+            (JR/fset this :paintReportMaxGap 0)
+            (JR/fset this :paintReportOverGaps 0)))))
 
     
 (defn jm_getRefreshRate_0 [this]
@@ -197,6 +258,5 @@
             (JR/invoke this :jm_toStringAt_1 @l_totalTime))
             (do
             (JR/fget this :NOT)))))
-
 
 

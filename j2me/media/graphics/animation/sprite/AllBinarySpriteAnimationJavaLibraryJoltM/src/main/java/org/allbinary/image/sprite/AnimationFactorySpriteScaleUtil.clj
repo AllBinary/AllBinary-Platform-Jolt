@@ -95,4 +95,3 @@
 (JR/signature 'AnimationFactorySpriteScaleUtil :jm_createImage_5 "Ljavax/microedition/lcdui/Image;IIII" 'jm_createImage_5)
 
 
-

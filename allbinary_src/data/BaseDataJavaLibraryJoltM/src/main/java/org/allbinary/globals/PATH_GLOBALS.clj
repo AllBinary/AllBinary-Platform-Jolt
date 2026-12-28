@@ -78,4 +78,3 @@
   (let [o (JR/alloc 'PATH_GLOBALS)] (jinit_0 o) o))
 
 
-

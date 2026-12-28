@@ -64,4 +64,3 @@
 (JR/signature 'PreResourceImageUtil :jm_update_2 "Ljavax/microedition/lcdui/Graphics;Ljavax/microedition/lcdui/Image;" 'jm_update_2)
 
 
-

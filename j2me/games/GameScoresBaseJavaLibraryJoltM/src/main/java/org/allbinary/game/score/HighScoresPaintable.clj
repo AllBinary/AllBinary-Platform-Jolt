@@ -120,4 +120,3 @@
 (JR/signature 'HighScoresPaintable :jm_setHighScores_1 "Lorg/allbinary/game/score/HighScores;" 'jm_setHighScores_1)
 
 
-

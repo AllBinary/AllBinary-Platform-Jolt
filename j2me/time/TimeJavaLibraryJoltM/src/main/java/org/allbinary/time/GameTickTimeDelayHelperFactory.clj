@@ -49,4 +49,3 @@
   (let [o (JR/alloc 'GameTickTimeDelayHelperFactory)] (jinit_0 o) o))
 
 
-

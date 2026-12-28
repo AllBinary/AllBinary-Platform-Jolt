@@ -61,7 +61,7 @@
             (vreset! l_loaded (JR/afrom "BOOLEAN" 1 [false]))
             (JR/scall 'SwtDeviceComponent :jm_syncExec_1 (let [ jthis (JR/anon java.lang.Runnable this {
                 :jm_run_0 (fn [jthis] (let []
-                    (JR/aset* @l_loaded 0 (JR/invoke (JR/scall 'Display :jm_getCurrent_0) :jm_loadFont_1 @l_path))))} [])] jthis))
+                    (JR/aset* @l_loaded 0 (JR/invoke (JR/scall 'EclipseDisplay :jm_getCurrent_0) :jm_loadFont_1 @l_path))))} [])] jthis))
             (if (not (JR/aget* @l_loaded 0))
                 (do
                 (JR/jthrow (JR/jvm-new java.lang.Exception @l_path))))
@@ -96,6 +96,5 @@
                 (JR/invoke @l_fileOutputStream :jm_close_0)))))
         @l_file))
 (JR/signature 'SwtResourceFont :jm_getFile_1 "Ljava/lang/String;" 'jm_getFile_1)
-
 
 

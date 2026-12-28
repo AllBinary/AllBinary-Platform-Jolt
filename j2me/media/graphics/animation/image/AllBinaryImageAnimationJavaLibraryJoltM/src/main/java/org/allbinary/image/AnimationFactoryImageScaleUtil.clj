@@ -87,4 +87,3 @@
 (JR/signature 'AnimationFactoryImageScaleUtil :jm_processAdjust_1 "Lorg/allbinary/animation/image/BaseImageAnimationFactory;" 'jm_processAdjust_1)
 
 
-

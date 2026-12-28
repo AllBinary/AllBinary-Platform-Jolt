@@ -138,4 +138,3 @@
 (JR/signature 'ImageSegmentAnimation :jm_setDrawHeight_1 "I" 'jm_setDrawHeight_1)
 
 
-

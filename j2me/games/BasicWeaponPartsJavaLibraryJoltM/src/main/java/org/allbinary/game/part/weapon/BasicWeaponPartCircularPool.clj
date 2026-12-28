@@ -59,4 +59,3 @@
 (JR/signature 'BasicWeaponPartCircularPool :jm_getInstance_4 "Lorg/allbinary/layer/AllBinaryLayer;Lorg/allbinary/game/combat/weapon/WeaponProperties;Lorg/allbinary/game/score/ScoreableInterface;Lorg/allbinary/graphics/RelativeRelationship;" 'jm_getInstance_4)
 
 
-

@@ -48,4 +48,3 @@
 (JR/signature 'SingleAnalogControllerVisitor :jm_process_2 "Lorg/allbinary/layer/AllBinaryLayerManager;Lorg/allbinary/android/input/motion/AnalogLocationInputProcessor;" 'jm_process_2)
 
 
-

@@ -135,4 +135,3 @@
 (JR/signature 'Life :jm_setStartLives_1 "S" 'jm_setStartLives_1)
 
 
-

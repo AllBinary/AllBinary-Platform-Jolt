@@ -54,4 +54,3 @@
 (JR/signature 'ShaderInitializer :jm_init_3 "Ljavax/microedition/khronos/opengles/GL10;[Lorg/allbinary/graphics/opengles/shader/Shader;[Ljava/lang/String;" 'jm_init_3)
 
 
-

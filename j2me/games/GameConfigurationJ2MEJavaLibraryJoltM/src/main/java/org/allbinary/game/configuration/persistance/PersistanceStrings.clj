@@ -68,4 +68,3 @@
         (PersistanceStrings/jstatic_instance)))
 
 
-

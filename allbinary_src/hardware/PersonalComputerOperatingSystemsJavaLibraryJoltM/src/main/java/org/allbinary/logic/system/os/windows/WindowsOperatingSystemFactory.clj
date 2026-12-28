@@ -57,22 +57,22 @@
             (vreset! l_operatingSystems (JR/scall 'OperatingSystems :jm_getInstance_0))
             (vreset! l_osName (JR/invoke (JR/scall 'SystemProperties :jm_getInstance_0) :jm_getName_0))
             (vreset! l_operatingSystemInterface nil)
-            (if (== (JR/invoke @l_osName :jm_compareTo_1 (JR/fget @l_operatingSystems :WINDOWS_NT)) 0)
+            (if (JR/eq (JR/invoke @l_osName :jm_compareTo_1 (JR/fget @l_operatingSystems :WINDOWS_NT)) 0)
                 (do
                 (vreset! l_operatingSystemInterface (WindowsOS/jnew_0)))
-                (if (== (JR/invoke @l_osName :jm_compareTo_1 (JR/fget @l_operatingSystems :WINDOWS_10)) 0)
+                (if (JR/eq (JR/invoke @l_osName :jm_compareTo_1 (JR/fget @l_operatingSystems :WINDOWS_10)) 0)
                 (do
                 (vreset! l_operatingSystemInterface (WindowsOS/jnew_0)))
-                (if (== (JR/invoke @l_osName :jm_compareTo_1 (JR/fget @l_operatingSystems :WINDOWS_11)) 0)
+                (if (JR/eq (JR/invoke @l_osName :jm_compareTo_1 (JR/fget @l_operatingSystems :WINDOWS_11)) 0)
                 (do
                 (vreset! l_operatingSystemInterface (WindowsOS/jnew_0)))
-                (if (== (JR/invoke @l_osName :jm_compareTo_1 (JR/fget @l_operatingSystems :WINDOWS2000)) 0)
+                (if (JR/eq (JR/invoke @l_osName :jm_compareTo_1 (JR/fget @l_operatingSystems :WINDOWS2000)) 0)
                 (do
                 (vreset! l_operatingSystemInterface (WindowsOS/jnew_0)))
-                (if (== (JR/invoke @l_osName :jm_compareTo_1 (JR/fget @l_operatingSystems :WINDOWS_XP)) 0)
+                (if (JR/eq (JR/invoke @l_osName :jm_compareTo_1 (JR/fget @l_operatingSystems :WINDOWS_XP)) 0)
                 (do
                 (vreset! l_operatingSystemInterface (WindowsOS/jnew_0)))
-                (if (== (JR/invoke @l_osName :jm_compareTo_1 (JR/fget @l_operatingSystems :WINDOWS_VISTA)) 0)
+                (if (JR/eq (JR/invoke @l_osName :jm_compareTo_1 (JR/fget @l_operatingSystems :WINDOWS_VISTA)) 0)
                 (do
                 (vreset! l_operatingSystemInterface (WindowsOS/jnew_0)))
                 (do
@@ -89,6 +89,5 @@
                 (vreset! l_commonStrings (JR/scall 'CommonStrings :jm_getInstance_0))
                 (JR/invoke (JR/fget this :logUtil) :jm_put_4 (JR/fget @l_commonStrings :EXCEPTION) this (JR/fget @l_commonStrings :GET_INSTANCE) @l_e)))
             (JR/jreturn (JR/sget 'NoOperatingSystem "NO_OPERATING_SYSTEM"))) :else (throw jt))))))))
-
 
 

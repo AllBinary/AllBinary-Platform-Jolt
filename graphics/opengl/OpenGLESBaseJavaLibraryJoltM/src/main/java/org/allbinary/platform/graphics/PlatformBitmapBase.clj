@@ -60,4 +60,3 @@
         (JR/sget 'NullImage "NULL_IMAGE")))
 
 
-

@@ -65,4 +65,3 @@
 (JR/signature 'InGameOptionsForm :jm_initCommands_1 "Ljavax/microedition/lcdui/CommandListener;" 'jm_initCommands_1)
 
 
-

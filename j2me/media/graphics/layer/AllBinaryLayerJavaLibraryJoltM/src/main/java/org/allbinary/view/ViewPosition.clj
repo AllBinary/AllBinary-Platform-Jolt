@@ -82,4 +82,3 @@
 (JR/signature 'ViewPosition :jm_setAllbinaryLayer_1 "Ljava/lang/Object;" 'jm_setAllbinaryLayer_1)
 
 
-

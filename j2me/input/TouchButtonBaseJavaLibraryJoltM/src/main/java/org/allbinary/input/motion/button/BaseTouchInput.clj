@@ -54,4 +54,3 @@
         (JR/class-name this)))
 
 
-

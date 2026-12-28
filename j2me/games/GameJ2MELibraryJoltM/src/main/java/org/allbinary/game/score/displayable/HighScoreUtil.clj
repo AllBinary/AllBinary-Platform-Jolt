@@ -103,4 +103,3 @@
 (JR/signature 'HighScoreUtil :jm_submit_1 "Lorg/allbinary/graphics/displayable/MyCanvas;" 'jm_submit_1)
 
 
-

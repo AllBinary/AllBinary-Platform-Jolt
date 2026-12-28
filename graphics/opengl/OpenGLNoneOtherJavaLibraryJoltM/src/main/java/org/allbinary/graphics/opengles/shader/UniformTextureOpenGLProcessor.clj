@@ -46,4 +46,3 @@
 (JR/signature 'UniformTextureOpenGLProcessor :jm_process_3 "Ljavax/microedition/khronos/opengles/GL10;Ljava/lang/Object;I" 'jm_process_3)
 
 
-

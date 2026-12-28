@@ -68,4 +68,3 @@
 (JR/signature 'EnumerationUtil :jm_getAsArray_1 "Ljava/util/Enumeration;" 'jm_getAsArray_1)
 
 
-

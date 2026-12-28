@@ -57,4 +57,3 @@
         (DemoGameMidletStateFactory/jstatic_STATE)))
 
 
-

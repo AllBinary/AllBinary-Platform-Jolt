@@ -53,4 +53,3 @@
 (JR/signature 'GameMidletStateFactory :jm_setCurrentGameState_1 "Lorg/allbinary/game/state/GameState;" 'jm_setCurrentGameState_1)
 
 
-

@@ -62,4 +62,3 @@
 (JR/signature 'NoPlayerGameInput :jm_onUpGameKeyEvent_1 "Lorg/allbinary/game/input/event/GameKeyEvent;" 'jm_onUpGameKeyEvent_1)
 
 
-

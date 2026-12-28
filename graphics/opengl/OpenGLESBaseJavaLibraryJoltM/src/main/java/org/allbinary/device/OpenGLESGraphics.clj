@@ -75,4 +75,3 @@
 (JR/signature 'OpenGLESGraphics :jm_setFontDebug_2 "Ljavax/microedition/lcdui/Font;Lorg/allbinary/graphics/font/FontDebugBase;" 'jm_setFontDebug_2)
 
 
-

@@ -152,4 +152,3 @@
         (JR/new-string (JR/fget this :charArray) 0 (JR/fget this :currentLength))))
 
 
-

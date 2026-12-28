@@ -92,4 +92,3 @@
 (JR/signature 'BasicInputMappingHelpPaintable :jm_get_1 "Lorg/allbinary/util/BasicArrayList;" 'jm_get_1)
 
 
-

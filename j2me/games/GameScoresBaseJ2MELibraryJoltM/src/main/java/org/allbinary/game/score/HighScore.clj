@@ -95,4 +95,3 @@
         (JR/to-string-of (JR/invoke (JR/invoke (JR/invoke (JR/invoke (JR/invoke (StringMaker/jnew_0) :jm_append_1 (JR/fget this :name)) :jm_append_1 (JR/fget @l_commonSeps :COLON)) :jm_appendlong_1 (JR/fget this :score)) :jm_append_1 (JR/fget @l_commonSeps :FORWARD_SLASH)) :jm_append_1 (JR/fget this :scoreString)))))
 
 
-

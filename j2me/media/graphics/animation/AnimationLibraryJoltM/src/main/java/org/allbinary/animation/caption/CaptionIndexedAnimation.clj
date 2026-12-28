@@ -126,4 +126,3 @@
 (JR/signature 'CaptionIndexedAnimation :jm_paintThreedXYZ_4 "Ljavax/microedition/lcdui/Graphics;III" 'jm_paintThreedXYZ_4)
 
 
-

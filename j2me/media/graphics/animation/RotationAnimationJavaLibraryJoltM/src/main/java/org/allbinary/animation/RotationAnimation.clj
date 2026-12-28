@@ -130,4 +130,3 @@
         (JR/to-string-of (JR/invoke (JR/invoke (JR/invoke (JR/invoke (JR/invoke (StringMaker/jnew_0) :jm_append_1 (JR/invoke-super 'IndexedAnimation this :jm_toString_0)) :jm_append_1 "circularIndexUtil: ") :jm_append_1 (JR/to-string-of (JR/fget this :circularIndexUtil))) :jm_append_1 "angleInfo: ") :jm_append_1 (JR/to-string-of (JR/fget this :angleInfo))))))
 
 
-

@@ -46,4 +46,3 @@
         (SimpleShaderInitializer/jstatic_instanceC)))
 
 
-

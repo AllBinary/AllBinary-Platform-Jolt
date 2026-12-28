@@ -157,4 +157,3 @@
 (JR/signature 'AllBinaryMidlet :jm_commandAction_2 "Ljavax/microedition/lcdui/Command;Ljavax/microedition/lcdui/Displayable;" 'jm_commandAction_2)
 
 
-

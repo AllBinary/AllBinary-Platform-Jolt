@@ -86,4 +86,3 @@
         (JR/fget this :highScoresCanvas)))
 
 
-

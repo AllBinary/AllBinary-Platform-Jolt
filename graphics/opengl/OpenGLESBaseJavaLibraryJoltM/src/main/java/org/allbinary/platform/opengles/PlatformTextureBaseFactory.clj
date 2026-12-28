@@ -49,4 +49,3 @@
 (JR/signature 'PlatformTextureBaseFactory :jm_load_6 "Ljavax/microedition/khronos/opengles/GL10;IILjavax/microedition/lcdui/Image;IZ" 'jm_load_6)
 
 
-

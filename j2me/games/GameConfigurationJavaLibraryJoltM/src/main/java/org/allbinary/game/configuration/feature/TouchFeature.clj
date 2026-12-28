@@ -39,4 +39,3 @@
   (let [o (JR/alloc 'TouchFeature)] (jinit_1 o p_name) o))
 
 
-

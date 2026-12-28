@@ -46,4 +46,3 @@
         (ScreenCaptureFactory/jstatic_instance)))
 
 
-

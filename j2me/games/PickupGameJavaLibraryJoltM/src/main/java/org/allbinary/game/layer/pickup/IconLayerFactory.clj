@@ -42,4 +42,3 @@
         (IconLayer/jnew_3 l_animationInterface l_width l_height)))
 
 
-

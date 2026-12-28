@@ -43,4 +43,3 @@
 (JR/signature 'LoadTextures :jm_load_1 "Ljavax/microedition/khronos/opengles/GL10;" 'jm_load_1)
 
 
-

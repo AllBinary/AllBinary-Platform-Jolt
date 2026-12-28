@@ -72,4 +72,3 @@
 (JR/signature 'VectorRotationAnimation :jm_adjustFrameToAngle_1 "Lorg/allbinary/math/Angle;" 'jm_adjustFrameToAngle_1)
 
 
-

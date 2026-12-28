@@ -47,4 +47,3 @@
 (JR/signature 'ScrollSelectionFormHorizontalPaintable :jm_paint_5 "Ljavax/microedition/lcdui/Graphics;ILorg/allbinary/graphics/form/item/ABCustomItem;II" 'jm_paint_5)
 
 
-

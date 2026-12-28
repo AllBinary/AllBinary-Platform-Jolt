@@ -42,8 +42,7 @@
 (defn jm_paint_1 [this p_graphics]
   (let [ l_graphics p_graphics]
         (JR/invoke l_graphics :jm_setColor_1 (JR/fget this :colorP))
-        (JR/invoke l_graphics :jm_fillRect_4 (unchecked-int (unchecked-negate (JR/c2i (JR/invoke l_graphics :jm_getClipX_0)))) (unchecked-int (unchecked-negate (JR/c2i (JR/invoke l_graphics :jm_getClipY_0)))) (unchecked-int (unchecked-add (JR/invoke (JR/fget this :displayInfoSingleton) :jm_getLastWidth_0) (unchecked-int (unchecked-multiply (JR/invoke l_graphics :jm_getClipX_0) 2)))) (unchecked-int (unchecked-add (JR/invoke (JR/fget this :displayInfoSingleton) :jm_getLastHeight_0) (unchecked-int (unchecked-multiply (JR/invoke l_graphics :jm_getClipY_0) 2)))))))
+        (JR/invoke l_graphics :jm_fillRect_4 (- (JR/invoke l_graphics :jm_getClipX_0)) (- (JR/invoke l_graphics :jm_getClipY_0)) (JR/add (JR/invoke (JR/fget this :displayInfoSingleton) :jm_getLastWidth_0) (* (JR/invoke l_graphics :jm_getClipX_0) 2)) (JR/add (JR/invoke (JR/fget this :displayInfoSingleton) :jm_getLastHeight_0) (* (JR/invoke l_graphics :jm_getClipY_0) 2)))))
 (JR/signature 'OverScanColorFillPaintable :jm_paint_1 "Ljavax/microedition/lcdui/Graphics;" 'jm_paint_1)
-
 
 

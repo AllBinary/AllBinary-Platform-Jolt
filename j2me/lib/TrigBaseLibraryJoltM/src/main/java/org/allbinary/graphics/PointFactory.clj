@@ -68,4 +68,3 @@
 (JR/signature 'PointFactory :jm_createXYZ_3 "III" 'jm_createXYZ_3)
 
 
-

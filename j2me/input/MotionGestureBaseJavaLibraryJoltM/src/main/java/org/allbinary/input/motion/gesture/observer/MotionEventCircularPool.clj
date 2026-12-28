@@ -58,4 +58,3 @@
 (JR/signature 'MotionEventCircularPool :jm_getInstance_1 "Lorg/allbinary/input/motion/gesture/MotionGestureInput;" 'jm_getInstance_1)
 
 
-

@@ -82,4 +82,3 @@
         (CanvasStrings/jstatic_instance)))
 
 
-

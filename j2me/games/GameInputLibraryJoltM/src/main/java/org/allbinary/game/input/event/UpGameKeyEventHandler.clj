@@ -94,4 +94,3 @@
 (JR/signature 'UpGameKeyEventHandler :jm_removeListener_1 "Lorg/allbinary/logic/util/event/EventListenerInterface;" 'jm_removeListener_1)
 
 
-

@@ -102,7 +102,7 @@
         (JR/invoke (JR/fget this :line) :jm_setP1_1 (JR/fget this :previous))
         (JR/invoke (JR/fget this :line) :jm_setP2_1 l_current)
         (vreset! l_minimumMotionGesture (JR/invoke (JR/scall 'MotionGestureConfigurationFactory :jm_getInstance_0) :jm_getMinimumMotionGesture_0))
-        (if (and (< (JR/invoke (JR/fget this :j2seMath) :jm_abs_1 (JR/f32 (JR/invoke (JR/fget this :line) :jm_getDeltaX_0))) @l_minimumMotionGesture) (< (JR/invoke (JR/fget this :j2seMath) :jm_abs_1 (JR/f32 (JR/invoke (JR/fget this :line) :jm_getDeltaY_0))) @l_minimumMotionGesture))
+        (if (and (< (JR/invoke (JR/fget this :j2seMath) :jm_abs_1 (JR/f32 (JR/invoke (JR/fget this :line) :jm_getDeltaX_0))) (JR/f32 @l_minimumMotionGesture)) (< (JR/invoke (JR/fget this :j2seMath) :jm_abs_1 (JR/f32 (JR/invoke (JR/fget this :line) :jm_getDeltaY_0))) (JR/f32 @l_minimumMotionGesture)))
             (do
             (JR/fset this :intermediate l_current)
             (JR/jreturn)))
@@ -187,6 +187,5 @@
 (defn jm_getMotionGesturesHandler_0 [this]
   (let []
         (JR/fget this :motionGesturesHandler)))
-
 
 

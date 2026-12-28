@@ -90,4 +90,3 @@
 (JR/signature 'ShaderComposite :jm_init_1 "Ljavax/microedition/khronos/opengles/GL10;" 'jm_init_1)
 
 
-

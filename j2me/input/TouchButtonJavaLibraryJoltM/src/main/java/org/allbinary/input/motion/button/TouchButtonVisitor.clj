@@ -43,4 +43,3 @@
 (JR/signature 'TouchButtonVisitor :jm_process_2 "Lorg/allbinary/input/motion/button/TouchButtonInput;Ljava/lang/String;" 'jm_process_2)
 
 
-

@@ -109,4 +109,3 @@
   (let [o (JR/alloc 'BasicTouchButtonCellPositionFactory)] (jinit_0 o) o))
 
 
-

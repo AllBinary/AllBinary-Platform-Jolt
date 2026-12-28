@@ -54,4 +54,3 @@
 (JR/signature 'OpenGLESImageExclusionUtil :jm_isCustomScaling_1 "Ljavax/microedition/lcdui/Image;" 'jm_isCustomScaling_1)
 
 
-

@@ -41,4 +41,3 @@
   (let [o (JR/alloc 'NoDragVelocityBehavior)] (jinit_0 o) o))
 
 
-

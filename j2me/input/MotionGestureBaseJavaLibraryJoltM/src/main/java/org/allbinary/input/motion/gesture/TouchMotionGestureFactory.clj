@@ -80,4 +80,3 @@
   (let [o (JR/alloc 'TouchMotionGestureFactory)] (jinit_0 o) o))
 
 
-

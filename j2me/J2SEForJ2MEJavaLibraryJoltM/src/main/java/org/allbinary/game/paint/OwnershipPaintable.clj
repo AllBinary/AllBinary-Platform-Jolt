@@ -65,7 +65,7 @@
 (defn jm_updateMeasurement_1 [this p_graphics]
   (let [ l_graphics p_graphics l_font (volatile! nil)]
         (vreset! l_font (JR/invoke l_graphics :jm_getFont_0))
-        (JR/fset this :COPYRIGHT_Y (unchecked-int (unchecked-multiply 2 (JR/invoke @l_font :jm_getHeight_0))))
+        (JR/fset this :COPYRIGHT_Y (* 2 (JR/invoke @l_font :jm_getHeight_0)))
         (JR/fset this :beginWidth (JR/ishr (JR/invoke @l_font :jm_stringWidth_1 (JR/fget this :COPYRIGHT)) 1))
         (JR/fset this :myFontProcessor (JR/scall 'MyFontProcessor :jm_getInstance_0))))
 (JR/signature 'OwnershipPaintable :jm_updateMeasurement_1 "Ljavax/microedition/lcdui/Graphics;" 'jm_updateMeasurement_1)
@@ -91,6 +91,5 @@
         (vreset! l_height (JR/invoke (JR/fget this :displayInfo) :jm_getLastHeight_0))
         (JR/invoke l_graphics :jm_drawString_4 (JR/fget this :COPYRIGHT) (unchecked-int (unchecked-subtract @l_halfWidth (JR/fget this :beginWidth))) (unchecked-int (unchecked-subtract @l_height (JR/fget this :COPYRIGHT_Y))) (JR/fget this :anchor))))
 (JR/signature 'OwnershipPaintable :jm_paint_1 "Ljavax/microedition/lcdui/Graphics;" 'jm_paint_1)
-
 
 

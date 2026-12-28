@@ -54,4 +54,3 @@
         (ShaderStrings/jstatic_instance)))
 
 
-

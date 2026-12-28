@@ -58,4 +58,3 @@
 (JR/signature 'CollisionHelper :jm_setOwnerLayerInterface_1 "Lorg/allbinary/layer/AllBinaryLayer;" 'jm_setOwnerLayerInterface_1)
 
 
-

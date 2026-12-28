@@ -171,4 +171,3 @@
 (JR/signature 'CurrentDisplayableFactory :jm_setUsedRunnable_1 "Lorg/allbinary/game/displayable/canvas/GameRunnable;" 'jm_setUsedRunnable_1)
 
 
-

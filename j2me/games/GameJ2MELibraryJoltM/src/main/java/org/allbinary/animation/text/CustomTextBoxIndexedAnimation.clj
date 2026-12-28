@@ -76,7 +76,7 @@
     
 (defn jm_setText_1 [this p_text]
   (let [ l_text p_text]
-        (if (not (JR/eq (JR/fget this :lastText) l_text))
+        (if (or (not (JR/eq (JR/fget this :lastText) l_text)) (and (some? l_text) (not (JR/sequals l_text (JR/invoke this :jm_getText_0)))))
             (do
             (JR/fset this :hasChanged true)
             (JR/fset this :lastText l_text)
@@ -115,6 +115,5 @@
 (defn jm_getWidth_0 [this]
   (let []
         (JR/invoke-super 'IndexedAnimation this :jm_getWidth_0)))
-
 
 

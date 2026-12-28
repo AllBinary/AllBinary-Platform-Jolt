@@ -56,4 +56,3 @@
 (JR/signature 'OpenGLGLUUtils :jm_texImage2D_8 "Ljavax/microedition/khronos/opengles/GL10;Ljava/lang/String;IIZLorg/allbinary/graphics/OpenGLBitmap;IZ" 'jm_texImage2D_8_oLjavax_microedition_khronos_opengles_GL10_Ljava_lang_String_IIZLorg_allbinary_graphics_OpenGLBitmap_IZ)
 
 
-

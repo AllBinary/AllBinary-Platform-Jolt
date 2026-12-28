@@ -43,4 +43,3 @@
 (JR/signature 'DiveAndDirectionalTrackingAICompositeVisitorFactory :jm_getInstance_1 "Lorg/allbinary/game/ag/ai/DiveAndDirectionalTrackingAI;" 'jm_getInstance_1)
 
 
-

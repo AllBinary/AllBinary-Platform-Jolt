@@ -68,4 +68,3 @@
 (JR/signature 'AnalogControllerConfigurationFactory :jm_setAvailable_1 "Z" 'jm_setAvailable_1)
 
 
-

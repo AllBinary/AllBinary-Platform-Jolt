@@ -48,4 +48,3 @@
   (let [o (JR/alloc 'TouchButtonTurnLeftResource)] (jinit_0 o) o))
 
 
-

@@ -67,4 +67,3 @@
 (JR/signature 'CancelTouchButtonInputFactory :jm_getCancel_1 "Lorg/allbinary/input/motion/button/TouchButtonInput;" 'jm_getCancel_1)
 
 
-

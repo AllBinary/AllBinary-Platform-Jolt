@@ -60,4 +60,3 @@
   (let [o (JR/alloc 'DomData)] (jinit_0 o) o))
 
 
-

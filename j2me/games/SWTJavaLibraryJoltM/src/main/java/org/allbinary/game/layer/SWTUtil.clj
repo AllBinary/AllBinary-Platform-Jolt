@@ -45,4 +45,3 @@
   (let [o (JR/alloc 'SWTUtil)] (jinit_0 o) o))
 
 
-

@@ -63,4 +63,3 @@
 (JR/signature 'CompositeShaderUpdater :jm_onSurfaceDestroyed_1 "Ljavax/microedition/khronos/opengles/GL10;" 'jm_onSurfaceDestroyed_1)
 
 
-

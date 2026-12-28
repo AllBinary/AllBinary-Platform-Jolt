@@ -157,4 +157,3 @@
 (JR/signature 'SWTJOGLProcessor :jm_substringWidth_4 "Ljavax/microedition/lcdui/Font;Ljava/lang/String;II" 'jm_substringWidth_4)
 
 
-

@@ -49,4 +49,3 @@
         (MotionGestureConfigurationFactory/jstatic_config)))
 
 
-

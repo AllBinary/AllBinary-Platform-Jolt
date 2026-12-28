@@ -62,4 +62,3 @@
         (JR/fget this :imageFactory)))
 
 
-

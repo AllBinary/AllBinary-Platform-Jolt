@@ -48,4 +48,3 @@
         (LicenseStrings/jstatic_instance)))
 
 
-

@@ -68,4 +68,3 @@
 (JR/signature 'AnimationFrameToImageUtil :jm_getInstanceWH_3 "IILorg/allbinary/animation/Animation;" 'jm_getInstanceWH_3)
 
 
-

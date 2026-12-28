@@ -37,4 +37,3 @@
   (let [o (JR/alloc 'CenterViewPositionFactory)] (jinit_0 o) o))
 
 
-

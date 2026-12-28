@@ -246,7 +246,7 @@
                 (vreset! l_gameCanvasRunnableInterface @l_allbinaryGameCanvasRunnableInterface)
                 (if (JR/eq l_command (JR/fget @l_gameCommandsFactory :SHOW_GAME_CANVAS))
                     (do
-                    (if (and (not (JR/eq (JR/invoke (JR/invoke this :jm_getDisplay_0) :jm_getCurrent_0) @l_gameCanvasRunnableInterface)) (not (JR/eq (JR/invoke @l_allbinaryGameCanvasRunnableInterface :jm_getType_0) (JR/invoke (JR/sget 'NullGameCanvasRunnable "NULL_GAME_CANVAS_RUNNABLE") :jm_getType_0))))
+                    (if (and (not (JR/eq (JR/invoke (JR/invoke this :jm_getDisplay_0) :jm_getCurrent_0) @l_gameCanvasRunnableInterface)) (not (== (JR/invoke @l_allbinaryGameCanvasRunnableInterface :jm_getType_0) (JR/invoke (JR/sget 'NullGameCanvasRunnable "NULL_GAME_CANVAS_RUNNABLE") :jm_getType_0))))
                         (do
                         (JR/invoke this :jm_setDisplay_1 @l_gameCanvasRunnableInterface)))
                     (JR/invoke this :jm_unPauseAppBackground_1 false))
@@ -541,7 +541,7 @@
   (let [ l_threadFactoryUtil (volatile! nil)]
         (vreset! l_threadFactoryUtil (JR/scall 'ThreadFactoryUtil :jm_getInstance_0))
         (JR/fset this :thread (JR/invoke @l_threadFactoryUtil :jm_getInstanceGameCanvasRunnable_1 (JR/fget this :allbinaryGameCanvasRunnableInterface)))
-        (JR/invoke (JR/fget this :logUtil) :jm_putF_3 (JR/to-string-of (JR/invoke (JR/invoke (StringMaker/jnew_0) :jm_append_1 "Thread Priority: ") :jm_appendint_1 (JR/invoke (JR/fget this :thread) :jm_getPriority_0))) this "startGameCanvasRunnableInterface")
+        (JR/invoke (JR/fget this :logUtil) :jm_putF_3 (JR/to-string-of (JR/invoke (JR/invoke (StringMaker/jnew_0) :jm_append_1 "Thread Priority: ") :jm_appendint_1 (JR/i32 (JR/invoke (JR/fget this :thread) :jm_getPriority_0)))) this "startGameCanvasRunnableInterface")
         (JR/invoke (JR/fget this :allbinaryGameCanvasRunnableInterface) :jm_setThread_1 (JR/fget this :thread))
         (JR/invoke @l_threadFactoryUtil :jm_start_1 (JR/fget this :thread))))
 
@@ -649,6 +649,5 @@
                 (do
                 (JR/jreturn true)))))
         false)))
-
 
 

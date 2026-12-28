@@ -76,20 +76,19 @@
 (defn jm_getClosestGeneralDirection_1 [this p_angle]
   (let [ l_angle p_angle l_closestDirection (volatile! nil)]
         (vreset! l_closestDirection (JR/invoke (JR/scall 'SmallIntegerSingletonFactory :jm_getInstance_0) :jm_getAt_1 360))
-        (if (< (unchecked-int (unchecked-subtract (JR/invoke (JR/fget this :UP_FRAME) :jm_intValue_0) l_angle)) (unchecked-int (unchecked-subtract (JR/invoke @l_closestDirection :jm_intValue_0) l_angle)))
+        (if (< (- (JR/invoke (JR/fget this :UP_FRAME) :jm_intValue_0) l_angle) (- (JR/invoke @l_closestDirection :jm_intValue_0) l_angle))
             (do
             (vreset! l_closestDirection (JR/fget this :UP_FRAME))))
-        (if (< (unchecked-int (unchecked-subtract (JR/invoke (JR/fget this :DOWN_FRAME) :jm_intValue_0) l_angle)) (unchecked-int (unchecked-subtract (JR/invoke @l_closestDirection :jm_intValue_0) l_angle)))
+        (if (< (- (JR/invoke (JR/fget this :DOWN_FRAME) :jm_intValue_0) l_angle) (- (JR/invoke @l_closestDirection :jm_intValue_0) l_angle))
             (do
             (vreset! l_closestDirection (JR/fget this :DOWN_FRAME))))
-        (if (< (unchecked-int (unchecked-subtract (JR/invoke (JR/fget this :LEFT_FRAME) :jm_intValue_0) l_angle)) (unchecked-int (unchecked-subtract (JR/invoke @l_closestDirection :jm_intValue_0) l_angle)))
+        (if (< (- (JR/invoke (JR/fget this :LEFT_FRAME) :jm_intValue_0) l_angle) (- (JR/invoke @l_closestDirection :jm_intValue_0) l_angle))
             (do
             (vreset! l_closestDirection (JR/fget this :LEFT_FRAME))))
-        (if (< (unchecked-int (unchecked-subtract (JR/invoke (JR/fget this :RIGHT_FRAME) :jm_intValue_0) l_angle)) (unchecked-int (unchecked-subtract (JR/invoke @l_closestDirection :jm_intValue_0) l_angle)))
+        (if (< (- (JR/invoke (JR/fget this :RIGHT_FRAME) :jm_intValue_0) l_angle) (- (JR/invoke @l_closestDirection :jm_intValue_0) l_angle))
             (do
             (vreset! l_closestDirection (JR/fget this :RIGHT_FRAME))))
         (JR/invoke @l_closestDirection :jm_intValue_0)))
 (JR/signature 'AngleIncrementInfo :jm_getClosestGeneralDirection_1 "S" 'jm_getClosestGeneralDirection_1)
-
 
 

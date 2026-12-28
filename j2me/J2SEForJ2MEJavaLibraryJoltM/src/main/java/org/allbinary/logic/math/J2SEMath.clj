@@ -64,4 +64,3 @@
 (JR/signature 'J2SEMath :jm_absdouble_1 "D" 'jm_absdouble_1)
 
 
-

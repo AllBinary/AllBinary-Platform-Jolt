@@ -39,4 +39,3 @@
   (let [o (JR/alloc 'AbFileLocalInputStream)] (jinit_1 o p_file) o))
 
 
-

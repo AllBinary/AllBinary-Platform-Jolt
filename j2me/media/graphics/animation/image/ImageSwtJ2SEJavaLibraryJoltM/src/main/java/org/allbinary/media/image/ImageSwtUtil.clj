@@ -46,4 +46,3 @@
         (ImageSwtUtil/jstatic_instance)))
 
 
-

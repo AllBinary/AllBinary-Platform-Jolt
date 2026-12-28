@@ -41,4 +41,3 @@
   (let [o (JR/alloc 'NoGameGameNotificationHud)] (jinit_0 o) o))
 
 
-

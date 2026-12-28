@@ -60,8 +60,8 @@
 (defn jm_updateMeasurement_1 [this p_graphics]
   (let [ l_graphics p_graphics l_font (volatile! nil)]
         (vreset! l_font (JR/invoke l_graphics :jm_getFont_0))
-        (JR/fset this :updateMaxWidth (unchecked-int (unchecked-multiply (JR/invoke @l_font :jm_getSize_0) 5)))
-        (JR/fset this :offset (unchecked-int (unchecked-add (JR/invoke @l_font :jm_stringWidth_1 (JR/fget this :TIME_STRING)) (JR/scall 'MyFontProcessor :jm_defaultStringWidth_2 @l_font 3))))
+        (JR/fset this :updateMaxWidth (* (JR/invoke @l_font :jm_getSize_0) 5))
+        (JR/fset this :offset (JR/add (JR/invoke @l_font :jm_stringWidth_1 (JR/fget this :TIME_STRING)) (JR/scall 'MyFontProcessor :jm_defaultStringWidth_2 @l_font 3)))
         (JR/invoke-super 'BasicHud this :jm_updateMeasurement_1 l_graphics)))
 (JR/signature 'TimeHudWidget :jm_updateMeasurement_1 "Ljavax/microedition/lcdui/Graphics;" 'jm_updateMeasurement_1)
 
@@ -87,6 +87,5 @@
   (let [ l_graphics p_graphics]
         (JR/invoke-super 'BasicHud this :jm_paintDX_8 l_graphics (JR/fget this :TIME_CHAR_ARRAY) 0 (JR/alen (JR/fget this :TIME_CHAR_ARRAY)) (JR/fget this :string) 0 (JR/fget this :totalDigits) (JR/fget this :offset))))
 (JR/signature 'TimeHudWidget :jm_paint_1 "Ljavax/microedition/lcdui/Graphics;" 'jm_paint_1)
-
 
 

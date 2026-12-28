@@ -80,4 +80,3 @@
         (JR/invoke (JR/fget this :basicVelocityProperties) :jm_zero_0)))
 
 
-

@@ -61,4 +61,3 @@
   (let [o (JR/alloc 'MathData)] (jinit_0 o) o))
 
 
-

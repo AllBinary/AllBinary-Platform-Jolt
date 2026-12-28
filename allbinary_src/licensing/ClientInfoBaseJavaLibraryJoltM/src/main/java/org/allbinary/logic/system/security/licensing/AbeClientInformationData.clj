@@ -81,4 +81,3 @@
   (let [o (JR/alloc 'AbeClientInformationData)] (jinit_0 o) o))
 
 
-

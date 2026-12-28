@@ -67,4 +67,3 @@
         (DemoGameStartupRunnable/jstatic_TYPE)))
 
 
-

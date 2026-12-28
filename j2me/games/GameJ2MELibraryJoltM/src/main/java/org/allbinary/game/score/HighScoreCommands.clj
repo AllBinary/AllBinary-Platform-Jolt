@@ -52,4 +52,3 @@
         (HighScoreCommands/jstatic_instance)))
 
 
-

@@ -67,4 +67,3 @@
   (let [o (JR/alloc 'NumberInSameGroupSequence)] (jinit_0 o) o))
 
 
-

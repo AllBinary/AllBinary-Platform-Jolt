@@ -46,4 +46,3 @@
         (JR/invoke (JR/fget this :runnableCanvas) :jm_repaint_0)))
 
 
-

@@ -66,4 +66,3 @@
 (JR/signature 'ImageJ2MEScaleUtil :jm_scale_3 "Ljavax/microedition/lcdui/Image;II" 'jm_scale_3)
 
 
-

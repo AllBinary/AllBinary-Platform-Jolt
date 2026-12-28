@@ -65,4 +65,3 @@
   (let [o (JR/alloc 'MineWeaponResources)] (jinit_0 o) o))
 
 
-

@@ -48,4 +48,3 @@
 (JR/signature 'SourceCollisionHelper :jm_isCollidable_1 "Lorg/allbinary/game/layer/CollidableCompositeLayer;" 'jm_isCollidable_1)
 
 
-

@@ -124,4 +124,3 @@
 (JR/signature 'OpenGLImageCache :jm_init_1 "Ljavax/microedition/lcdui/Image;" 'jm_init_1)
 
 
-

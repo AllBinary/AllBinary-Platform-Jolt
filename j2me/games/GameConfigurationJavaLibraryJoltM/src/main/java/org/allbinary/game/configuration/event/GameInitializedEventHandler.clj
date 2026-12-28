@@ -56,4 +56,3 @@
 (JR/signature 'GameInitializedEventHandler :jm_process_2 "Lorg/allbinary/logic/util/event/AllBinaryEventObject;Lorg/allbinary/logic/util/event/EventListenerInterface;" 'jm_process_2)
 
 
-

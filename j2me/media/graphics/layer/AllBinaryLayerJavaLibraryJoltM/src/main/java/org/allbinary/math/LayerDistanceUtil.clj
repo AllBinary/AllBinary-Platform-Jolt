@@ -73,4 +73,3 @@
 (JR/signature 'LayerDistanceUtil :jm_getDistanceAt_2 "Lorg/allbinary/layer/AllBinaryLayer;Lorg/allbinary/graphics/GPoint;" 'jm_getDistanceAt_2)
 
 
-

@@ -34,4 +34,3 @@
         (OpenGLImageUtil/jstatic_instance)))
 
 
-

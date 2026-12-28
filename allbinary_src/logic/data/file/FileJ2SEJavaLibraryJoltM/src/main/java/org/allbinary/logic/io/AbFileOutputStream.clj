@@ -59,4 +59,3 @@
   (let [o (JR/alloc 'AbFileOutputStream)] (jinit_2 o p_name p_append) o))
 
 
-

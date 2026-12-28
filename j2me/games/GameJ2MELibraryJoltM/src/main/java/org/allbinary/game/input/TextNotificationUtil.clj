@@ -80,4 +80,3 @@
 (JR/signature 'TextNotificationUtil :jm_fire_1 "Ljava/lang/String;" 'jm_fire_1)
 
 
-

@@ -63,4 +63,3 @@
 (JR/signature 'DamageableBaseBehavior :jm_getDamage_1 "I" 'jm_getDamage_1)
 
 
-

@@ -96,4 +96,3 @@
 (JR/signature 'LicenseInitInfo :jm_setServerList_1 "Lorg/allbinary/util/BasicArrayList;" 'jm_setServerList_1)
 
 
-

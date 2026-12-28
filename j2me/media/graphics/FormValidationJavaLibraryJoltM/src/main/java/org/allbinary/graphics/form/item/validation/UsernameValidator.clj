@@ -39,4 +39,3 @@
   (let [o (JR/alloc 'UsernameValidator)] (jinit_4 o p_textFieldItem p_min p_max p_allowOnEmpty) o))
 
 
-

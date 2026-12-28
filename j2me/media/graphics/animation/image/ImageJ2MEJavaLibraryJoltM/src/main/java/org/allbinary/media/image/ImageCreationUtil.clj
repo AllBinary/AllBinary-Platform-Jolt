@@ -63,4 +63,3 @@
 (JR/signature 'ImageCreationUtil :jm_createImage_4 "IIFF" 'jm_createImage_4)
 
 
-

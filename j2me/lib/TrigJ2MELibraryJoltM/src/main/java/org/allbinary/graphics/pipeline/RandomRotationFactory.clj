@@ -65,4 +65,3 @@
 (JR/signature 'RandomRotationFactory :jm_getNextRandomAngle_1 "I" 'jm_getNextRandomAngle_1)
 
 
-

@@ -81,4 +81,3 @@
 (JR/signature 'AnalogLocationInput :jm_setLeftTrigger_1 "I" 'jm_setLeftTrigger_1)
 
 
-

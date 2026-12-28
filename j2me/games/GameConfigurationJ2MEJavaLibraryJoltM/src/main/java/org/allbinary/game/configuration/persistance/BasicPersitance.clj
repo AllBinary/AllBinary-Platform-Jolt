@@ -110,4 +110,3 @@
         (JR/invoke (JR/fget this :idList) :jm_clear_0)))
 
 
-

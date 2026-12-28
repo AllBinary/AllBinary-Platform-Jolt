@@ -39,4 +39,3 @@
   (let [o (JR/alloc 'PlatformShaderComposite)] (jinit_7 o p_requiresOpenGLVersion p_shaderArray p_compositeShaderUpdater p_shaderInitializer p_modelViewProjection p_colorOpenGLProcessor p_vertexOpenGLProcessor) o))
 
 
-

@@ -46,4 +46,3 @@
         (JR/scall 'ScreenRepaintUtil :jm_repaint_1 (JR/fget this :displayable))))
 
 
-

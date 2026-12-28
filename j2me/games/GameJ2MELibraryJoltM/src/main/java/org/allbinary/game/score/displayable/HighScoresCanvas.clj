@@ -181,4 +181,3 @@
 (JR/signature 'HighScoresCanvas :jm_setPaintable_1 "Lorg/allbinary/graphics/paint/Paintable;" 'jm_setPaintable_1)
 
 
-

@@ -46,4 +46,3 @@
         (MineLayer/jnew_1 (JR/invoke (JR/fget this :viewPositionFactoryInterface) :jm_getInstance_0))))
 
 
-

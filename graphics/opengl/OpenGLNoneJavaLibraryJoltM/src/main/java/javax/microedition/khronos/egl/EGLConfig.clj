@@ -28,4 +28,3 @@
   (let [o (JR/alloc 'EGLConfig)] (jinit_0 o) o))
 
 
-

@@ -39,4 +39,3 @@
   (let [o (JR/alloc 'NullJ2SEControl)] (jinit_1 o p_type) o))
 
 
-

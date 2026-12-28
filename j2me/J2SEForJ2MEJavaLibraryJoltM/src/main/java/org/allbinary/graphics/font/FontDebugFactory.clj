@@ -52,4 +52,3 @@
 (JR/signature 'FontDebugFactory :jm_setFont_2 "Ljavax/microedition/lcdui/Font;Ljavax/microedition/lcdui/Graphics;" 'jm_setFont_2)
 
 
-

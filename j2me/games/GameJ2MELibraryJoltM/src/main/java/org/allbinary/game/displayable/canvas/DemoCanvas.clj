@@ -870,4 +870,3 @@
         (JR/invoke-super 'RunnableCanvas this :jm_isPaused_0)))
 
 
-

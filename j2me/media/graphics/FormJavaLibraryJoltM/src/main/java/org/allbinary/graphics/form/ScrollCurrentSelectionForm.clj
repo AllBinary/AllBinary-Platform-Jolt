@@ -155,7 +155,7 @@
     
 (defn jm_getDiffX_1 [this p_item]
   (let [ l_item p_item]
-        (JR/ishr (unchecked-int (unchecked-subtract (JR/fget this :maxWidth) (JR/invoke l_item :jm_getMinimumWidth_0))) 1)))
+        (JR/ishr (- (JR/fget this :maxWidth) (JR/invoke l_item :jm_getMinimumWidth_0)) 1)))
 (JR/signature 'ScrollCurrentSelectionForm :jm_getDiffX_1 "Lorg/allbinary/graphics/form/item/ABCustomItem;" 'jm_getDiffX_1)
 
     
@@ -183,7 +183,7 @@
                 (JR/jfor false false (< @l_index @l_size) (do (JR/vinc l_index 1 :int false))
                 (vreset! l_item (JR/invoke this :jm_get_1 @l_index))
                 (vreset! l_diffX (JR/invoke (JR/fget this :preItemIndexDx) :jm_getDx_4 @l_index @l_item (JR/fget this :dx) (JR/fget this :dy)))
-                (if (== @l_index (JR/invoke this :jm_getSelectedIndex_0))
+                (if (JR/eq @l_index (JR/invoke this :jm_getSelectedIndex_0))
                     (do
                     (vreset! l_delta (JR/invoke this :jm_paintItem_5 l_graphics @l_index @l_item (unchecked-int (unchecked-add @l_deltaX @l_diffX)) @l_deltaY))
                     (JR/invoke (JR/fget this :paintable) :jm_paint_4 l_graphics @l_index (unchecked-int (unchecked-add @l_deltaX @l_diffX)) @l_deltaY))
@@ -205,6 +205,5 @@
                 (JR/instance-of je java.lang.Exception) (do (vreset! l_e je)
             (JR/invoke (JR/fget this :logUtil) :jm_put_4 (JR/fget (JR/fget this :commonStrings) :EXCEPTION) this (JR/fget (JR/fget this :canvasStrings) :PAINT) @l_e)) :else (throw jt)))))))
 (JR/signature 'ScrollCurrentSelectionForm :jm_paint_1 "Ljavax/microedition/lcdui/Graphics;" 'jm_paint_1)
-
 
 

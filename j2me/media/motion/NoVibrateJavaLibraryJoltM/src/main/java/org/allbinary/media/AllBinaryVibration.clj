@@ -64,4 +64,3 @@
 (JR/signature 'AllBinaryVibration :jm_vibrate_3 "III" 'jm_vibrate_3)
 
 
-

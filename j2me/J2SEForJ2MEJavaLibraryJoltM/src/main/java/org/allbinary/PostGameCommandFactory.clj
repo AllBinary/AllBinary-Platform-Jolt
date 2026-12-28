@@ -52,4 +52,3 @@
 (JR/signature 'PostGameCommandFactory :jm_addCommands_1 "Ljavax/microedition/lcdui/Canvas;" 'jm_addCommands_1)
 
 
-

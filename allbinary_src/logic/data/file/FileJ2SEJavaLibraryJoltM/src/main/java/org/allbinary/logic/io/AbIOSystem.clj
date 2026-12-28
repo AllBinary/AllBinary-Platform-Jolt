@@ -55,12 +55,11 @@
     
 (defn jm_isType_1 [this p_type]
   (let [ l_type p_type]
-        (if (== (JR/invoke (JR/fget this :type) :jm_compareTo_1 l_type) 0)
+        (if (JR/eq (JR/invoke (JR/fget this :type) :jm_compareTo_1 l_type) 0)
             (do
             true)
             (do
             false))))
 (JR/signature 'AbIOSystem :jm_isType_1 "Ljava/lang/String;" 'jm_isType_1)
-
 
 

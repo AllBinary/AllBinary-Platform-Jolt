@@ -49,4 +49,3 @@
         (NullInitUpdatePaintable/jstatic_SINGLETON)))
 
 
-

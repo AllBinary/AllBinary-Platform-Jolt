@@ -62,4 +62,3 @@
         (PositionStrings/jstatic_instance)))
 
 
-

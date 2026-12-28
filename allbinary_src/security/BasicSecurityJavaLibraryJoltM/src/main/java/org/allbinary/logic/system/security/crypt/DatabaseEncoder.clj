@@ -79,4 +79,3 @@
             (JR/jreturn (JR/fget (JR/scall 'NullUtil :jm_getInstance_0) :NULL_BYTE_ARRAY))) :else (throw jt))))))))
 
 
-

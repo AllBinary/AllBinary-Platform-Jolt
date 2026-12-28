@@ -58,4 +58,3 @@
 (JR/signature 'FeatureResourceInitializationUtil :jm_init_1 "I" 'jm_init_1)
 
 
-

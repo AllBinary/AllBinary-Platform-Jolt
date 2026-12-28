@@ -39,7 +39,7 @@
   (let [ l_image p_image l_bitmapFactory p_bitmapFactory l_textureFactory p_textureFactory]
         (OpenGLESImage/jinit_3 this l_image l_bitmapFactory l_textureFactory) (jinitfields this)
         (JR/invoke this :jm_onDisplayChangeEvent_1 (JR/fget (JR/scall 'DisplayInfoSingleton :jm_getInstance_0) :displayChangeEvent))
-        (JR/fset this :rectangle (JR/afrom "INT" 1 [0 (JR/invoke this :jm_getHeight_0) (JR/invoke this :jm_getWidth_0) (unchecked-int (unchecked-negate (JR/c2i (JR/invoke this :jm_getHeight_0))))])))
+        (JR/fset this :rectangle (JR/afrom "INT" 1 [0 (JR/invoke this :jm_getHeight_0) (JR/invoke this :jm_getWidth_0) (- (JR/invoke this :jm_getHeight_0))])))
   this)
 
 (defn jnew_3 [p_image p_bitmapFactory p_textureFactory ]
@@ -50,7 +50,7 @@
   (let [ l_displayChangeEvent p_displayChangeEvent l_e (volatile! nil)]
         (try (do
             (JR/invoke (JR/fget this :logUtil) :jm_putF_3 (JR/fget (JR/fget this :commonStrings) :START) this "onResize")
-            (JR/fset this :a (unchecked-int (unchecked-subtract (JR/invoke (JR/scall 'DisplayInfoSingleton :jm_getInstance_0) :jm_getLastHeight_0) (JR/invoke this :jm_getHeight_0)))))
+            (JR/fset this :a (- (JR/invoke (JR/scall 'DisplayInfoSingleton :jm_getInstance_0) :jm_getLastHeight_0) (JR/invoke this :jm_getHeight_0))))
             (catch Throwable jt (let [je (JR/caught jt)] (cond
                 (JR/instance-of je java.lang.Exception) (do (vreset! l_e je)
             (JR/invoke (JR/fget this :logUtil) :jm_put_4 (JR/fget (JR/fget this :commonStrings) :EXCEPTION) this "onResize" @l_e)) :else (throw jt)))))))
@@ -78,6 +78,5 @@
         (JR/invoke @l_gl11Ext :jm_glDrawTexfOES_5 (JR/f32 l_x) (JR/f32 (unchecked-int (unchecked-subtract (JR/fget this :a) l_y))) (JR/f32 l_z) (JR/f32 (JR/invoke this :jm_getWidth_0)) (JR/f32 (JR/invoke this :jm_getHeight_0)))
         (JR/invoke l_gl :jm_glDisable_1 (JR/sget 'GL10 "GL_TEXTURE_2D"))))
 (JR/signature 'OpenGLESGL11ExtImage :jm_draw_4 "Ljavax/microedition/khronos/opengles/GL10;III" 'jm_draw_4)
-
 
 

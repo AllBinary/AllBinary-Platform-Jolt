@@ -69,4 +69,3 @@
 (JR/signature 'RectangleCollisionUtil :jm_isInside_6 "IIIIII" 'jm_isInside_6)
 
 
-

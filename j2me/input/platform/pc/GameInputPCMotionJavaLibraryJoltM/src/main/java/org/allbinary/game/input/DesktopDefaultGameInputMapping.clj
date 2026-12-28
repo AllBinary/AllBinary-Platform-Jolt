@@ -104,4 +104,3 @@
   (let [o (JR/alloc 'DesktopDefaultGameInputMapping)] (jinit_0 o) o))
 
 
-

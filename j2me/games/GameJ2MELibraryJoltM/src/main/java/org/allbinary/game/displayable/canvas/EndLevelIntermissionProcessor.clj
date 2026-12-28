@@ -46,4 +46,3 @@
         (JR/invoke (JR/fget this :gameCanvas) :jm_processEndLevelIntermissionGameState_0)))
 
 
-

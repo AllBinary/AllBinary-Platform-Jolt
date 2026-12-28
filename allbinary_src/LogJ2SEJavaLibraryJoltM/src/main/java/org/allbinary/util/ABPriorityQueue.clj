@@ -37,4 +37,3 @@
   (let [o (JR/alloc 'ABPriorityQueue)] (jinit_0 o) o))
 
 
-

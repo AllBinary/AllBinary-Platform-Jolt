@@ -46,4 +46,3 @@
         (JR/sget 'BaseGameInitialization "NULL_BASE_GAME_INITIALIZATION")))
 
 
-

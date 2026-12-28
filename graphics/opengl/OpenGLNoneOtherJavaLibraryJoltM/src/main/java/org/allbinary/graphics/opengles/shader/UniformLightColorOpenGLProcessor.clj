@@ -46,4 +46,3 @@
 (JR/signature 'UniformLightColorOpenGLProcessor :jm_process_2 "Ljavax/microedition/khronos/opengles/GL10;Ljava/lang/Object;" 'jm_process_2)
 
 
-

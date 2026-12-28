@@ -81,4 +81,3 @@
   (let [o (JR/alloc 'GameFeatureFactory)] (jinit_0 o) o))
 
 
-

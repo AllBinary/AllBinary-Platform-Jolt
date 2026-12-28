@@ -40,4 +40,3 @@
   (let [o (JR/alloc 'RemoteInfo)] (jinit_4 o p_username p_actorSessionId p_playerInputId p_id) o))
 
 
-

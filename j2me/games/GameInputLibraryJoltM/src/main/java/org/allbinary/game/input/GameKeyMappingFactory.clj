@@ -90,4 +90,3 @@
 (JR/signature 'GameKeyMappingFactory :jm_setGameKey_1 "Lorg/allbinary/game/input/GameKey;" 'jm_setGameKey_1)
 
 
-

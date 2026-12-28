@@ -67,4 +67,3 @@
 (JR/signature 'AlwaysRepaintBehavior :jm_onChangeRepaint_1 "Ljavax/microedition/lcdui/Canvas;" 'jm_onChangeRepaint_1)
 
 
-

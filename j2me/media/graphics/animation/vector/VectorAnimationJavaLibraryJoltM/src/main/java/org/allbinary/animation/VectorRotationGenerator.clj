@@ -98,4 +98,3 @@
 (JR/signature 'VectorRotationGenerator :jm_getListAtAngle_4 "IILorg/allbinary/util/BasicArrayList;Lorg/allbinary/math/Angle;" 'jm_getListAtAngle_4)
 
 
-

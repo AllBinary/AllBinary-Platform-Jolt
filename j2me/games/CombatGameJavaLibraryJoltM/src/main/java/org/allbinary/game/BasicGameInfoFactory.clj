@@ -62,4 +62,3 @@
         (unchecked-int (unchecked-subtract (JR/fget this :total) (JR/fget this :currentDestroyIndex)))))
 
 
-

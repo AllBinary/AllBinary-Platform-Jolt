@@ -46,4 +46,3 @@
         (JR/invoke (JR/fget this :updateMeasurementProcessor) :jm_setAndRemoveProcess_0)))
 
 
-

@@ -82,4 +82,3 @@
 (JR/signature 'InGameMenuBehavior :jm_closeMenu_1 "Lorg/allbinary/game/displayable/canvas/AllBinaryGameCanvas;" 'jm_closeMenu_1)
 
 
-

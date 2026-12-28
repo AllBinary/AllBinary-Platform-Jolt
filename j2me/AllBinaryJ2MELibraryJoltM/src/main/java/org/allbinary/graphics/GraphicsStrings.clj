@@ -62,4 +62,3 @@
         (GraphicsStrings/jstatic_instance)))
 
 
-

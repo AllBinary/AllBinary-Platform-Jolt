@@ -85,4 +85,3 @@
 (JR/signature 'TrueTypeFontUtil :jm_getFontWidths_2 "Ljava/lang/String;I" 'jm_getFontWidths_2)
 
 
-

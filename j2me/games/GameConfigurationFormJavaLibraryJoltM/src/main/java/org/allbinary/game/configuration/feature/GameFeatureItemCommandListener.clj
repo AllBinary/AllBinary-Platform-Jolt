@@ -58,4 +58,3 @@
 (JR/signature 'GameFeatureItemCommandListener :jm_commandAction_2 "Ljavax/microedition/lcdui/Command;Ljavax/microedition/lcdui/Item;" 'jm_commandAction_2)
 
 
-

@@ -77,9 +77,9 @@
         (JR/invoke @l_stringBuffer :jm_append_1 (JR/fget this :GAUGE_UPDATE))
         (JR/invoke @l_stringBuffer :jm_append_1 (JR/invoke @l_gameConfiguration :jm_getName_0))
         (JR/invoke @l_stringBuffer :jm_append_1 (JR/fget this :FROM))
-        (JR/invoke @l_stringBuffer :jm_appendint_1 (JR/invoke (JR/invoke @l_gameConfiguration :jm_getValue_0) :jm_intValue_0))
+        (JR/invoke @l_stringBuffer :jm_appendint_1 (JR/i32 (JR/invoke (JR/invoke @l_gameConfiguration :jm_getValue_0) :jm_intValue_0)))
         (JR/invoke @l_stringBuffer :jm_append_1 (JR/fget this :TO))
-        (JR/invoke @l_stringBuffer :jm_appendint_1 (JR/invoke @l_value :jm_intValue_0))
+        (JR/invoke @l_stringBuffer :jm_appendint_1 (JR/i32 (JR/invoke @l_value :jm_intValue_0)))
         (JR/invoke (JR/fget this :logUtil) :jm_putF_3 (JR/to-string-of @l_stringBuffer) this (JR/fget (JR/fget this :commonStrings) :UPDATE))
         (JR/invoke @l_gameConfiguration :jm_setValue_1 @l_value)))
 (JR/signature 'GameConfigurationUtil :jm_update_1 "Lorg/allbinary/game/configuration/GameConfigurationGauge;" 'jm_update_1)
@@ -93,9 +93,9 @@
         (JR/invoke @l_stringBuffer :jm_append_1 "Gauge Default: ")
         (JR/invoke @l_stringBuffer :jm_append_1 (JR/invoke @l_gameConfiguration :jm_getName_0))
         (JR/invoke @l_stringBuffer :jm_append_1 (JR/fget this :TO))
-        (JR/invoke @l_stringBuffer :jm_appendint_1 (JR/invoke (JR/invoke @l_gameConfiguration :jm_getDefaultValue_0) :jm_intValue_0))
+        (JR/invoke @l_stringBuffer :jm_appendint_1 (JR/i32 (JR/invoke (JR/invoke @l_gameConfiguration :jm_getDefaultValue_0) :jm_intValue_0)))
         (JR/invoke (JR/fget this :logUtil) :jm_putF_3 (JR/to-string-of @l_stringBuffer) this "setDefault")
-        (JR/invoke l_gauge :jm_setValue_1 (unchecked-int (unchecked-subtract (JR/invoke (JR/invoke @l_gameConfiguration :jm_getDefaultValue_0) :jm_intValue_0) (JR/invoke (JR/invoke @l_gameConfiguration :jm_getMinValue_0) :jm_intValue_0))))
+        (JR/invoke l_gauge :jm_setValue_1 (- (JR/invoke (JR/invoke @l_gameConfiguration :jm_getDefaultValue_0) :jm_intValue_0) (JR/invoke (JR/invoke @l_gameConfiguration :jm_getMinValue_0) :jm_intValue_0)))
         (JR/invoke @l_gameConfiguration :jm_setValue_1 (JR/invoke @l_gameConfiguration :jm_getDefaultValue_0))))
 (JR/signature 'GameConfigurationUtil :jm_setDefault_1 "Lorg/allbinary/game/configuration/GameConfigurationGauge;" 'jm_setDefault_1)
 
@@ -122,16 +122,16 @@
                     (vreset! l_nextGameConfiguration (JR/invoke @l_gameConfigurationSingleton :jm_getInstanceByName_1 @l_name))
                     (if (JR/eq @l_nextGameConfiguration (JR/fget @l_gameConfigurationCentral :COLLIDE_DAMAGE))
                         (do
-                        (JR/invoke @l_gauge :jm_setValue_1 (unchecked-int (unchecked-subtract (JR/invoke (JR/invoke (JR/fget @l_gameConfigurationCentral :COLLIDE_DAMAGE) :jm_getValue_0) :jm_intValue_0) (JR/invoke (JR/invoke l_gameConfiguration :jm_getMinValue_0) :jm_intValue_0)))))
+                        (JR/invoke @l_gauge :jm_setValue_1 (- (JR/invoke (JR/invoke (JR/fget @l_gameConfigurationCentral :COLLIDE_DAMAGE) :jm_getValue_0) :jm_intValue_0) (JR/invoke (JR/invoke l_gameConfiguration :jm_getMinValue_0) :jm_intValue_0))))
                         (if (JR/eq @l_nextGameConfiguration (JR/fget @l_gameConfigurationCentral :DURABILITY_CHALLENGE_LEVEL))
                         (do
-                        (JR/invoke @l_gauge :jm_setValue_1 (unchecked-int (unchecked-subtract (JR/invoke (JR/invoke (JR/fget @l_gameConfigurationCentral :DURABILITY_CHALLENGE_LEVEL) :jm_getValue_0) :jm_intValue_0) (JR/invoke (JR/invoke l_gameConfiguration :jm_getMinValue_0) :jm_intValue_0)))))
+                        (JR/invoke @l_gauge :jm_setValue_1 (- (JR/invoke (JR/invoke (JR/fget @l_gameConfigurationCentral :DURABILITY_CHALLENGE_LEVEL) :jm_getValue_0) :jm_intValue_0) (JR/invoke (JR/invoke l_gameConfiguration :jm_getMinValue_0) :jm_intValue_0))))
                         (if (JR/eq @l_nextGameConfiguration (JR/fget @l_gameConfigurationCentral :ATTACK_CHALLENGE_LEVEL))
                         (do
-                        (JR/invoke @l_gauge :jm_setValue_1 (unchecked-int (unchecked-subtract (JR/invoke (JR/invoke (JR/fget @l_gameConfigurationCentral :ATTACK_CHALLENGE_LEVEL) :jm_getValue_0) :jm_intValue_0) (JR/invoke (JR/invoke l_gameConfiguration :jm_getMinValue_0) :jm_intValue_0)))))
+                        (JR/invoke @l_gauge :jm_setValue_1 (- (JR/invoke (JR/invoke (JR/fget @l_gameConfigurationCentral :ATTACK_CHALLENGE_LEVEL) :jm_getValue_0) :jm_intValue_0) (JR/invoke (JR/invoke l_gameConfiguration :jm_getMinValue_0) :jm_intValue_0))))
                         (if (JR/eq @l_nextGameConfiguration (JR/fget @l_gameConfigurationCentral :SPEED_CHALLENGE_LEVEL))
                         (do
-                        (JR/invoke @l_gauge :jm_setValue_1 (unchecked-int (unchecked-subtract (JR/invoke (JR/invoke (JR/fget @l_gameConfigurationCentral :SPEED_CHALLENGE_LEVEL) :jm_getValue_0) :jm_intValue_0) (JR/invoke (JR/invoke l_gameConfiguration :jm_getMinValue_0) :jm_intValue_0)))))))))))))))))
+                        (JR/invoke @l_gauge :jm_setValue_1 (- (JR/invoke (JR/invoke (JR/fget @l_gameConfigurationCentral :SPEED_CHALLENGE_LEVEL) :jm_getValue_0) :jm_intValue_0) (JR/invoke (JR/invoke l_gameConfiguration :jm_getMinValue_0) :jm_intValue_0))))))))))))))))
 (JR/signature 'GameConfigurationUtil :jm_updateChallange_2 "Lorg/allbinary/game/configuration/GameOptionsForm;Lorg/allbinary/game/configuration/GameConfiguration;" 'jm_updateChallange_2)
 
     
@@ -139,13 +139,12 @@
   (let [ l_gameConfigurationCentral (volatile! nil)]
         (JR/invoke (JR/fget this :logUtil) :jm_putF_3 (JR/fget (JR/fget this :commonStrings) :START) this "updateCompetitionValue")
         (vreset! l_gameConfigurationCentral (JR/scall 'GameConfigurationCentral :jm_getInstance_0))
-        (JR/fset this :COMPETITION_VALUE (unchecked-int (unchecked-add (unchecked-int (unchecked-add (unchecked-int (unchecked-add (JR/invoke (JR/invoke (JR/fget @l_gameConfigurationCentral :COLLIDE_DAMAGE) :jm_getValue_0) :jm_intValue_0) (JR/invoke (JR/invoke (JR/fget @l_gameConfigurationCentral :ATTACK_CHALLENGE_LEVEL) :jm_getValue_0) :jm_intValue_0))) (JR/invoke (JR/invoke (JR/fget @l_gameConfigurationCentral :DURABILITY_CHALLENGE_LEVEL) :jm_getValue_0) :jm_intValue_0))) (JR/invoke (JR/invoke (JR/fget @l_gameConfigurationCentral :SPEED_CHALLENGE_LEVEL) :jm_getValue_0) :jm_intValue_0))))
+        (JR/fset this :COMPETITION_VALUE (JR/add (JR/add (JR/add (JR/invoke (JR/invoke (JR/fget @l_gameConfigurationCentral :COLLIDE_DAMAGE) :jm_getValue_0) :jm_intValue_0) (JR/invoke (JR/invoke (JR/fget @l_gameConfigurationCentral :ATTACK_CHALLENGE_LEVEL) :jm_getValue_0) :jm_intValue_0)) (JR/invoke (JR/invoke (JR/fget @l_gameConfigurationCentral :DURABILITY_CHALLENGE_LEVEL) :jm_getValue_0) :jm_intValue_0)) (JR/invoke (JR/invoke (JR/fget @l_gameConfigurationCentral :SPEED_CHALLENGE_LEVEL) :jm_getValue_0) :jm_intValue_0)))
         (JR/fset this :COMPETITION_VALUE (JR/ishr (JR/fget this :COMPETITION_VALUE) 2))))
 
     
 (defn jm_getCompetitionValue_0 [this]
   (let []
         (JR/fget this :COMPETITION_VALUE)))
-
 
 

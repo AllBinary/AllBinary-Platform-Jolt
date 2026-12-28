@@ -63,4 +63,3 @@
 (JR/signature 'CollidableNeverCollideBehavior :jm_isCollisionInterface_2 "Lorg/allbinary/game/layer/CollidableCompositeLayer;Lorg/allbinary/game/collision/CollidableInterfaceCompositeInterface;" 'jm_isCollisionInterface_2)
 
 
-

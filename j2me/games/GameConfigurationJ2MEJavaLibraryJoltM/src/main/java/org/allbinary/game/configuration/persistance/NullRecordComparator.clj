@@ -47,4 +47,3 @@
 (JR/signature 'NullRecordComparator :jm_compare_2 "[B[B" 'jm_compare_2)
 
 
-

@@ -46,4 +46,3 @@
         (DestroyedEvent/jnew_1 (JR/fget this :combatGameCanvas))))
 
 
-

@@ -67,4 +67,3 @@
 (JR/signature 'LevelLayersFinder :jm_get_1 "Lorg/allbinary/util/ABHashtable;" 'jm_get_1)
 
 
-

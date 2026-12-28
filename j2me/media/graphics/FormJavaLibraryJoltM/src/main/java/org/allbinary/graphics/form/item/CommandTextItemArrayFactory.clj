@@ -75,4 +75,3 @@
 (JR/signature 'CommandTextItemArrayFactory :jm_getInstance_3 "Ljava/lang/Object;Lorg/allbinary/graphics/color/BasicColor;Lorg/allbinary/graphics/color/BasicColor;" 'jm_getInstance_3)
 
 
-

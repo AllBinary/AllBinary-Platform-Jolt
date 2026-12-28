@@ -84,4 +84,3 @@
 (JR/signature 'LeftToRightImageAnimation :jm_paintXY_3 "Ljavax/microedition/lcdui/Graphics;II" 'jm_paintXY_3)
 
 
-

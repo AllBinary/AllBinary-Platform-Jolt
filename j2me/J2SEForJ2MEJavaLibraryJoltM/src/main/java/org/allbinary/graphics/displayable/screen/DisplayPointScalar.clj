@@ -67,4 +67,3 @@
 (JR/signature 'DisplayPointScalar :jm_process_1 "Lorg/allbinary/graphics/GPoint;" 'jm_process_1)
 
 
-

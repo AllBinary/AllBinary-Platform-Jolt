@@ -47,4 +47,3 @@
 (JR/signature 'PlatformBitmapBaseFactory :jm_createBitmap_1 "Ljavax/microedition/lcdui/Image;" 'jm_createBitmap_1)
 
 
-

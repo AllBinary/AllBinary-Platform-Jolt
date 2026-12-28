@@ -42,4 +42,3 @@
         (JR/scall 'AllBinaryMidlet :jm_getNullInstance_0)))
 
 
-

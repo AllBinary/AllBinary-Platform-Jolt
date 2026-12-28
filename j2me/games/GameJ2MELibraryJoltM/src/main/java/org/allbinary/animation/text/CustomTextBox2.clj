@@ -40,4 +40,3 @@
   (let [o (JR/alloc 'CustomTextBox2)] (jinit_8 o p_cmdListener p_label p_text p_maxSize p_constraints p_font p_backgroundBasicColor p_foregroundBasicColor) o))
 
 
-

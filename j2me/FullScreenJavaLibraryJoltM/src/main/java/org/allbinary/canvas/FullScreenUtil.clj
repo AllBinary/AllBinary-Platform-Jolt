@@ -84,4 +84,3 @@
 (JR/signature 'FullScreenUtil :jm_isScreenChangeCanvas_1 "Ljavax/microedition/lcdui/Canvas;" 'jm_isScreenChangeCanvas_1)
 
 
-

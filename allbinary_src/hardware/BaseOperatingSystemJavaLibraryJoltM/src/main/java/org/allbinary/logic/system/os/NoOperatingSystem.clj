@@ -44,4 +44,3 @@
   (let [o (JR/alloc 'NoOperatingSystem)] (jinit_0 o) o))
 
 
-

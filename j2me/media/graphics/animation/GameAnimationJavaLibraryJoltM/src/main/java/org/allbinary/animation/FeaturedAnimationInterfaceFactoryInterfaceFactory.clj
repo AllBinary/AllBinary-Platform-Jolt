@@ -147,4 +147,3 @@
 (JR/signature 'FeaturedAnimationInterfaceFactoryInterfaceFactory :jm_getBasicAnimationInterfaceFactoryInstance_1 "Ljava/lang/String;" 'jm_getBasicAnimationInterfaceFactoryInstance_1)
 
 
-

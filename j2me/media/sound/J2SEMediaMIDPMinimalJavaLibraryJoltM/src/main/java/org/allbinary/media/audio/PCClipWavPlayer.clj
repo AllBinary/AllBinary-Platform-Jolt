@@ -71,7 +71,7 @@
   (let [ l_inputStream p_inputStream l_bytes (volatile! nil) l_buffer (volatile! nil) l_count (volatile! nil) l_failure (volatile! nil) l_audio (volatile! nil)]
     (BasicPlayer/jinit_0 this) (jinitfields this)
         (try (do
-            (let [jrv_N85076 (do (vreset! l_audio (javax.sound.sampled.AudioSystem/getAudioInputStream l_inputStream)) @l_audio) jrp_N85076 (volatile! nil)] (try (do
+            (let [jrv_N69391 (do (vreset! l_audio (javax.sound.sampled.AudioSystem/getAudioInputStream l_inputStream)) @l_audio) jrp_N69391 (volatile! nil)] (try (do
             (JR/fset this :sourceFormat (JR/invoke @l_audio :jm_getFormat_0))
             (vreset! l_bytes (JR/jvm-new java.io.ByteArrayOutputStream))
             (vreset! l_buffer (JR/anew "BYTE" 1 8192))
@@ -79,7 +79,7 @@
             (JR/jwhile false false (not (JR/eq (vreset! l_count (JR/invoke @l_audio :jm_read_1 @l_buffer)) (unchecked-int (unchecked-negate (JR/c2i 1)))))
                 (JR/invoke @l_bytes :jm_write_3 @l_buffer 0 @l_count))
             (JR/fset this :samples (JR/invoke @l_bytes :jm_toByteArray_0))
-            (JR/fset this :clip (PCClipWavPlayer/jm_open_1 this (PCClipWavPlayer/jstatic_NORMAL_RATE)))) (catch Throwable jt (vreset! jrp_N85076 jt) (throw jt)) (finally (when (some? jrv_N85076) (if (or (nil? @jrp_N85076) (JR/signal? @jrp_N85076)) (JR/invoke jrv_N85076 :jm_close_0) (try (JR/invoke jrv_N85076 :jm_close_0) (catch Throwable jt (JR/invoke (JR/caught @jrp_N85076) :jm_addSuppressed_1 (JR/caught jt))))))))))
+            (JR/fset this :clip (PCClipWavPlayer/jm_open_1 this (PCClipWavPlayer/jstatic_NORMAL_RATE)))) (catch Throwable jt (vreset! jrp_N69391 jt) (throw jt)) (finally (when (some? jrv_N69391) (if (or (nil? @jrp_N69391) (JR/signal? @jrp_N69391)) (JR/invoke jrv_N69391 :jm_close_0) (try (JR/invoke jrv_N69391 :jm_close_0) (catch Throwable jt (JR/invoke (JR/caught @jrp_N69391) :jm_addSuppressed_1 (JR/caught jt))))))))))
             (catch Throwable jt (let [je (JR/caught jt)] (cond
                 (JR/instance-of je java.lang.Exception) (do (vreset! l_failure je)
             (JR/invoke (JR/fget this :logUtil) :jm_put_4 (JR/fget (JR/fget this :commonStrings) :EXCEPTION) this (JR/fget (JR/fget this :commonStrings) :CONSTRUCTOR) @l_failure)) :else (throw jt))))))
@@ -97,7 +97,7 @@
         (vreset! l_output (if (and (JR/eq (JR/invoke (JR/fget this :sourceFormat) :jm_getChannels_0) 1) (JR/eq (JR/invoke (JR/fget this :sourceFormat) :jm_getSampleSizeInBits_0) 16)) (JR/jvm-new javax.sound.sampled.AudioFormat (JR/invoke (JR/fget this :sourceFormat) :jm_getEncoding_0) (JR/invoke (JR/fget this :sourceFormat) :jm_getSampleRate_0) 16 2 4 (JR/invoke (JR/fget this :sourceFormat) :jm_getFrameRate_0) (JR/invoke (JR/fget this :sourceFormat) :jm_isBigEndian_0)) (JR/fget this :sourceFormat)))
         (vreset! l_opened (javax.sound.sampled.AudioSystem/getClip))
         (try (do
-            (let [jrv_N86166 (do (vreset! l_stream (if (and (== l_newRate (PCClipWavPlayer/jstatic_NORMAL_RATE)) (JR/eq @l_output (JR/fget this :sourceFormat))) @l_raw (javax.sound.sampled.AudioSystem/getAudioInputStream @l_output @l_raw))) @l_stream) jrp_N86166 (volatile! nil)] (try (do
+            (let [jrv_N70481 (do (vreset! l_stream (if (and (== l_newRate (PCClipWavPlayer/jstatic_NORMAL_RATE)) (JR/eq @l_output (JR/fget this :sourceFormat))) @l_raw (javax.sound.sampled.AudioSystem/getAudioInputStream @l_output @l_raw))) @l_stream) jrp_N70481 (volatile! nil)] (try (do
             (JR/invoke @l_opened :jm_open_1 @l_stream)
             (if (java.lang.Boolean/getBoolean "allbinary.test.mute")
                 (do
@@ -106,7 +106,7 @@
                     (JR/jthrow (JR/jvm-new java.lang.IllegalStateException "The test requires a mute-capable mixer"))))
                 (JR/invoke (JR/invoke @l_opened :jm_getControl_1 javax.sound.sampled.BooleanControl$Type/MUTE) :jm_setValue_1 true)))
             (JR/invoke @l_opened :jm_addLineListener_1 this)
-            (JR/jreturn @l_opened)) (catch Throwable jt (vreset! jrp_N86166 jt) (throw jt)) (finally (when (some? jrv_N86166) (if (or (nil? @jrp_N86166) (JR/signal? @jrp_N86166)) (JR/invoke jrv_N86166 :jm_close_0) (try (JR/invoke jrv_N86166 :jm_close_0) (catch Throwable jt (JR/invoke (JR/caught @jrp_N86166) :jm_addSuppressed_1 (JR/caught jt))))))))))
+            (JR/jreturn @l_opened)) (catch Throwable jt (vreset! jrp_N70481 jt) (throw jt)) (finally (when (some? jrv_N70481) (if (or (nil? @jrp_N70481) (JR/signal? @jrp_N70481)) (JR/invoke jrv_N70481 :jm_close_0) (try (JR/invoke jrv_N70481 :jm_close_0) (catch Throwable jt (JR/invoke (JR/caught @jrp_N70481) :jm_addSuppressed_1 (JR/caught jt))))))))))
             (catch Throwable jt (let [je (JR/caught jt)] (cond
                 (JR/instance-of je java.lang.Exception) (do (vreset! l_failure je)
             (JR/invoke @l_opened :jm_close_0)
@@ -285,6 +285,5 @@
                     (vreset! l_listener (JR/invoke (JR/fget this :listenersList) :jm_get_1 @l_index))
                     (JR/invoke @l_listener :jm_playerUpdate_3 this (JR/sget 'PlayerListener "END_OF_MEDIA") nil)))))))))
 (JR/signature 'PCClipWavPlayer :jm_update_1 "Ljavax/sound/sampled/LineEvent;" 'jm_update_1)
-
 
 

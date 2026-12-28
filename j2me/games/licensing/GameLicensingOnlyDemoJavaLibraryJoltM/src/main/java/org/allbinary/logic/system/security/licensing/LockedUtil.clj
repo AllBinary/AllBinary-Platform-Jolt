@@ -57,4 +57,3 @@
 (JR/signature 'LockedUtil :jm_isLockedFeature_1 "Lorg/allbinary/logic/system/security/licensing/LockableFeature;" 'jm_isLockedFeature_1)
 
 
-

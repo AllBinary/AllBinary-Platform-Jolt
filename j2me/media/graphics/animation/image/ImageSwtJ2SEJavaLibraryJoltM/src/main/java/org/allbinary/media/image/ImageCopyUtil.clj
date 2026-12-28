@@ -298,4 +298,3 @@
 (JR/signature 'ImageCopyUtil :jm_createImageScale_3 "Ljavax/microedition/lcdui/Image;FZ" 'jm_createImageScale_3)
 
 
-

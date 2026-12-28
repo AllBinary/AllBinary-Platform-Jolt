@@ -39,4 +39,3 @@
   (let [o (JR/alloc 'AnalogControllerConfigurationEvent)] (jinit_1 o p_anyType) o))
 
 
-

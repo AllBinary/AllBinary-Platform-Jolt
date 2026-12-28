@@ -57,4 +57,3 @@
   (let [o (JR/alloc 'ExplosionResources)] (jinit_0 o) o))
 
 
-

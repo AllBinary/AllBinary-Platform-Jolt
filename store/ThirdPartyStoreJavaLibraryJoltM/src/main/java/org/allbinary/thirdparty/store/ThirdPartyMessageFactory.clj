@@ -52,4 +52,3 @@
         (ThirdPartyMessageFactory/jstatic_instance)))
 
 
-

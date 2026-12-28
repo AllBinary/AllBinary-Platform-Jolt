@@ -102,4 +102,3 @@
 (JR/signature 'GameCanvasInputProcessor :jm_removeGameKeyEvent_4 "Ljavax/microedition/lcdui/Canvas;IIZ" 'jm_removeGameKeyEvent_4)
 
 
-

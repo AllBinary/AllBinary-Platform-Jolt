@@ -129,4 +129,3 @@
 (JR/signature 'BasicWeaponPart :jm_setWeaponProperties_1 "Lorg/allbinary/game/combat/weapon/WeaponProperties;" 'jm_setWeaponProperties_1)
 
 
-

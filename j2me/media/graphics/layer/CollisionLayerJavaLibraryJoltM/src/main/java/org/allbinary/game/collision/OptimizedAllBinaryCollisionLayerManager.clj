@@ -39,4 +39,3 @@
   (let [o (JR/alloc 'OptimizedAllBinaryCollisionLayerManager)] (jinit_0 o) o))
 
 
-

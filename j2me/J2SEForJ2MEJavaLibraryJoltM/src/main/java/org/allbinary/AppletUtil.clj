@@ -55,4 +55,3 @@
         (AppletUtil/jstatic_applet)))
 
 
-

@@ -58,4 +58,3 @@
         (JR/fget this :basicColorArray)))
 
 
-

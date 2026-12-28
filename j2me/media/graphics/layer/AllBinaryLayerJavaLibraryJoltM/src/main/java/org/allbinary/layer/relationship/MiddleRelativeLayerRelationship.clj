@@ -39,4 +39,3 @@
   (let [o (JR/alloc 'MiddleRelativeLayerRelationship)] (jinit_1 o p_layer) o))
 
 
-

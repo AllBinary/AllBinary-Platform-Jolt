@@ -79,4 +79,3 @@
 (JR/signature 'RectangleFilledAnimation :jm_setBasicColorP_1 "Lorg/allbinary/graphics/color/BasicColor;" 'jm_setBasicColorP_1)
 
 
-

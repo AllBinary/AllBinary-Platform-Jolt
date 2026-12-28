@@ -81,4 +81,3 @@
   (let [o (JR/alloc 'DirectionFactory)] (jinit_0 o) o))
 
 
-

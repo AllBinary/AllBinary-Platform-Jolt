@@ -52,4 +52,3 @@
 (JR/signature 'LayerPlacementType :jm_setType_1 "I" 'jm_setType_1)
 
 
-

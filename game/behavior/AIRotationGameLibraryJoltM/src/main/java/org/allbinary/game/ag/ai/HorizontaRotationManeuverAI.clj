@@ -137,4 +137,3 @@
         (JR/sget 'ArtificialIntelligence "AI_ID")))
 
 
-

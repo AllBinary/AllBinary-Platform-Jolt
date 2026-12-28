@@ -70,4 +70,3 @@
 (JR/signature 'HudGraphicsPosition :jm_setPoint_1 "Lorg/allbinary/graphics/GPoint;" 'jm_setPoint_1)
 
 
-

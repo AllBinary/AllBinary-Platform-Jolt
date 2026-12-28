@@ -56,4 +56,3 @@
         (MainFeatureFactory/jstatic_instance)))
 
 
-

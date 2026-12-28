@@ -70,4 +70,3 @@
 (JR/signature 'LayerProcessor :jm_process_1 "Lorg/allbinary/layer/AllBinaryLayerManager;" 'jm_process_1)
 
 
-

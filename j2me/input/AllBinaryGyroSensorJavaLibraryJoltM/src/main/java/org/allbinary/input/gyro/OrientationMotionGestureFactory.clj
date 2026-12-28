@@ -64,4 +64,3 @@
   (let [o (JR/alloc 'OrientationMotionGestureFactory)] (jinit_0 o) o))
 
 
-

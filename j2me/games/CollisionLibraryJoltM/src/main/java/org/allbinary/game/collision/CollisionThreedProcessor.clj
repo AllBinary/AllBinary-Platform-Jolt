@@ -35,4 +35,3 @@
 (JR/signature 'CollisionThreedProcessor :jm_isCollision_2 "Lorg/allbinary/layer/AllBinaryLayer;Lorg/allbinary/layer/AllBinaryLayer;" 'jm_isCollision_2)
 
 
-

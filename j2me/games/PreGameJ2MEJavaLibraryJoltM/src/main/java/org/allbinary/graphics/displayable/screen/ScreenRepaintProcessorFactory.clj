@@ -59,4 +59,3 @@
 (JR/signature 'ScreenRepaintProcessorFactory :jm_create_1 "Ljavax/microedition/lcdui/Displayable;" 'jm_create_1)
 
 
-

@@ -43,4 +43,3 @@
 (JR/signature 'DemoSetup :jm_init_1 "Lorg/allbinary/game/midlet/GameMidlet;" 'jm_init_1)
 
 
-

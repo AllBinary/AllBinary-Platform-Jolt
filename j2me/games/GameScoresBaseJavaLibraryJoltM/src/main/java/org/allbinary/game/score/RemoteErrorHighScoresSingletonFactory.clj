@@ -46,4 +46,3 @@
         (RemoteErrorHighScoresSingletonFactory/jstatic_SINGLETON)))
 
 
-

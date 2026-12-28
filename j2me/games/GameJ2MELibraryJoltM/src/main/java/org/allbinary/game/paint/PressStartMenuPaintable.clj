@@ -70,7 +70,7 @@
   (let [ l_graphics p_graphics l_font (volatile! nil)]
         (vreset! l_font (JR/invoke l_graphics :jm_getFont_0))
         (JR/fset this :beginWidth (JR/ishr (JR/invoke (JR/invoke l_graphics :jm_getFont_0) :jm_stringWidth_1 (JR/fget this :startString)) 1))
-        (JR/fset this :line (unchecked-int (unchecked-add (unchecked-int (unchecked-multiply 4 (JR/scall 'MyFontProcessor :jm_defaultCharWidth_1 @l_font))) (JR/ishr (JR/invoke @l_font :jm_getHeight_0) 1))))
+        (JR/fset this :line (JR/add (unchecked-int (unchecked-multiply 4 (JR/scall 'MyFontProcessor :jm_defaultCharWidth_1 @l_font))) (JR/ishr (JR/invoke @l_font :jm_getHeight_0) 1)))
         (JR/fset this :myFontProcessor (JR/scall 'MyFontProcessor :jm_getInstance_0))))
 (JR/signature 'PressStartMenuPaintable :jm_updateMeasurement_1 "Ljavax/microedition/lcdui/Graphics;" 'jm_updateMeasurement_1)
 
@@ -100,6 +100,5 @@
 (defn jm_isFlash_0 [this]
   (let []
         (JR/fget this :flash)))
-
 
 

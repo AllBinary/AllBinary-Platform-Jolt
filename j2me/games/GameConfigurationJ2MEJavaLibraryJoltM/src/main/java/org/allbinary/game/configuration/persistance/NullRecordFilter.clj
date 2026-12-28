@@ -47,4 +47,3 @@
 (JR/signature 'NullRecordFilter :jm_matches_1 "[B" 'jm_matches_1)
 
 
-

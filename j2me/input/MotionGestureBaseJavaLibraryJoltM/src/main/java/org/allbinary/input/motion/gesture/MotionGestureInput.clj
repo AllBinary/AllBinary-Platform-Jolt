@@ -41,4 +41,3 @@
   (let [o (JR/alloc 'MotionGestureInput)] (jinit_2 o p_id p_name) o))
 
 
-

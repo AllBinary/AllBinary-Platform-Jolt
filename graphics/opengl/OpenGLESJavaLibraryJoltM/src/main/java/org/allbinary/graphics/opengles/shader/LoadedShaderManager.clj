@@ -46,4 +46,3 @@
         (LoadedShaderManager/jstatic_instance)))
 
 
-

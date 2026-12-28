@@ -149,4 +149,3 @@
 (JR/signature 'MotionGestureConfiguration :jm_setMouseButtonMask_1 "I" 'jm_setMouseButtonMask_1)
 
 
-

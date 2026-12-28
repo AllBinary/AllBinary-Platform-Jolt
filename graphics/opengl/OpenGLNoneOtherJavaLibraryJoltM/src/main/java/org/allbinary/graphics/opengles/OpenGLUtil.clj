@@ -51,4 +51,3 @@
 (JR/signature 'OpenGLUtil :jm_addRunnable_1 "Ljava/lang/Runnable;" 'jm_addRunnable_1)
 
 
-

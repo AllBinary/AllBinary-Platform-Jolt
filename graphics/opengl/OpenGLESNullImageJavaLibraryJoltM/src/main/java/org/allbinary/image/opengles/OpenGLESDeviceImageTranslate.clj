@@ -57,4 +57,3 @@
 (JR/signature 'OpenGLESDeviceImageTranslate :jm_translate2_2 "Ljavax/microedition/khronos/opengles/GL10;Lorg/allbinary/image/opengles/OpenGLESImage;" 'jm_translate2_2)
 
 
-

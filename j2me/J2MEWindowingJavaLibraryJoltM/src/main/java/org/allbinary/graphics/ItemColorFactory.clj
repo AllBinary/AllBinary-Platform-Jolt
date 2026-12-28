@@ -52,4 +52,3 @@
         (ItemColorFactory/jstatic_instance)))
 
 
-

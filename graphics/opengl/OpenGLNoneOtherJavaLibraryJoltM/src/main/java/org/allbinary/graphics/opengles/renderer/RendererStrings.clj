@@ -56,4 +56,3 @@
         (RendererStrings/jstatic_instance)))
 
 
-

@@ -42,4 +42,3 @@
         (JR/scall 'BasicColorUtil :jm_getInstance_0)))
 
 
-

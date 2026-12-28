@@ -84,4 +84,3 @@
 (JR/signature 'AnimationDamageFloaters :jm_paint_1 "Ljavax/microedition/lcdui/Graphics;" 'jm_paint_1)
 
 
-

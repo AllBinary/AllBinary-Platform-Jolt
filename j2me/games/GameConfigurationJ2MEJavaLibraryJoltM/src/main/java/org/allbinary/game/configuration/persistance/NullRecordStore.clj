@@ -41,4 +41,3 @@
   (let [o (JR/alloc 'NullRecordStore)] (jinit_0 o) o))
 
 
-

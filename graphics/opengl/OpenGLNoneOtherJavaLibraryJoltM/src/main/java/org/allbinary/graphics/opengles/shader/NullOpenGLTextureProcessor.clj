@@ -46,4 +46,3 @@
         (NullOpenGLTextureProcessor/jstatic_instance)))
 
 
-

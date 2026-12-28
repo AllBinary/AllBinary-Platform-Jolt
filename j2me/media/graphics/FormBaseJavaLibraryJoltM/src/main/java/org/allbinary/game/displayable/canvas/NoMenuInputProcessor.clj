@@ -68,4 +68,3 @@
 (JR/signature 'NoMenuInputProcessor :jm_onMotionGestureEvent_1 "Lorg/allbinary/input/motion/gesture/observer/MotionGestureEvent;" 'jm_onMotionGestureEvent_1)
 
 
-

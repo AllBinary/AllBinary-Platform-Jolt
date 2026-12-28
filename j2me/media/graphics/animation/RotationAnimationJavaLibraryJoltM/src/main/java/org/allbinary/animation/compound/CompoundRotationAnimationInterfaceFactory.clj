@@ -54,4 +54,3 @@
 (JR/signature 'CompoundRotationAnimationInterfaceFactory :jm_createAnimation_1 "[Lorg/allbinary/animation/Animation;" 'jm_createAnimation_1)
 
 
-

@@ -60,4 +60,3 @@
 (JR/signature 'CommandUriAction :jm_process_1 "Ljavax/microedition/lcdui/Command;" 'jm_process_1)
 
 
-

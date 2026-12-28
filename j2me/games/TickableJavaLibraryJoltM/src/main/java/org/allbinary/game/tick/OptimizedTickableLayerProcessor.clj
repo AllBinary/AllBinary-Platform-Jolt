@@ -56,4 +56,3 @@
 (JR/signature 'OptimizedTickableLayerProcessor :jm_isProcessorLayer_1 "Lorg/allbinary/layer/AllBinaryLayer;" 'jm_isProcessorLayer_1)
 
 
-

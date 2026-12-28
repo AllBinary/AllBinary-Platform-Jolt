@@ -61,4 +61,3 @@
   (let [o (JR/alloc 'AudioContentTypeDataFactory)] (jinit_0 o) o))
 
 
-

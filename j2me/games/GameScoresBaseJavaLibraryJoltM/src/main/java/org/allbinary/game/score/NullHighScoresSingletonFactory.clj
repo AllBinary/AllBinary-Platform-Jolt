@@ -46,4 +46,3 @@
         (NullHighScoresSingletonFactory/jstatic_SINGLETON)))
 
 
-

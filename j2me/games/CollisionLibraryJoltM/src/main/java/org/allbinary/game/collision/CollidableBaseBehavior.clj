@@ -106,4 +106,3 @@
 (JR/signature 'CollidableBaseBehavior :jm_getCollisionTypeWith_1 "Lorg/allbinary/layer/AllBinaryLayer;" 'jm_getCollisionTypeWith_1)
 
 
-

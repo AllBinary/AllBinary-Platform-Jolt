@@ -46,4 +46,3 @@
         (StatePaintableFactory/jstatic_instance)))
 
 
-

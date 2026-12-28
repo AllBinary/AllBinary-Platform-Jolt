@@ -78,4 +78,3 @@
         (GameInputStrings/jstatic_instance)))
 
 
-

@@ -37,4 +37,3 @@
   (let [o (JR/alloc 'VectorExplosionType)] (jinit_0 o) o))
 
 
-

@@ -79,4 +79,3 @@
 (JR/signature 'MakeCountedPartsSingletonArrayFactory :jm_getUpdated_1 "[Lorg/allbinary/game/part/PartInterface;" 'jm_getUpdated_1)
 
 
-

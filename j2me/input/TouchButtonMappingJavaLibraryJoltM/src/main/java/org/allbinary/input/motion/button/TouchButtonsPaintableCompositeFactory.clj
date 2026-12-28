@@ -42,4 +42,3 @@
         (TouchButtonsPaintableComposite/jnew_2 l_inputMappingInterface l_basicColor)))
 
 
-

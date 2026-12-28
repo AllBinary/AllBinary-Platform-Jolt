@@ -43,4 +43,3 @@
 (JR/signature 'ItemPaintable :jm_paint_4 "Ljavax/microedition/lcdui/Graphics;III" 'jm_paint_4)
 
 
-

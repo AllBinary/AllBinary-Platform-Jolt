@@ -45,4 +45,3 @@
   (let [o (JR/alloc 'RectangleFactory)] (jinit_0 o) o))
 
 
-

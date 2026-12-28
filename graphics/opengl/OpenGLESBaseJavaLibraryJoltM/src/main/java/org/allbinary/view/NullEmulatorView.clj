@@ -59,4 +59,3 @@
 (JR/signature 'NullEmulatorView :jm_onSetDisplayable_1 "Ljavax/microedition/lcdui/Displayable;" 'jm_onSetDisplayable_1)
 
 
-

@@ -101,4 +101,3 @@
         (JR/fget this :speedBasicDecimal)))
 
 
-

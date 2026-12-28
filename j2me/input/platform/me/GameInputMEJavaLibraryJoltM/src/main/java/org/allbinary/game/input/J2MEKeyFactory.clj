@@ -129,4 +129,3 @@
 (JR/signature 'J2MEKeyFactory :jm_isEnter_1 "Lorg/allbinary/game/input/Input;" 'jm_isEnter_1)
 
 
-

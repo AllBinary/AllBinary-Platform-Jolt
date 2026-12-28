@@ -171,4 +171,3 @@
 (JR/signature 'HighScoreNamePersistanceSingleton :jm_save_3 "Lorg/allbinary/logic/system/security/licensing/AbeClientInformationInterface;Lorg/allbinary/game/GameInfo;Ljava/lang/String;" 'jm_save_3)
 
 
-

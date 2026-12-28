@@ -34,4 +34,3 @@
         (NullOpenGLProcessorFactory/jstatic_instance)))
 
 
-

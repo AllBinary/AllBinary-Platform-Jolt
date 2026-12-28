@@ -72,4 +72,3 @@
             (JR/invoke (JR/fget this :threadObjectUtil) :jm_notifyObject_1 this))))
 
 
-

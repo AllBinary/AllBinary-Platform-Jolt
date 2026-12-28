@@ -58,4 +58,3 @@
 (JR/signature 'OpenGLGLU :jm_glFrustumf_7 "Ljavax/microedition/khronos/opengles/GL10;FFFFFF" 'jm_glFrustumf_7)
 
 
-

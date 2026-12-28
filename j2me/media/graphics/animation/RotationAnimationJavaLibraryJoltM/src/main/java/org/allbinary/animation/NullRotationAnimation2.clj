@@ -45,4 +45,3 @@
 (JR/signature 'NullRotationAnimation2 :jm_paintXY_3 "Ljavax/microedition/lcdui/Graphics;II" 'jm_paintXY_3)
 
 
-

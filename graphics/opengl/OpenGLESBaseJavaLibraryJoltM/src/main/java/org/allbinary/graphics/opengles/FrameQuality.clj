@@ -148,4 +148,3 @@
 (JR/signature 'FrameQuality :jm_sample_4 "JIII" 'jm_sample_4)
 
 
-

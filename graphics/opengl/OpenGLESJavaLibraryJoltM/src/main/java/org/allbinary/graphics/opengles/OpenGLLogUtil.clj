@@ -82,4 +82,3 @@
 (JR/signature 'OpenGLLogUtil :jm_logError_2 "Ljavax/microedition/khronos/opengles/GL10;Ljavax/microedition/lcdui/Image;" 'jm_logError_2)
 
 
-

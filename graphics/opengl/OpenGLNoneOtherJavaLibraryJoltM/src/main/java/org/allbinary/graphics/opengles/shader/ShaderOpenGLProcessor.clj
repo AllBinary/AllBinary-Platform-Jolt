@@ -58,4 +58,3 @@
 (JR/signature 'ShaderOpenGLProcessor :jm_process3_1 "Ljavax/microedition/khronos/opengles/GL10;" 'jm_process3_1)
 
 
-

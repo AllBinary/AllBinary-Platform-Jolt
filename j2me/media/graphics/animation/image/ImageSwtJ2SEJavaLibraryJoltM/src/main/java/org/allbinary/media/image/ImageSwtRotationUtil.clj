@@ -68,7 +68,7 @@
             (JR/invoke (JR/fget this :logUtil) :jm_putF_3 (JR/fget this :NO_COPY) this (JR/fget (JR/fget this :commonStrings) :CONSTRUCTOR))
             (JR/jreturn l_bufferedImage)))
         l_bufferedImage)))
-(JR/signature 'ImageSwtRotationUtil :jm_getRotatedImage_2 "Lorg/eclipse/swt/graphics/Image;I" 'jm_getRotatedImage_2)
+(JR/signature 'ImageSwtRotationUtil :jm_getRotatedImage_2 "Lorg/eclipse/swt/graphics/EclipseImage;I" 'jm_getRotatedImage_2)
 
     
 (defn jm_getRotatedImage2_4 [this p_bufferedImage p_newBufferedImage p_gc p_angle]
@@ -78,19 +78,19 @@
             (JR/invoke (JR/fget this :logUtil) :jm_putF_3 (JR/fget this :NO_COPY) this (JR/fget (JR/fget this :commonStrings) :CONSTRUCTOR))
             (JR/jreturn l_bufferedImage)))
         l_bufferedImage)))
-(JR/signature 'ImageSwtRotationUtil :jm_getRotatedImage2_4 "Lorg/eclipse/swt/graphics/Image;Lorg/eclipse/swt/graphics/Image;Lorg/eclipse/swt/graphics/GC;F" 'jm_getRotatedImage2_4)
+(JR/signature 'ImageSwtRotationUtil :jm_getRotatedImage2_4 "Lorg/eclipse/swt/graphics/EclipseImage;Lorg/eclipse/swt/graphics/EclipseImage;Lorg/eclipse/swt/graphics/GC;F" 'jm_getRotatedImage2_4)
 
     
 (defn jm_rotateImage_4 [this p_originalSwtImage p_newSwtImage p_gc p_totalAngle]
   (let [ l_originalSwtImage p_originalSwtImage l_newSwtImage p_newSwtImage l_gc p_gc l_totalAngle p_totalAngle]
         (ImageSwtRotationUtil/jm_getRotatedImage2_4 this l_originalSwtImage l_newSwtImage l_gc l_totalAngle)))
-(JR/signature 'ImageSwtRotationUtil :jm_rotateImage_4 "Lorg/eclipse/swt/graphics/Image;Lorg/eclipse/swt/graphics/Image;Lorg/eclipse/swt/graphics/GC;I" 'jm_rotateImage_4)
+(JR/signature 'ImageSwtRotationUtil :jm_rotateImage_4 "Lorg/eclipse/swt/graphics/EclipseImage;Lorg/eclipse/swt/graphics/EclipseImage;Lorg/eclipse/swt/graphics/GC;I" 'jm_rotateImage_4)
 
     
 (defn jm_getRotatedImageSWT_4 [this p_bufferedImage p_newSwtImage p_gc p_totalAngle]
   (let [ l_bufferedImage p_bufferedImage l_newSwtImage p_newSwtImage l_gc p_gc l_totalAngle p_totalAngle]
         (ImageSwtRotationUtil/jm_getRotatedImage2_4 this l_bufferedImage l_newSwtImage l_gc l_totalAngle)))
-(JR/signature 'ImageSwtRotationUtil :jm_getRotatedImageSWT_4 "Lorg/eclipse/swt/graphics/Image;Lorg/eclipse/swt/graphics/Image;Lorg/eclipse/swt/graphics/GC;I" 'jm_getRotatedImageSWT_4)
+(JR/signature 'ImageSwtRotationUtil :jm_getRotatedImageSWT_4 "Lorg/eclipse/swt/graphics/EclipseImage;Lorg/eclipse/swt/graphics/EclipseImage;Lorg/eclipse/swt/graphics/GC;I" 'jm_getRotatedImageSWT_4)
 
     
 (defn jm_getRotatedImages_3 [this p_bufferedImage p_numberOfFrames p_totalAngle]
@@ -103,7 +103,7 @@
             (vreset! l_angle (unchecked-int (unchecked-multiply (JR/idiv l_totalAngle @l_size) @l_index)))
             (JR/aset* @l_bufferedImageArray @l_index (JR/invoke this :jm_getRotatedImage_2 l_bufferedImage @l_angle))))
         @l_bufferedImageArray))
-(JR/signature 'ImageSwtRotationUtil :jm_getRotatedImages_3 "Lorg/eclipse/swt/graphics/Image;II" 'jm_getRotatedImages_3)
+(JR/signature 'ImageSwtRotationUtil :jm_getRotatedImages_3 "Lorg/eclipse/swt/graphics/EclipseImage;II" 'jm_getRotatedImages_3)
 
     
 (defn jm_createSpriteImage_1 [this p_bufferedImageArray]
@@ -120,7 +120,7 @@
             (JR/vinc l_rows 1 :int false)))
         (vreset! l_firstBufferedImage (JR/aget* l_bufferedImageArray 0))
         (vreset! l_imageData (JR/invoke @l_firstBufferedImage :jm_getImageData_0))
-        (vreset! l_bufferedImage (JR/invoke (JR/fget this :imageUtil) :jm_create_2 (unchecked-int (unchecked-multiply (JR/fget @l_imageData :width) @l_columns)) (unchecked-int (unchecked-multiply (JR/fget @l_imageData :height) @l_rows))))
+        (vreset! l_bufferedImage (JR/invoke (JR/fget this :imageUtil) :jm_create_2 (* (JR/fget @l_imageData :width) @l_columns) (* (JR/fget @l_imageData :height) @l_rows)))
         (vreset! l_gc (GC/jnew_1 @l_bufferedImage))
         (JR/invoke @l_gc :jm_setAntialias_1 (JR/sget 'SWT "ON"))
         (JR/invoke @l_gc :jm_setInterpolation_1 (JR/sget 'SWT "HIGH"))
@@ -135,11 +135,10 @@
                 (vreset! l_columnIndex 0)))
             (vreset! l_nextBufferedImage (JR/aget* l_bufferedImageArray @l_index))
             (vreset! l_imageData (JR/invoke @l_nextBufferedImage :jm_getImageData_0))
-            (JR/invoke @l_gc :jm_drawImage_9 @l_bufferedImage 0 0 (JR/fget (JR/invoke @l_bufferedImage :jm_getBounds_0) :width) (JR/fget (JR/invoke @l_bufferedImage :jm_getBounds_0) :height) (unchecked-int (unchecked-multiply (JR/fget @l_imageData :width) @l_columnIndex)) (unchecked-int (unchecked-multiply (JR/fget @l_imageData :height) @l_rowIndex)) (JR/fget @l_imageData :width) (JR/fget @l_imageData :height))
+            (JR/invoke @l_gc :jm_drawImage_9 @l_bufferedImage 0 0 (JR/fget (JR/invoke @l_bufferedImage :jm_getBounds_0) :width) (JR/fget (JR/invoke @l_bufferedImage :jm_getBounds_0) :height) (* (JR/fget @l_imageData :width) @l_columnIndex) (* (JR/fget @l_imageData :height) @l_rowIndex) (JR/fget @l_imageData :width) (JR/fget @l_imageData :height))
             (JR/vinc l_columnIndex 1 :int false)))
         (JR/invoke @l_gc :jm_dispose_0)
         @l_bufferedImage))
-(JR/signature 'ImageSwtRotationUtil :jm_createSpriteImage_1 "[Lorg/eclipse/swt/graphics/Image;" 'jm_createSpriteImage_1)
-
+(JR/signature 'ImageSwtRotationUtil :jm_createSpriteImage_1 "[Lorg/eclipse/swt/graphics/EclipseImage;" 'jm_createSpriteImage_1)
 
 

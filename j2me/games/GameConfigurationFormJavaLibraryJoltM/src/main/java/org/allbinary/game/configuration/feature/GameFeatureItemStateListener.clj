@@ -86,4 +86,3 @@
 (JR/signature 'GameFeatureItemStateListener :jm_itemStateChanged_1 "Ljavax/microedition/lcdui/Item;" 'jm_itemStateChanged_1)
 
 
-

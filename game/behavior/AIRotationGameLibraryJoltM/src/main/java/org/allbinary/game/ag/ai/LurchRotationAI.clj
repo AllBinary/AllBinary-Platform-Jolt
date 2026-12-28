@@ -65,4 +65,3 @@
             (JR/invoke @l_rotationAnimationInterfaceCompositeInterface :jm_setFrame_1 (JR/invoke (JR/fget @l_angleIncrementInfo :LEFT_FRAME) :jm_intValue_0)))))))
 
 
-

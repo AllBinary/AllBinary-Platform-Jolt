@@ -58,4 +58,3 @@
 (JR/signature 'PickupLayerCircularStaticPool :jm_getInstanceXYZ_4 "Lorg/allbinary/game/layer/pickup/PickedUpLayerInterfaceFactoryInterface;III" 'jm_getInstanceXYZ_4)
 
 
-

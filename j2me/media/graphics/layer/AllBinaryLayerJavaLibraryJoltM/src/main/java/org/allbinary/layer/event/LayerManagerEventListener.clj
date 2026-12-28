@@ -55,4 +55,3 @@
 (JR/signature 'LayerManagerEventListener :jm_onDeleteLayerManagerEvent_1 "Lorg/allbinary/layer/event/LayerManagerEvent;" 'jm_onDeleteLayerManagerEvent_1)
 
 
-

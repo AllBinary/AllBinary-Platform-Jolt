@@ -69,4 +69,3 @@
 (JR/signature 'FileFactory :jm_isFile_1 "Ljava/lang/String;" 'jm_isFile_1)
 
 
-

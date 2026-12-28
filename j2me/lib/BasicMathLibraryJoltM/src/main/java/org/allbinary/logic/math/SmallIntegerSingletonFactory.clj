@@ -168,4 +168,3 @@
 (JR/signature 'SmallIntegerSingletonFactory :jm_getString_1 "I" 'jm_getString_1)
 
 
-

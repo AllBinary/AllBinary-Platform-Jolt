@@ -424,4 +424,3 @@
         (CommonDataFileStrings/jstatic_instance)))
 
 
-

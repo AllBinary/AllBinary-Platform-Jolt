@@ -113,4 +113,3 @@
 (JR/signature 'HealthHudWidget :jm_paintThreed_1 "Ljavax/microedition/lcdui/Graphics;" 'jm_paintThreed_1)
 
 
-

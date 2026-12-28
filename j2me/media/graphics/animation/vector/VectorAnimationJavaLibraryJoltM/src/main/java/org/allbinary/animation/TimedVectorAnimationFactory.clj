@@ -43,4 +43,3 @@
 (JR/signature 'TimedVectorAnimationFactory :jm_getInstance_2 "[[[ILorg/allbinary/graphics/color/BasicColor;" 'jm_getInstance_2)
 
 
-

@@ -97,4 +97,3 @@
 (JR/signature 'ChoiceGroupImageUtil :jm_update_1 "Ljavax/microedition/lcdui/Graphics;" 'jm_update_1_oLjavax_microedition_lcdui_Graphics_)
 
 
-

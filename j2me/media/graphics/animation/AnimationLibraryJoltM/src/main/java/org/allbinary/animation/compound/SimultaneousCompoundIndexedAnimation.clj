@@ -119,4 +119,3 @@
 (JR/signature 'SimultaneousCompoundIndexedAnimation :jm_setAnimationInterfaceArray_1 "[Lorg/allbinary/animation/Animation;" 'jm_setAnimationInterfaceArray_1)
 
 
-

@@ -61,4 +61,3 @@
         (JR/invoke (JR/fget this :demoCanvas) :jm_processLoopSleep_0)))
 
 
-

@@ -131,4 +131,3 @@
         (JR/fget this :motionGestureRecognizer)))
 
 
-

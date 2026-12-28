@@ -61,4 +61,3 @@
   (let [o (JR/alloc 'CharacterSetData)] (jinit_0 o) o))
 
 
-

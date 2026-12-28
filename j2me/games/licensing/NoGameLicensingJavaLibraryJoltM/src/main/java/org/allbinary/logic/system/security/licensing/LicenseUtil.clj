@@ -72,4 +72,3 @@
 (JR/signature 'LicenseUtil :jm_shouldWait_1 "Ljavax/microedition/lcdui/CommandListener;" 'jm_shouldWait_1)
 
 
-

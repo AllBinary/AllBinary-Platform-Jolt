@@ -170,4 +170,3 @@
 (JR/signature 'PersistentInputMapping :jm_isSystemInput_1 "Lorg/allbinary/game/input/Input;" 'jm_isSystemInput_1)
 
 
-

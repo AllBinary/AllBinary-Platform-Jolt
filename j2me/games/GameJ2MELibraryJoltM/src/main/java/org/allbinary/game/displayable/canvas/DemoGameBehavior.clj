@@ -114,4 +114,3 @@
 (JR/signature 'DemoGameBehavior :jm_setHighScore_6 "Lorg/allbinary/logic/system/security/licensing/AbeClientInformationInterface;Lorg/allbinary/game/displayable/canvas/AllBinaryGameCanvas;Ljava/lang/String;JZZ" 'jm_setHighScore_6)
 
 
-

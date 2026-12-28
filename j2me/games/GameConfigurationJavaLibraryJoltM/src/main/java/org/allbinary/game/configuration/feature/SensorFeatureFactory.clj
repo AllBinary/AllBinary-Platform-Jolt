@@ -65,4 +65,3 @@
   (let [o (JR/alloc 'SensorFeatureFactory)] (jinit_0 o) o))
 
 
-

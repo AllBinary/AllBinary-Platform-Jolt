@@ -58,4 +58,3 @@
 (JR/signature 'SingleKeyPressGameKeyFromMotionGestureEventListener :jm_onCompleteMotionGestureInputEvent_1 "Lorg/allbinary/game/input/CompleteMotionGestureInputEvent;" 'jm_onCompleteMotionGestureInputEvent_1)
 
 
-

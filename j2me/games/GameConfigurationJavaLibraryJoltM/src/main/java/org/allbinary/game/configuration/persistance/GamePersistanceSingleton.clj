@@ -48,4 +48,3 @@
   (let [o (JR/alloc 'GamePersistanceSingleton)] (jinit_0 o) o))
 
 
-

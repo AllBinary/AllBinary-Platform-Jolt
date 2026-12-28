@@ -62,4 +62,3 @@
 (JR/signature 'MyFontProcessor :jm_process_1 "Ljavax/microedition/lcdui/Graphics;" 'jm_process_1)
 
 
-

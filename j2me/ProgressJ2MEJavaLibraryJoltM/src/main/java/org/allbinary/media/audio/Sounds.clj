@@ -111,4 +111,3 @@
                     (JR/invoke @l_progressCanvas :jm_addPortion_3 100 (JR/fget (JR/fget this :soundStrings) :CLOSING_SOUND) @l_index)))))))))
 
 
-

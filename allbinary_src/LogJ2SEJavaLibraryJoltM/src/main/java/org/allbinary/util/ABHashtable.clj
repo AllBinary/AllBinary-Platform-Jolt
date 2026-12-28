@@ -48,4 +48,3 @@
   (let [o (JR/alloc 'ABHashtable)] (jinit_0 o) o))
 
 
-

@@ -66,4 +66,3 @@
         (JR/invoke (JR/fget this :list) :jm_clear_0)))
 
 
-

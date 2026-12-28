@@ -76,4 +76,3 @@
 (JR/signature 'DamageUtil :jm_debugDamage_2 "Lorg/allbinary/game/layer/CollidableCompositeLayer;Lorg/allbinary/game/layer/CollidableCompositeLayer;" 'jm_debugDamage_2)
 
 
-

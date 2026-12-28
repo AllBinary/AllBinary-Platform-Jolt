@@ -86,4 +86,3 @@
 (JR/signature 'FormInputProcessor :jm_keyReleasedByDevice_3 "Ljavax/microedition/lcdui/Canvas;II" 'jm_keyReleasedByDevice_3)
 
 
-

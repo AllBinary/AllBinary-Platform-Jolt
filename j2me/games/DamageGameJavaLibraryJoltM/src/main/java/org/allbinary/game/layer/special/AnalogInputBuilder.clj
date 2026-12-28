@@ -68,4 +68,3 @@
 (JR/signature 'AnalogInputBuilder :jm_enable_2 "[Lorg/allbinary/game/input/GameInputProcessor;Lorg/allbinary/game/layer/special/CollidableDestroyableDamageableLayer;" 'jm_enable_2)
 
 
-

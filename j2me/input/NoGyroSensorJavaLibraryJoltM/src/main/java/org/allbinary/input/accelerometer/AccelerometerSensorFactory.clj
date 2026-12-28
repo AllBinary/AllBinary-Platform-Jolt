@@ -63,4 +63,3 @@
         (AccelerometerSensorFactory/jstatic_allBinaryAccelerometerSensor)))
 
 
-

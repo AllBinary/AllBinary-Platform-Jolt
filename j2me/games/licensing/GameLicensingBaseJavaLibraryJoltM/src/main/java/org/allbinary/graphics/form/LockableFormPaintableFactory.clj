@@ -47,4 +47,3 @@
 (JR/signature 'LockableFormPaintableFactory :jm_getInstanceItemPaintable_1 "Lorg/allbinary/graphics/form/PaintableForm;" 'jm_getInstanceItemPaintable_1)
 
 
-

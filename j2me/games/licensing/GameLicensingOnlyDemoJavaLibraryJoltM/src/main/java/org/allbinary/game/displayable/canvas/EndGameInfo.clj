@@ -81,4 +81,3 @@
 (JR/signature 'EndGameInfo :jm_setWinStr_1 "Ljava/lang/String;" 'jm_setWinStr_1)
 
 
-

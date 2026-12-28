@@ -70,4 +70,3 @@
 (JR/signature 'OpenGLESImageProcessor :jm_colorMask_5 "Ljavax/microedition/khronos/opengles/GL10;FFFF" 'jm_colorMask_5)
 
 
-

@@ -126,4 +126,3 @@
         (JR/fget this :alphaComponent)))
 
 
-

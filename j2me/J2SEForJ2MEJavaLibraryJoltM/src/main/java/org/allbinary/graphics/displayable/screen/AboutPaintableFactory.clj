@@ -53,4 +53,3 @@
   (let [o (JR/alloc 'AboutPaintableFactory)] (jinit_0 o) o))
 
 
-

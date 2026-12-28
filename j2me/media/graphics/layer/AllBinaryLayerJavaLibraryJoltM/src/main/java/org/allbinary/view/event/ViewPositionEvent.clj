@@ -39,4 +39,3 @@
   (let [o (JR/alloc 'ViewPositionEvent)] (jinit_1 o p_anyType) o))
 
 
-

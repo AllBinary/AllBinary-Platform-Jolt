@@ -54,7 +54,6 @@
 (defn jm_process_1 [this p_display]
   (let [ l_display p_display]
         (JR/invoke l_display :jm_sleep_0)))
-(JR/signature 'SWTProcessor :jm_process_1 "Lorg/eclipse/swt/widgets/Display;" 'jm_process_1)
-
+(JR/signature 'SWTProcessor :jm_process_1 "Lorg/eclipse/swt/widgets/EclipseDisplay;" 'jm_process_1)
 
 

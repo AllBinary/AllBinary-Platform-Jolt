@@ -47,4 +47,3 @@
         (GameInfo/jnew_5 (JR/invoke l_gameInfo :jm_getGameType_0) (JR/invoke l_gameInfo :jm_getGameMode_0) (JR/invoke l_gameInfo :jm_getPlayerType_0) (JR/invoke l_gameInfo :jm_getHighestLevel_0) (JR/invoke l_gameInfo :jm_getCurrentLevel_0))))
 
 
-

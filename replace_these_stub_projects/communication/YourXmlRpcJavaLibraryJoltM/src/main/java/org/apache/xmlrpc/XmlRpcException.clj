@@ -27,4 +27,3 @@
   (let [o (JR/alloc 'XmlRpcException)] (jinit_2 o p_code p_message) o))
 
 
-

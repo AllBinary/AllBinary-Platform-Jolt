@@ -105,4 +105,3 @@
 (JR/signature 'OpenGLCapabilities :jm_isTextureSizeValid_1 "I" 'jm_isTextureSizeValid_1)
 
 
-

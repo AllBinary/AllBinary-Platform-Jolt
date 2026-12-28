@@ -60,4 +60,3 @@
 (JR/signature 'GLHolder :jm_run_1 "Ljava/lang/Object;" 'jm_run_1)
 
 
-

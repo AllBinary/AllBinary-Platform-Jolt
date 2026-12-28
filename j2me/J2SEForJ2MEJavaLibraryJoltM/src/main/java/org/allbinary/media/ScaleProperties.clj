@@ -51,4 +51,3 @@
         (JR/to-string-of (JR/invoke (JR/invoke (JR/invoke (JR/invoke (JR/invoke (JR/invoke (JR/invoke (JR/invoke (JR/invoke (JR/invoke (StringMaker/jnew_0) :jm_append_1 (JR/fget (JR/scall 'CommonLabels :jm_getInstance_0) :COLON_SEP)) :jm_appendboolean_1 (JR/fget this :shouldScale)) :jm_append_1 "scaleX: ") :jm_appendfloat_1 (JR/fget this :scaleX)) :jm_append_1 "scaleY: ") :jm_appendfloat_1 (JR/fget this :scaleY)) :jm_append_1 "scaleWidth: ") :jm_appendint_1 (JR/fget this :scaleWidth)) :jm_append_1 "scaleHeight: ") :jm_appendint_1 (JR/fget this :scaleHeight)))))
 
 
-

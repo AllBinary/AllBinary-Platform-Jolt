@@ -62,4 +62,3 @@
 (JR/signature 'LockedFeatureNotificationUtil :jm_fireWithColor_1 "Lorg/allbinary/graphics/color/BasicColor;" 'jm_fireWithColor_1)
 
 
-

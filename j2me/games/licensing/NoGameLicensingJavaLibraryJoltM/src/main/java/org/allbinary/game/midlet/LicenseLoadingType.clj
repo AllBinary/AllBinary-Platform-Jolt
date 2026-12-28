@@ -40,4 +40,3 @@
   (let [o (JR/alloc 'LicenseLoadingType)] (jinit_1 o p_name) o))
 
 
-

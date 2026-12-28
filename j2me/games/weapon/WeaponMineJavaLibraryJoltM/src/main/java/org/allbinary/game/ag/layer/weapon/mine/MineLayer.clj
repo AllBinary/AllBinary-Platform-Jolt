@@ -75,4 +75,3 @@
 (JR/signature 'MineLayer :jm_setDestroyed_1 "Z" 'jm_setDestroyed_1)
 
 
-

@@ -66,4 +66,3 @@
         (JR/invoke (URLGLOBALS/jstatic_urlGlobalsInterface) :jm_getMainPath_0)))
 
 
-

@@ -83,10 +83,10 @@
             (vreset! l_aChar (JR/char-at l_string @l_index))
             (if @l_isExact
                 (do
-                (JR/aset* @l_offsetXArray @l_index (unchecked-int (unchecked-negate (JR/c2i (JR/ishr (JR/invoke @l_font :jm_charWidth_1 @l_aChar) 1))))))
+                (JR/aset* @l_offsetXArray @l_index (- (JR/ishr (JR/invoke @l_font :jm_charWidth_1 @l_aChar) 1))))
                 (if (JR/invoke @l_openGLFeatureUtil :jm_isAnyThreed_0)
                 (do
-                (JR/aset* @l_offsetXArray @l_index (JR/idiv (JR/invoke @l_font :jm_charWidth_1 @l_aChar) 2)))))))
+                (JR/aset* @l_offsetXArray @l_index (JR/div (JR/invoke @l_font :jm_charWidth_1 @l_aChar) 2)))))))
         (JR/fset this :offsetXArray @l_offsetXArray)))
 (JR/signature 'DrawVerticalStringUtil :jm_updateMeasurement_2 "Ljavax/microedition/lcdui/Graphics;Ljava/lang/String;" 'jm_updateMeasurement_2)
 
@@ -146,6 +146,5 @@
                     (vreset! l_currentLength @l_linePortion))
                 (JR/vinc l_extraLines -1 :int false)))))))
 (JR/signature 'DrawVerticalStringUtil :jm_drawCenterStrings_5 "Ljavax/microedition/lcdui/Graphics;[Ljava/lang/String;III" 'jm_drawCenterStrings_5)
-
 
 

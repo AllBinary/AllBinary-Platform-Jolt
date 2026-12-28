@@ -53,4 +53,3 @@
         (JR/invoke l_demoCanvas :jm_setPaintableInterface_1 (JR/invoke l_demoCanvas :jm_getDefaultPaintableInterface_0))))
 
 
-

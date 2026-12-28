@@ -40,4 +40,3 @@
   (let [o (JR/alloc 'ShakeEvent)] (jinit_0 o) o))
 
 
-

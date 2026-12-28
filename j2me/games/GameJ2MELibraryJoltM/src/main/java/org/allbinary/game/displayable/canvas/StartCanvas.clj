@@ -707,4 +707,3 @@
         (JR/invoke-super 'RunnableCanvas this :jm_getType_0)))
 
 
-

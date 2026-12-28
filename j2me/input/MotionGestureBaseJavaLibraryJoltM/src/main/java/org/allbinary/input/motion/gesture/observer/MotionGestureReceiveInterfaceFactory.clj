@@ -47,4 +47,3 @@
             (ResolveCompleteMotionGestureListener/jnew_0)))))
 
 
-

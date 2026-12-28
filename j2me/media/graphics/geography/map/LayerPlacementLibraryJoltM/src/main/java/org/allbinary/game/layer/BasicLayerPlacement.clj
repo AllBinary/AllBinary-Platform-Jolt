@@ -66,4 +66,3 @@
 (JR/signature 'BasicLayerPlacement :jm_setLayerType_1 "Lorg/allbinary/game/layer/LayerPlacementType;" 'jm_setLayerType_1)
 
 
-

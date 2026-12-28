@@ -87,4 +87,3 @@
 (JR/signature 'AnalogControllerHelper :jm_down_2 "Lorg/allbinary/game/layer/special/CollidableDestroyableDamageableLayer;I" 'jm_down_2)
 
 
-

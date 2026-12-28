@@ -60,4 +60,3 @@
   (let [o (JR/alloc 'TrackballMotionGestureFactory)] (jinit_0 o) o))
 
 
-

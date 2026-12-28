@@ -64,4 +64,3 @@
         (JR/invoke (JR/fget this :allBinaryGameCanvas) :jm_processLoopSleep_0)))
 
 
-

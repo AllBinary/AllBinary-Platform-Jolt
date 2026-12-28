@@ -65,4 +65,3 @@
 (JR/signature 'LogConfigType :jm_setDescription_1 "Ljava/lang/String;" 'jm_setDescription_1)
 
 
-

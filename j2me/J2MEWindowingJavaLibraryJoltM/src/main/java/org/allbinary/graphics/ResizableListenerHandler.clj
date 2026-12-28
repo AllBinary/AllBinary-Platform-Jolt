@@ -67,4 +67,3 @@
 (JR/signature 'ResizableListenerHandler :jm_fireEvent_1 "Z" 'jm_fireEvent_1)
 
 
-

@@ -46,4 +46,3 @@
             (SourceCollisionHelper/jnew_1 (JR/sget 'AllBinaryLayer "NULL_ALLBINARY_LAYER"))))))
 
 
-

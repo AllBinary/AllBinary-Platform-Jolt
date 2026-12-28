@@ -72,4 +72,3 @@
 (JR/signature 'ImageFactory :jm_createImageFromInputStream_1 "Ljava/io/InputStream;" 'jm_createImageFromInputStream_1)
 
 
-

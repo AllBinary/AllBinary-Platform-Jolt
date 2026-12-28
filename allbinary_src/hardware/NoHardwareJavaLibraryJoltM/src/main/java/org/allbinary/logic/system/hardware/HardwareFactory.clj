@@ -61,4 +61,3 @@
 (JR/signature 'HardwareFactory :jm_getInstance_1 "Lorg/allbinary/logic/system/os/OperatingSystemInterface;" 'jm_getInstance_1)
 
 
-

@@ -55,4 +55,3 @@
 (JR/signature 'OpenGLVUtilBase :jm_glGenerateMipmap_4 "Ljavax/microedition/khronos/opengles/GL10;IIZ" 'jm_glGenerateMipmap_4)
 
 
-

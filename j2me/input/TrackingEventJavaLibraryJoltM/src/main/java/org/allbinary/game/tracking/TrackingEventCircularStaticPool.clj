@@ -64,4 +64,3 @@
 (JR/signature 'TrackingEventCircularStaticPool :jm_getNextInstance_1 "Lorg/allbinary/layer/AllBinaryLayer;" 'jm_getNextInstance_1)
 
 
-

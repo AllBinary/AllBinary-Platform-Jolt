@@ -70,4 +70,3 @@
         (CommonStateStrings/jstatic_instance)))
 
 
-

@@ -85,4 +85,3 @@
 (JR/signature 'ImageRotationUtil :jm_createRotatedImage_2 "Ljavax/microedition/lcdui/Image;I" 'jm_createRotatedImage_2)
 
 
-

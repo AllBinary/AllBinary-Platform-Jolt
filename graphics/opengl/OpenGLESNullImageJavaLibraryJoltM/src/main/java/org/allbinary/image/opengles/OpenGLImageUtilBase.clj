@@ -61,4 +61,3 @@
 (JR/signature 'OpenGLImageUtilBase :jm_createImageFromInputStream_1 "Ljava/io/InputStream;" 'jm_createImageFromInputStream_1)
 
 
-

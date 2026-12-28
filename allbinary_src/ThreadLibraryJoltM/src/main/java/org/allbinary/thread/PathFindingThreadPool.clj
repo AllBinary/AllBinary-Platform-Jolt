@@ -73,4 +73,3 @@
 (JR/signature 'PathFindingThreadPool :jm_completedTask_1 "Ljava/lang/Runnable;" 'jm_completedTask_1)
 
 
-

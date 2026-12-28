@@ -43,4 +43,3 @@
 (JR/signature 'OpenGLESGL10ImageFactory :jm_getInstance_3 "Ljavax/microedition/lcdui/Image;Lorg/allbinary/platform/graphics/PlatformBitmapBaseFactory;Lorg/allbinary/platform/opengles/PlatformTextureBaseFactory;" 'jm_getInstance_3)
 
 
-

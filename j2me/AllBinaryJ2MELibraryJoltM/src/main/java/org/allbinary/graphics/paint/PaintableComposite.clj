@@ -57,4 +57,3 @@
 (JR/signature 'PaintableComposite :jm_paintThreed_1 "Ljavax/microedition/lcdui/Graphics;" 'jm_paintThreed_1)
 
 
-

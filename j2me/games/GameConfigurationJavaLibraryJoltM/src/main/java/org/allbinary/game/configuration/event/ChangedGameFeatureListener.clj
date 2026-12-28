@@ -52,4 +52,3 @@
 (JR/signature 'ChangedGameFeatureListener :jm_isChangedGameConfiguration_1 "Lorg/allbinary/game/configuration/GameConfiguration;" 'jm_isChangedGameConfiguration_1)
 
 
-

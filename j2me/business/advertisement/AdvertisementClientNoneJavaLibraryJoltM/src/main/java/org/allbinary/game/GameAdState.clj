@@ -52,4 +52,3 @@
 (JR/signature 'GameAdState :jm_onEvent_1 "Lorg/allbinary/logic/util/event/AllBinaryEventObject;" 'jm_onEvent_1)
 
 
-

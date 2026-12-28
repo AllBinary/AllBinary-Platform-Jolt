@@ -56,4 +56,3 @@
   (let [o (JR/alloc 'OpenGLESImageProperties)] (jinit_0 o) o))
 
 
-

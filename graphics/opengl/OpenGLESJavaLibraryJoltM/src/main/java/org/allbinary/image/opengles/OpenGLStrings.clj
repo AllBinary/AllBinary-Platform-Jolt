@@ -38,4 +38,3 @@
         (OpenGLStrings/jstatic_instance)))
 
 
-

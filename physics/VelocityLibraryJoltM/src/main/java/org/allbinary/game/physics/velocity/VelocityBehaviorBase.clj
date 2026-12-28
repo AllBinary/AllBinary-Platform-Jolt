@@ -55,4 +55,3 @@
 (JR/signature 'VelocityBehaviorBase :jm_reduceY_3 "Lorg/allbinary/game/physics/velocity/BasicVelocityProperties;II" 'jm_reduceY_3)
 
 
-

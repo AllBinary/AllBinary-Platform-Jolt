@@ -47,4 +47,3 @@
         (JR/fset (JR/fget this :scrollCurrentSelectionForm) :processor (JR/scall 'Processor :jm_getInstance_0))))
 
 
-

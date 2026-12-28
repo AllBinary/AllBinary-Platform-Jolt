@@ -44,18 +44,17 @@
 (defn jm_getSpeed_0 [this]
   (let [ l_speedGameConfiguration (volatile! nil)]
         (vreset! l_speedGameConfiguration (JR/fget (JR/scall 'GameConfigurationCentral :jm_getInstance_0) :SPEED))
-        (unchecked-int (unchecked-add (unchecked-int (unchecked-subtract (JR/invoke (JR/invoke @l_speedGameConfiguration :jm_getMaxValue_0) :jm_intValue_0) (JR/invoke (JR/invoke @l_speedGameConfiguration :jm_getValue_0) :jm_intValue_0))) 1))))
+        (JR/add (- (JR/invoke (JR/invoke @l_speedGameConfiguration :jm_getMaxValue_0) :jm_intValue_0) (JR/invoke (JR/invoke @l_speedGameConfiguration :jm_getValue_0) :jm_intValue_0)) 1)))
 
     
 (defn jm_getDelay_0 [this]
   (let [ l_speedGameConfiguration (volatile! nil)]
         (vreset! l_speedGameConfiguration (JR/fget (JR/scall 'GameConfigurationCentral :jm_getInstance_0) :SPEED))
-        (unchecked-int (unchecked-multiply 19 (unchecked-int (unchecked-subtract (JR/invoke (JR/invoke @l_speedGameConfiguration :jm_getMaxValue_0) :jm_intValue_0) (JR/invoke (JR/invoke @l_speedGameConfiguration :jm_getValue_0) :jm_intValue_0)))))))
+        (* 19 (- (JR/invoke (JR/invoke @l_speedGameConfiguration :jm_getMaxValue_0) :jm_intValue_0) (JR/invoke (JR/invoke @l_speedGameConfiguration :jm_getValue_0) :jm_intValue_0)))))
 
     
 (defn jm_getInstance_0 []
   (let [this nil]
         (GameSpeed/jstatic_instance)))
-
 
 

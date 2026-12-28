@@ -52,4 +52,3 @@
         (NullAIFactory/jstatic_NULL_AI)))
 
 
-

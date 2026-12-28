@@ -104,4 +104,3 @@
   (let [o (JR/alloc 'MotionLaptopDefaultGameInputMapping)] (jinit_0 o) o))
 
 
-

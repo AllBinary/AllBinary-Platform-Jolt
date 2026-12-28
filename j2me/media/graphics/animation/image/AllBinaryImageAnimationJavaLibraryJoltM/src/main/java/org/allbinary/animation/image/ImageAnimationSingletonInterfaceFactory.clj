@@ -39,4 +39,3 @@
   (let [o (JR/alloc 'ImageAnimationSingletonInterfaceFactory)] (jinit_3 o p_animationInterface p_width p_height) o))
 
 
-

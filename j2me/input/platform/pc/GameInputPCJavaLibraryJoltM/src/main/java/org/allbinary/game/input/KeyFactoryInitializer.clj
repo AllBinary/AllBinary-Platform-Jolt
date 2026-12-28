@@ -45,4 +45,3 @@
         (JR/invoke (JR/scall 'SmallIntegerSingletonFactory :jm_getInstance_0) :jm_initWithRange_2 (unchecked-int 0x2D0) 6)))
 
 
-

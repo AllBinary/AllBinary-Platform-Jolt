@@ -56,4 +56,3 @@
 (JR/signature 'GravityUtil :jm_process_2 "Lorg/allbinary/game/physics/velocity/BasicVelocityProperties;I" 'jm_process_2)
 
 
-

@@ -50,4 +50,3 @@
   (let [o (JR/alloc 'TouchScreenTypeFactory)] (jinit_0 o) o))
 
 
-

@@ -46,4 +46,3 @@
 (JR/signature 'StatePaintable :jm_setState_1 "I" 'jm_setState_1)
 
 
-

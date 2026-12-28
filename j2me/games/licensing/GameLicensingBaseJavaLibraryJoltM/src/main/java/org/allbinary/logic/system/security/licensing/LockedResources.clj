@@ -48,4 +48,3 @@
         (LockedResources/jstatic_instance)))
 
 
-

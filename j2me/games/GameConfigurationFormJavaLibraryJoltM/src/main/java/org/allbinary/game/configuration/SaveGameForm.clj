@@ -70,4 +70,3 @@
 (JR/signature 'SaveGameForm :jm_initCommands_1 "Ljavax/microedition/lcdui/CommandListener;" 'jm_initCommands_1)
 
 
-

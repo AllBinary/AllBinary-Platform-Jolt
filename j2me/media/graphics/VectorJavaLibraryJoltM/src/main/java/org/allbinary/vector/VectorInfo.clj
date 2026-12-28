@@ -91,4 +91,3 @@
 (JR/signature 'VectorInfo :jm_setTotalFrames_1 "I" 'jm_setTotalFrames_1)
 
 
-

@@ -65,4 +65,3 @@
 (JR/signature 'DestroyEventCircularStaticPool :jm_getInstanceForLayer_1 "Lorg/allbinary/layer/AllBinaryLayer;" 'jm_getInstanceForLayer_1)
 
 
-

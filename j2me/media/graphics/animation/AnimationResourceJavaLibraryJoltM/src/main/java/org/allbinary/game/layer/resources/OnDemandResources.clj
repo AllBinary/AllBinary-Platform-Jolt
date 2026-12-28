@@ -62,4 +62,3 @@
 (JR/signature 'OnDemandResources :jm_initAt_5 "Lorg/allbinary/image/ImageCache;Lorg/allbinary/animation/resource/BaseResourceAnimationInterfaceFactoryInterfaceFactory;ILjava/lang/String;I" 'jm_initAt_5)
 
 
-

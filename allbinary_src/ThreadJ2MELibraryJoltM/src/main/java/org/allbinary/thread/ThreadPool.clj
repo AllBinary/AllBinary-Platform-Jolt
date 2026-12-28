@@ -213,4 +213,3 @@
         (JR/to-string-of (JR/invoke (JR/invoke (JR/invoke (StringMaker/jnew_0) :jm_append_1 (JR/fget this :poolName)) :jm_append_1 (ThreadPool/jstatic_ROOT_NAME)) :jm_appendint_1 (JR/finc this :threadID 1 :int true)))))
 
 
-

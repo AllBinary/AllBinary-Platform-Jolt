@@ -51,4 +51,3 @@
   (let [o (JR/alloc 'NullShaderComposite)] (jinit_8 o p_requiresOpenGLVersion p_shaderArray p_compositeShaderUpdater p_shaderInitializer p_modelViewProjection p_colorOpenGLProcessor p_vertexOpenGLProcessor p_disableProgramShaderOpenGLProcessor) o))
 
 
-

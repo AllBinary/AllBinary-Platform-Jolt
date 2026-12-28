@@ -55,4 +55,3 @@
             (JR/invoke (JR/scall 'GameFeatureChoiceGroups :jm_getExclusiveInstance_0) :jm_add_2 "OpenGL Image Color RGBA" @l_openGLImageColorMultipleList)))))
 
 
-

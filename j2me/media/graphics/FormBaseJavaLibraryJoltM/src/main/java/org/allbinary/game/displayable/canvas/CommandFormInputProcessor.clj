@@ -67,7 +67,7 @@
             (JR/invoke (JR/scall 'PrimaryPlayerQueueFactory :jm_getInstance_0) :jm_add_1 (JR/scall 'SelectSound :jm_getInstance_0))
             (JR/invoke (JR/fget this :form) :jm_processInputKey_1 l_key)
             (JR/jreturn 1))
-            (if (== l_key (JR/sget 'Canvas "FIRE"))
+            (if (JR/eq l_key (JR/sget 'Canvas "FIRE"))
             (do
             (JR/invoke (JR/scall 'PrimaryPlayerQueueFactory :jm_getInstance_0) :jm_add_1 (JR/scall 'SelectSound :jm_getInstance_0))
             (JR/jreturn (CommandFormInputProcessor/jm_processCommand_0 this)))))
@@ -147,7 +147,7 @@
                 (if (not (== @l_index (unchecked-int (unchecked-negate (JR/c2i 1)))))
                     (do
                     (JR/invoke (JR/scall 'PrimaryPlayerQueueFactory :jm_getInstance_0) :jm_add_1 (JR/scall 'SelectSound :jm_getInstance_0))
-                    (if (== @l_index (JR/invoke (JR/fget this :form) :jm_getSelectedIndex_0))
+                    (if (JR/eq @l_index (JR/invoke (JR/fget this :form) :jm_getSelectedIndex_0))
                         (do
                         (if (JR/invoke (JR/fget this :clickTimeHelper) :jm_isTimeTNT_0)
                             (do
@@ -175,6 +175,5 @@
 (defn jm_toString_0 [this]
   (let []
         (JR/to-string-of (JR/invoke (JR/invoke (JR/invoke (StringMaker/jnew_0) :jm_append_1 (JR/invoke-super 'BasicMenuInputProcessor this :jm_toString_0)) :jm_append_1 (JR/fget this :NAME_LABEL)) :jm_append_1 (JR/to-string-of (JR/fget this :form))))))
-
 
 

@@ -97,4 +97,3 @@
 (JR/signature 'ImageScaleUtil :jm_scale_9 "Ljavax/microedition/lcdui/Image;[Ljavax/microedition/lcdui/Image;[Ljavax/microedition/lcdui/Image;IFFFFZ" 'jm_scale_9)
 
 
-

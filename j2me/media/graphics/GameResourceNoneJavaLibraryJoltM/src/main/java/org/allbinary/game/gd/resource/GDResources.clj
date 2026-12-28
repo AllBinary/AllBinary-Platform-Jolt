@@ -49,4 +49,3 @@
         (GDResources/jstatic_instance)))
 
 
-

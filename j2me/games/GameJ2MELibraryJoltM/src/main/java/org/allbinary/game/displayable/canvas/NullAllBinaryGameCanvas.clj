@@ -74,4 +74,3 @@
 (JR/signature 'NullAllBinaryGameCanvas :jm_setCommandListener_1 "Ljavax/microedition/lcdui/CommandListener;" 'jm_setCommandListener_1)
 
 
-

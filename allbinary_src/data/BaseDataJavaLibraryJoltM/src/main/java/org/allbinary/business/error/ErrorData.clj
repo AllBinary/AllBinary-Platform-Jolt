@@ -53,4 +53,3 @@
   (let [o (JR/alloc 'ErrorData)] (jinit_0 o) o))
 
 
-

@@ -43,4 +43,3 @@
   (let [o (JR/alloc 'BasicArrayListS)] (jinit_1 o p_size) o))
 
 
-

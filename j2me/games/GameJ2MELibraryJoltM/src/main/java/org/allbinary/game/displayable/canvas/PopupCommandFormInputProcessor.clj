@@ -51,4 +51,3 @@
 (JR/signature 'PopupCommandFormInputProcessor :jm_processMotionInput_1 "Lorg/allbinary/input/motion/gesture/observer/MotionGestureEvent;" 'jm_processMotionInput_1)
 
 
-

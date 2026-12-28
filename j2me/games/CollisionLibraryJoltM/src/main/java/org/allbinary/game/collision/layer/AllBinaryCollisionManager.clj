@@ -72,4 +72,3 @@
 (JR/signature 'AllBinaryCollisionManager :jm_collide_3 "Lorg/allbinary/layer/LayerManager;Lorg/allbinary/game/collision/CollidableInterfaceCompositeInterface;Lorg/allbinary/game/collision/CollidableInterfaceCompositeInterface;" 'jm_collide_3)
 
 
-

@@ -59,4 +59,3 @@
 (JR/signature 'TouchJ2ME :jm_pointerReleased_2 "II" 'jm_pointerReleased_2)
 
 
-

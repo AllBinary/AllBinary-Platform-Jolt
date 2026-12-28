@@ -39,4 +39,3 @@
   (let [o (JR/alloc 'OptimizedGameInputLayerManager)] (jinit_0 o) o))
 
 
-

@@ -105,4 +105,3 @@
 (JR/signature 'ScoreComparator :jm_getLowTooHigh_2 "JJ" 'jm_getLowTooHigh_2)
 
 
-

@@ -46,4 +46,3 @@
         (ThrustAIVisitorFactory/jstatic_instance)))
 
 
-

@@ -54,4 +54,3 @@
 (JR/signature 'SpriteFactory :jm_createSprite_3 "Ljavax/microedition/lcdui/Image;II" 'jm_createSprite_3)
 
 
-

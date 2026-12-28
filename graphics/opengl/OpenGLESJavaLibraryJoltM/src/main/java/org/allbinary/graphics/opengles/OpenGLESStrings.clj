@@ -103,4 +103,3 @@
 (JR/signature 'OpenGLESStrings :jm_stringWidth_3 "Ljava/lang/String;II" 'jm_stringWidth_3)
 
 
-

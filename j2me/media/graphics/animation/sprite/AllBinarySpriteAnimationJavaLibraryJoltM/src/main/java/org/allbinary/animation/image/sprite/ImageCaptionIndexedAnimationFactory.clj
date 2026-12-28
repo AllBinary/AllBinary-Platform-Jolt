@@ -90,4 +90,3 @@
 (JR/signature 'ImageCaptionIndexedAnimationFactory :jm_setInitialScale_1 "Lorg/allbinary/media/ScaleProperties;" 'jm_setInitialScale_1)
 
 
-

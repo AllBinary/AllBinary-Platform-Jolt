@@ -55,7 +55,7 @@
         (do (vreset! l_index 0)
             (JR/jfor false false (< @l_index @l_size) (do (JR/vinc l_index 1 :int false))
             (vreset! l_userRole (JR/invoke @l_roleVector :jm_get_1 @l_index))
-            (if (== (JR/invoke l_role :jm_compareTo_1 (JR/to-string-of @l_userRole)) 0)
+            (if (JR/eq (JR/invoke l_role :jm_compareTo_1 (JR/to-string-of @l_userRole)) 0)
                 (do
                 (JR/jreturn @l_userRole)))))
         (JR/jthrow (JR/jvm-new java.lang.Exception "Unable to get role - Unknown Role")))))
@@ -65,6 +65,5 @@
 (defn jm_getAll_0 [this]
   (let []
         (JR/fget this :roleVector)))
-
 
 

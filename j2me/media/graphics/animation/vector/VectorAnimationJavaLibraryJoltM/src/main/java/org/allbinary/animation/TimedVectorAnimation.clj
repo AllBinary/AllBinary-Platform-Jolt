@@ -48,4 +48,3 @@
             (JR/invoke-super 'VectorAnimation this :jm_nextFrame_0)))))
 
 
-

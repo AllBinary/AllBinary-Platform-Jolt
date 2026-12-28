@@ -51,4 +51,3 @@
   (let [o (JR/alloc 'UpTouchInputToGameKeyEventAction)] (jinit_0 o) o))
 
 
-

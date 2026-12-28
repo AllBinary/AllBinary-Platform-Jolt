@@ -40,4 +40,3 @@
   (let [o (JR/alloc 'DamageWeaponLayer)] (jinit_11 o p_name p_remoteInfo p_movement p_animationInterface p_destroyedAnimationInterface p_rectangle p_viewPosition p_username p_actorSessionId p_id p_multiPlayerType) o))
 
 
-

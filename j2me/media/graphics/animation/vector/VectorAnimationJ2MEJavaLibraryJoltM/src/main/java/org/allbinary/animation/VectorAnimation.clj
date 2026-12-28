@@ -205,4 +205,3 @@
         (JR/invoke-super 'IndexedAnimation this :jm_getBasicColorP_0)))
 
 
-

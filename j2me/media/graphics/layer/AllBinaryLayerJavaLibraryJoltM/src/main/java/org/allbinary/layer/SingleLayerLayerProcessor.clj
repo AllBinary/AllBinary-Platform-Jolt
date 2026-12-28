@@ -46,4 +46,3 @@
 (JR/signature 'SingleLayerLayerProcessor :jm_process_1 "Lorg/allbinary/layer/AllBinaryLayerManager;" 'jm_process_1)
 
 
-

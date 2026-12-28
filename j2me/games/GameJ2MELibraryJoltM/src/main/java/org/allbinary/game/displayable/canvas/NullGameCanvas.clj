@@ -144,4 +144,3 @@
         (NullGameCanvas/jstatic_TYPE)))
 
 
-

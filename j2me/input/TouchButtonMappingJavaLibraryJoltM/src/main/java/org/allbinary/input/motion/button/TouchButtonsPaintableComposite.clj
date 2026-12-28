@@ -101,4 +101,3 @@
         (JR/invoke (JR/scall 'CompleteMotionGestureInputEventHandler :jm_getInstance_0) :jm_removeListener_1 this)))
 
 
-

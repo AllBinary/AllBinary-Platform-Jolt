@@ -97,4 +97,3 @@
 (JR/signature 'VectorMirrorGenerator :jm_getInstance_2 "Lorg/allbinary/util/BasicArrayList;I" 'jm_getInstance_2_oLorg_allbinary_util_BasicArrayList_I)
 
 
-

@@ -76,4 +76,3 @@
 (JR/signature 'ColorTemperatureUtil :jm_getBasicColor_1 "I" 'jm_getBasicColor_1)
 
 
-

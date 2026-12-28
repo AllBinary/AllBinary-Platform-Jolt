@@ -77,4 +77,3 @@
 (JR/signature 'RelativeRelationship :jm_setTypesAllowedList_1 "Lorg/allbinary/util/BasicArrayList;" 'jm_setTypesAllowedList_1)
 
 
-

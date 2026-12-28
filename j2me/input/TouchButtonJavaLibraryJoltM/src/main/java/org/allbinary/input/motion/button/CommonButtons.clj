@@ -67,4 +67,3 @@
   (let [o (JR/alloc 'CommonButtons)] (jinit_0 o) o))
 
 
-

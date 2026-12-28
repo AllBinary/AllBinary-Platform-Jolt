@@ -79,4 +79,3 @@
 (JR/signature 'GameInputProcessor :jm_processReleased_2 "Lorg/allbinary/layer/AllBinaryLayerManager;Ljava/lang/Integer;" 'jm_processReleased_2)
 
 
-

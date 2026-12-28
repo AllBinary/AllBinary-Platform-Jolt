@@ -76,4 +76,3 @@
         (JR/invoke this :jm_setInputSensor_1 (JR/scall 'NoAllBinarySensor :jm_getInstance_0))))
 
 
-

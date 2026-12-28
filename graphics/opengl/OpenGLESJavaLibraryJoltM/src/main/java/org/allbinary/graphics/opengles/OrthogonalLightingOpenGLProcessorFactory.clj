@@ -50,4 +50,3 @@
         (OrthogonalLightingOpenGLProcessorFactory/jstatic_instance)))
 
 
-

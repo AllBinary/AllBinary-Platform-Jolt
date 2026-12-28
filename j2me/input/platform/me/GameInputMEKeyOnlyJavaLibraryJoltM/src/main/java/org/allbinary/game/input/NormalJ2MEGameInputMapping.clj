@@ -42,4 +42,3 @@
         (JR/invoke (NormalJ2MEDefaultGameInputMapping/jnew_0) :jm_getInputMapping_0)))
 
 
-

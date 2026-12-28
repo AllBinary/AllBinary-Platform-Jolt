@@ -53,4 +53,3 @@
         (OrientationData/jstatic_SINGLETON)))
 
 
-

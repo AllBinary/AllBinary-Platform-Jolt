@@ -183,4 +183,3 @@
 (JR/signature 'AutoCompoundRotationAnimation :jm_set_1 "Ljavax/microedition/khronos/opengles/GL;" 'jm_set_1)
 
 
-

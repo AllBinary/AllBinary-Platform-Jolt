@@ -48,4 +48,3 @@
 (JR/signature 'BasicGravityConstantVelocityMovement :jm_process_1 "Lorg/allbinary/game/layer/AllBinaryGameLayer;" 'jm_process_1)
 
 
-

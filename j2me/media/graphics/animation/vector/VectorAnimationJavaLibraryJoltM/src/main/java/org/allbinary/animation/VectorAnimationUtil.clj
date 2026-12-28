@@ -99,4 +99,3 @@
 (JR/signature 'VectorAnimationUtil :jm_toFrameArrayFromPointBasicArrayList_1 "Lorg/allbinary/util/BasicArrayList;" 'jm_toFrameArrayFromPointBasicArrayList_1)
 
 
-

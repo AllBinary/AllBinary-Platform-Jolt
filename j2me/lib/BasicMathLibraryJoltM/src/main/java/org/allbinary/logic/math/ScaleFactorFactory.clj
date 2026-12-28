@@ -50,4 +50,3 @@
         (ScaleFactorFactory/jstatic_instance)))
 
 
-

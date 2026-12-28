@@ -95,4 +95,3 @@
 (JR/signature 'HighScoresCanvasLevelChangeInputProcessor :jm_paint_1 "Ljavax/microedition/lcdui/Graphics;" 'jm_paint_1)
 
 
-

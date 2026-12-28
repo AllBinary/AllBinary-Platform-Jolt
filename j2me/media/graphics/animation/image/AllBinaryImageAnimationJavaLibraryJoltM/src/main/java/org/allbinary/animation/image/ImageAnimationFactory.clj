@@ -58,4 +58,3 @@
 (JR/signature 'ImageAnimationFactory :jm_getInstance_1 "I" 'jm_getInstance_1)
 
 
-

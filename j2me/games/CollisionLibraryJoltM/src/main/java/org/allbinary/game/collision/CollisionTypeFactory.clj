@@ -54,4 +54,3 @@
         (CollisionTypeFactory/jstatic_SINGLETON)))
 
 
-

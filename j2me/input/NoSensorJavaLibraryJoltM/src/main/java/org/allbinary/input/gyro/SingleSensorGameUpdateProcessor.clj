@@ -49,4 +49,3 @@
 (JR/signature 'SingleSensorGameUpdateProcessor :jm_sendNotifications_1 "Ljava/lang/Object;" 'jm_sendNotifications_1)
 
 
-

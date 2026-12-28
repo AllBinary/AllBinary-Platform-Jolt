@@ -74,4 +74,3 @@
 (JR/signature 'DirectionUtil :jm_getFrameAngle_1 "Lorg/allbinary/direction/Direction;" 'jm_getFrameAngle_1)
 
 
-

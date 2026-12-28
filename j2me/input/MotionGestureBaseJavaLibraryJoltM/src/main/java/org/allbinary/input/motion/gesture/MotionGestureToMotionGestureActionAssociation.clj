@@ -80,4 +80,3 @@
 (JR/signature 'MotionGestureToMotionGestureActionAssociation :jm_isMotionGestureArrayEquals_1 "Lorg/allbinary/util/BasicArrayList;" 'jm_isMotionGestureArrayEquals_1)
 
 
-

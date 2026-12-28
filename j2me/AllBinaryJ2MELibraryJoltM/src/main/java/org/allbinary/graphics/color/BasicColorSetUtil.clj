@@ -61,4 +61,3 @@
 (JR/signature 'BasicColorSetUtil :jm_setBasicColorP3_3 "Ljavax/microedition/lcdui/Graphics;Lorg/allbinary/graphics/color/BasicColor;I" 'jm_setBasicColorP3_3)
 
 
-

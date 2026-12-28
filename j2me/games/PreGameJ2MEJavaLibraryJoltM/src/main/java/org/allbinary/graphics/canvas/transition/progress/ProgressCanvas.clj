@@ -260,4 +260,3 @@
         (JR/fget this :background)))
 
 
-

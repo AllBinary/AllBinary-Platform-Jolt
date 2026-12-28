@@ -65,4 +65,3 @@
 (JR/signature 'HighScoreCommandsBaseFactory :jm_getIndex_1 "Ljavax/microedition/lcdui/Command;" 'jm_getIndex_1)
 
 
-
