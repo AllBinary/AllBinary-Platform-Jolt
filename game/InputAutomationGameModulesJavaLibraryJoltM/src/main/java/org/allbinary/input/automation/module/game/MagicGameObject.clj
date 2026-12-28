@@ -33,8 +33,8 @@
 
     
 (defn jinit_4 [this p_bufferedImage p_minX p_maxX p_y]
-  (let [ l_bufferedImage (volatile! p_bufferedImage) l_minX (volatile! p_minX) l_maxX (volatile! p_maxX) l_y (volatile! p_y)]
-        (MeteredGameObject/jinit_4 this @l_bufferedImage @l_minX @l_maxX @l_y) (jinitfields this))
+  (let [ l_bufferedImage p_bufferedImage l_minX p_minX l_maxX p_maxX l_y p_y]
+        (MeteredGameObject/jinit_4 this l_bufferedImage l_minX l_maxX l_y) (jinitfields this))
   this)
 
 (defn jnew_4 [p_bufferedImage p_minX p_maxX p_y ]
@@ -46,7 +46,7 @@
         (vreset! l_stringBuffer (StringMaker/jnew_0))
         (JR/invoke @l_stringBuffer :jm_append_1 (JR/fget (JR/scall 'CommonSeps :jm_getInstance_0) :NEW_LINE))
         (JR/invoke @l_stringBuffer :jm_append_1 (JR/fget this :MP_LABEL))
-        (JR/invoke @l_stringBuffer :jm_append_1 (JR/to-string-of this))
+        (JR/invoke @l_stringBuffer :jm_append_1 (JR/invoke-super 'MeteredGameObject this :jm_toString_0))
         (JR/to-string-of @l_stringBuffer)))
 
 

@@ -30,7 +30,7 @@
   this)
 
 (defn jinit_0 [this]
-  
+  (JR/jsuper-init this 'java.util.Stack [])
   (jinitfields this))
 
 (defn jnew_0 []

@@ -137,7 +137,7 @@
 (defn jm_toString_0 [this]
   (let [ l_osBuffer (volatile! nil)]
         (vreset! l_osBuffer (StringMaker/jnew_0))
-        (JR/invoke @l_osBuffer :jm_append_1 (JR/to-string-of this))
+        (JR/invoke @l_osBuffer :jm_append_1 (JR/invoke-super 'GenericOperatingSystem this :jm_toString_0))
         (JR/invoke @l_osBuffer :jm_append_1 (JR/fget (JR/scall 'CommonSeps :jm_getInstance_0) :SPACE))
         (JR/invoke @l_osBuffer :jm_append_1 "Other System Info: \n")
         (JR/invoke @l_osBuffer :jm_append_1 (JR/to-string-of (JR/fget this :stringBuffer)))

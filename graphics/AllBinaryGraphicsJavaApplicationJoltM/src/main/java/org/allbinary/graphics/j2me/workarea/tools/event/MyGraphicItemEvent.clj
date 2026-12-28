@@ -31,8 +31,8 @@
 
     
 (defn jinit_1 [this p_source]
-  (let [ l_source (volatile! p_source)]
-        (JR/jsuper-init this 'java.util.EventObject [@l_source]) (jinitfields this))
+  (let [ l_source p_source]
+        (JR/jsuper-init this 'java.util.EventObject [l_source]) (jinitfields this))
   this)
 
 (defn jnew_1 [p_source ]
@@ -46,7 +46,7 @@
     
 (defn jm_toString_0 [this]
   (let []
-        (JR/to-string-of this)))
+        (JR/invoke-super java.util.EventObject this :jm_toString_0)))
 
     
 (defn jm_getCommand_0 [this]

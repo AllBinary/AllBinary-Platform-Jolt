@@ -18,7 +18,7 @@
   this)
 
 (defn jinit_0 [this]
-  
+  (CustomDisplayable/jinit_0 this)
   (jinitfields this))
 
 (defn jnew_0 []

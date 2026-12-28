@@ -19,7 +19,7 @@
   this)
 
 (defn jinit_0 [this]
-  
+  nil
   (jinitfields this))
 
 (defn jnew_0 []

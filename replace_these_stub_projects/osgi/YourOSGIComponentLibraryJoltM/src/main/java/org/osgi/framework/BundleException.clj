@@ -18,7 +18,7 @@
   this)
 
 (defn jinit_0 [this]
-  
+  (JR/jsuper-init this 'java.lang.Exception [])
   (jinitfields this))
 
 (defn jnew_0 []

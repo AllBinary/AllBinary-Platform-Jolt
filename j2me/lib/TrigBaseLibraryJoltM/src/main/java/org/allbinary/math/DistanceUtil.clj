@@ -49,9 +49,9 @@
 
     
 (defn jm_getDistance_4 [this p_x1 p_y1 p_x2 p_y2]
-  (let [ l_x1 (volatile! p_x1) l_y1 (volatile! p_y1) l_x2 (volatile! p_x2) l_y2 (volatile! p_y2) l_dx (volatile! nil) l_dy (volatile! nil)]
-        (vreset! l_dx (unchecked-int (unchecked-subtract @l_x1 @l_x2)))
-        (vreset! l_dy (unchecked-int (unchecked-subtract @l_y1 @l_y2)))
+  (let [ l_x1 p_x1 l_y1 p_y1 l_x2 p_x2 l_y2 p_y2 l_dx (volatile! nil) l_dy (volatile! nil)]
+        (vreset! l_dx (unchecked-int (unchecked-subtract l_x1 l_x2)))
+        (vreset! l_dy (unchecked-int (unchecked-subtract l_y1 l_y2)))
         (JR/invoke (JR/fget this :mathUtil) :jm_sqrt_1 (unchecked-int (unchecked-add (unchecked-int (unchecked-multiply @l_dx @l_dx)) (unchecked-int (unchecked-multiply @l_dy @l_dy)))))))
 (JR/signature 'DistanceUtil :jm_getDistance_4 "IIII" 'jm_getDistance_4)
 

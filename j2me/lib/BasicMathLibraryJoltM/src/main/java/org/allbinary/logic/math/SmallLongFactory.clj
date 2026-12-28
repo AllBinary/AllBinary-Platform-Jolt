@@ -54,20 +54,20 @@
 
     
 (defn jm_initWithRange_2 [this p_value p_negativeValue]
-  (let [ l_value (volatile! p_value) l_negativeValue (volatile! p_negativeValue) l_index (volatile! nil)]
-        (do (vreset! l_index (unchecked-int (unchecked-subtract @l_value 1)))
+  (let [ l_value p_value l_negativeValue p_negativeValue l_index (volatile! nil)]
+        (do (vreset! l_index (unchecked-int (unchecked-subtract l_value 1)))
             (JR/jfor false false (>= @l_index (JR/fget this :lastMin)) (do (JR/vinc l_index -1 :int false))
             (JR/aset* (JR/fget this :INTEGER_ARRAY) (unchecked-int (unchecked-add @l_index (JR/fget this :NEGATIVE_MAX))) (long @l_index))))
-        (do (vreset! l_index (unchecked-int (unchecked-subtract @l_negativeValue 1)))
+        (do (vreset! l_index (unchecked-int (unchecked-subtract l_negativeValue 1)))
             (JR/jfor false false (>= @l_index (JR/fget this :lastNegativeMin)) (do (JR/vinc l_index -1 :int false))
             (JR/aset* (JR/fget this :INTEGER_ARRAY) @l_index (long (unchecked-int (unchecked-negate (JR/c2i @l_index)))))))
-        (if (< (JR/fget this :lastMin) @l_value)
+        (if (< (JR/fget this :lastMin) l_value)
             (do
-            (JR/fset this :lastMin @l_value)
-            (JR/fset this :MIN @l_value)))
-        (if (< (JR/fget this :lastNegativeMin) @l_negativeValue)
+            (JR/fset this :lastMin l_value)
+            (JR/fset this :MIN l_value)))
+        (if (< (JR/fget this :lastNegativeMin) l_negativeValue)
             (do
-            (JR/fset this :lastNegativeMin @l_negativeValue)))))
+            (JR/fset this :lastNegativeMin l_negativeValue)))))
 (JR/signature 'SmallLongFactory :jm_initWithRange_2 "II" 'jm_initWithRange_2)
 
     
@@ -98,17 +98,17 @@
 
     
 (defn jm_getInstanceNoThrow_1 [this p_index]
-  (let [ l_index (volatile! p_index)](JR/method
-        (if (> (unchecked-add @l_index (JR/fget this :NEGATIVE_MAX)) (unchecked-int (unchecked-subtract (JR/alen (JR/fget this :INTEGER_ARRAY)) 1)))
+  (let [ l_index p_index](JR/method
+        (if (> (unchecked-add l_index (JR/fget this :NEGATIVE_MAX)) (unchecked-int (unchecked-subtract (JR/alen (JR/fget this :INTEGER_ARRAY)) 1)))
             (do
             (JR/jreturn (JR/aget* (JR/fget this :INTEGER_ARRAY) (unchecked-int (unchecked-add (unchecked-int (unchecked-negate (JR/c2i 1))) (JR/fget this :NEGATIVE_MAX)))))))
-        (JR/aget* (JR/fget this :INTEGER_ARRAY) (unchecked-int (unchecked-add (JR/i32 @l_index) (JR/fget this :NEGATIVE_MAX)))))))
+        (JR/aget* (JR/fget this :INTEGER_ARRAY) (unchecked-int (unchecked-add (JR/i32 l_index) (JR/fget this :NEGATIVE_MAX)))))))
 (JR/signature 'SmallLongFactory :jm_getInstanceNoThrow_1 "J" 'jm_getInstanceNoThrow_1)
 
     
 (defn jm_getString_1 [this p_index]
-  (let [ l_index (volatile! p_index) l_i (volatile! nil)]
-        (vreset! l_i (unchecked-int (unchecked-add @l_index (JR/fget this :NEGATIVE_MAX))))
+  (let [ l_index p_index l_i (volatile! nil)]
+        (vreset! l_i (unchecked-int (unchecked-add l_index (JR/fget this :NEGATIVE_MAX))))
         (if (nil? (JR/aget* (JR/fget this :STRING_ARRAY) @l_i))
             (do
             (JR/aset* (JR/fget this :STRING_ARRAY) @l_i (JR/to-string-of (JR/aget* (JR/fget this :INTEGER_ARRAY) @l_i)))))
