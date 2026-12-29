@@ -52,6 +52,7 @@
   (JR/fdefault this :paintedSpecialAnimationInterface nil)
   (JR/fdefault this :fullScreenUtil nil)
   (JR/fdefault this :gameCanvas nil)
+  (JR/fdefault this :demoEnded false)
   (JR/fdefault this :highScoresHelper nil)
   (JR/fdefault this :realHighScoresPaintable nil)
   (JR/fdefault this :highScoresPaintable nil)
@@ -657,6 +658,10 @@
     
 (defn jm_setRunning_1 [this p_running]
   (let [ l_running p_running l_features (volatile! nil) l_openGLFeatureFactory (volatile! nil) l_currentDisplayableFactory (volatile! nil) l_e (volatile! nil)]
+        (if l_running
+            (do
+            (locking this
+                (JR/fset this :demoEnded false))))
         (JR/invoke-super 'RunnableCanvas this :jm_setRunning_1 l_running)
         (try (do
             (vreset! l_features (JR/scall 'Features :jm_getInstance_0))
@@ -677,7 +682,12 @@
 
     
 (defn jm_end_0 [this]
-  (let [ l_progressCanvas (volatile! nil) l_features (volatile! nil)]
+  (let [ l_progressCanvas (volatile! nil) l_features (volatile! nil)](JR/method
+        (locking this
+            (if (JR/fget this :demoEnded)
+                (do
+                (JR/jreturn)))
+            (JR/fset this :demoEnded true))
         (vreset! l_progressCanvas (JR/scall 'ProgressCanvasFactory :jm_getInstance_0))
         (vreset! l_features (JR/scall 'Features :jm_getInstance_0))
         (JR/invoke (JR/fget this :baseGameStatistics) :jm_add_1 (JR/to-string-of (JR/invoke (JR/invoke (JR/invoke (StringMaker/jnew_0) :jm_append_1 (DemoCanvas/jstatic_BOT_GAME_STATS)) :jm_append_1 (JR/to-string-of (JR/fget this :baseGameStatistics))) :jm_append_1 (JR/fget (JR/scall 'CommonSeps :jm_getInstance_0) :NEW_LINE))))
@@ -688,7 +698,7 @@
         (JR/invoke (JR/fget this :logUtil) :jm_putF_3 "Demo End" this (JR/fget (JR/fget this :commonStrings) :RUN))
         (JR/invoke this :jm_close_0)
         (JR/invoke (JR/scall 'DisplayChangeEventHandler :jm_getInstance_0) :jm_removeListener_1 this)
-        (JR/invoke this :jm_stopGameDemo_0)))
+        (JR/invoke this :jm_stopGameDemo_0))))
 
     
 (defn jm_setGameState_1 [this p_gameState]
